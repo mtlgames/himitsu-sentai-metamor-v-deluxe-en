@@ -1,0 +1,6 @@
+# Skill gotchas
+
+One line each: the skill reference file it belongs in, then the fact.
+
+- SKILL.md (Step 0.3): the PCSX-Redux window can't be proven to take keyboard input by an unattended agent (it needs focus); `emu.py --selfcheck` proves pad input only.
+- setup.md (selfcheck): the default `--frames 900` lands on a black screen in this game; use `--frames 2600` (opening movie, Start skips it).

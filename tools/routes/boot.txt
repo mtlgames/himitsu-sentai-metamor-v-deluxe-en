@@ -1,0 +1,6 @@
+# Cold boot -> skip the opening movie -> title screen -> Start -> first menu
+2600 -
+6 start
+2000 -
+6 start
+600 -
