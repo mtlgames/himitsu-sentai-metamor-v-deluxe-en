@@ -1,0 +1,43 @@
+# Files, index tables, compression, free space
+
+Prior work: a web search on 2026-12-25 found no English patch, tools or format notes for this game. romhacking.net was not
+checked by hand.
+
+Tools: `tools/discdata.py` (index tables), `tools/fey.py` (compression), `tools/gfxdump.py` (render everything).
+RAM address = EXE file offset + 0x8000F800.
+
+## Files
+
+| File | Discs | Holds | State |
+|---|---|---|---|
+| `SLPS_016.26` / `.27` | 1 / 2 | EXE, 411,648 bytes. **Byte-identical on both discs** | verified: same SHA-1 |
+| `STR.D` | 1, 2 (differ) | scenes and most graphics, by file id. 154 files on disc 1, 189 on disc 2; the 83 on both are identical | verified: compared |
+| `BG.D` | same on both | 174 slots of 0x10000 bytes: backgrounds and full-screen pictures (`graphics.md`) | verified: rendered |
+| `B.D` | same on both | battle graphics and palettes, FEY blocks | verified: rendered |
+| `S001`-`S008.SXA` | 1-3, 7, 8 on disc 1; 4-6, 8 on disc 2 | voice clips (`voice.md`) | verified |
+| `MET.1` | same on both | opening movie, 320x240 MDEC at 15 fps, 18.9 kHz mono XA | verified: ffprobe, frames viewed |
+| `BM.1` | 1, 2 (differ) | battle movies back to back, same format | verified: frames viewed |
+| `SND.DAT` | same on both | sound effects and sequences | guess: from its name and size |
+
+The EXE also names `\M001.KAO;1`, which is on neither disc: leftover.
+
+## STR.D index (verified: every row lies in its file, every block found decodes)
+
+12-byte rows in the EXE: u16 id, u16 unused, u32 offset, u32 size. Disc 1 at `0x80059DD0`, 0x9A rows; disc 2 at
+`0x8005A508`, 0xBD rows. A file can grow only if the rows after it (and `STR.D`) move, so the build must rewrite both
+tables in **both** copies of the EXE, keeping the two EXEs identical.
+
+File read is `0x800235FC`; block loader `0x80037740`; decompressor `0x80037468`; libgpu `LoadImage` `0x8003F5A4`.
+
+## FEY compression (verified: all 3,495 blocks decode; `tests/test_recon.py` round-trips)
+
+Header `FEY` + type byte (1 or 2). `fey.compress()` writes type 2 and decompresses back to the same bytes; it does not
+reproduce the original packer's bytes. Raw 512-byte palettes often sit right before a block.
+
+## Free space
+
+- RAM `0x800B2280-0x800CA000` (97,664 bytes): filled with 0xA5 and never written on six routes (story, battle, zukan,
+  music, load, the locked `???` button), `tools/debug/ramtrap.lua`. **Verified for those routes only**: not covered are Metamor Land, the
+  disc swap, the credits and disc 2.
+- EXE zero runs (`0x80071FDD`, 4,203 bytes; `0x800733D8`, 1,056) are candidates only. Not trapped.
+- Disc: 229,021 and 202,716 sectors used of about 333,000, so there is room for bigger files on both.

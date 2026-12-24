@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [files.md](files.md) | disc files, index tables, FEY compression, free space | verified, except SND.DAT and the EXE zero runs |
+| [text.md](text.md) | strings, control codes, how they are reached | verified; the debug font source is a guess |
+| [scenes.md](scenes.md) | scene bytecode, debug menu | lengths verified, few meanings known |
+| [voice.md](voice.md) | voice clips, movies, subtitle plan | clip tables verified |
+| [graphics.md](graphics.md) | every picture with Japanese text, image formats | sources verified, some readings unsure |

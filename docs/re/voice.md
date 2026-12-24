@@ -1,0 +1,29 @@
+# Voice
+
+The whole story is spoken with **no on-screen dialogue**, so subtitles are the main job of this translation.
+
+## Clips (`tools/discdata.py`)
+
+- `0x8005E6DC`: eight 12-byte rows, one per `S00n.SXA`: pointer to the group table, pointer to the clip table, count
+  (low byte). Clip rows are 12 bytes: u32 id, u32 unknown, u32 size. Group = index / 32, channel = index % 32; the group
+  table gives a byte offset, divided by 2336 for the sector. **Verified**: `tests/test_recon.py` plus the length match
+  below.
+- 940 clips, 32 XA channels interleaved, 18.9 kHz mono, 0.2133 s per sector. Seconds = size / 2336 x 0.2133. Clip 1001
+  gives 52 s and its scene waits 51 s.
+- **About 6.9 hours** in total by those sizes. Clips per file: 94, 123, 121, 157, 103, 105, 165, 72.
+- Ids: file x 1000 + n. A few use n >= 900.
+- Voice play routine `0x80038428`, movie play `0x8003A8AC`.
+- 28 clips are played by no scene: 1084, 2117, 3112, 4147, 5098, 7154, 8110, 8201-8217, 8219, 8223, 8224, 8226. The 82xx
+  ones are probably battle or minigame lines (guess); find their callers before calling them unused.
+
+## Spoken movies
+
+- `MET.1`: opening, a song. Whether lyrics get subtitles is a phase 6 choice.
+- `BM.1`: the characters' mouths move in the battle movies, so these likely carry shouted lines (guess: judged from
+  frames, audio not listened to).
+
+## Subtitle plan for phase 5 (not built yet)
+
+Draw text at runtime over the scene, timed from the clip being played, in the free RAM in `files.md`. Burning text in is
+not possible for scenes: they are composed live, not video. For `BM.1` and `MET.1`, burn in and re-encode the frames
+(`references/platform-ps1.md` §FMV subtitles). Transcripts have to come from speech recognition checked by ear.
