@@ -46,11 +46,14 @@ def unpack(disc):
     return layout
 
 
+def pack(layout, image):
+    image.parent.mkdir(exist_ok=True)
+    run([tool("mkpsxiso"), "-y", "-o", str(image), "-c", str(image.with_suffix(".cue")), str(layout)])
+    return image
+
+
 def build(disc):
-    layout = unpack(disc)
-    out(disc).parent.mkdir(exist_ok=True)
-    run([tool("mkpsxiso"), "-y", "-o", str(out(disc)), "-c", str(out(disc).with_suffix(".cue")), str(layout)])
-    return out(disc)
+    return pack(unpack(disc), out(disc))
 
 
 if __name__ == "__main__":

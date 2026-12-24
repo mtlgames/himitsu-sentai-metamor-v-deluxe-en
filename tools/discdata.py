@@ -30,6 +30,27 @@ def str_dir(disc, b=None):
     return {i: (off, size) for i, _, off, size in rows}
 
 
+def str_files(disc):
+    """{file id: bytes} of that disc's STR.D, in file order"""
+    data = (tree(disc) / "STR.D").read_bytes()
+    return {i: data[off:off + size] for i, (off, size) in str_dir(disc).items()}
+
+
+def pack_str(disc, files, exe_bytes):
+    """(STR.D, EXE with that disc's table rewritten). files: every id in str_files() order. Run it for both discs on
+    the same EXE: each disc's copy carries both tables."""
+    addr, n = STR_DIR[disc]
+    old = str_dir(disc, exe_bytes)
+    if list(files) != list(old) or len(files) != n:
+        raise ValueError(f"disc {disc}: ids or their order differ from the table")
+    data, exe_out = bytearray(), bytearray(exe_bytes)
+    for row, b in enumerate(files.values()):
+        b += bytes(-len(b) % 2048)  # rows are whole sectors
+        struct.pack_into("<II", exe_out, addr - EXE_BASE + row * 12 + 4, len(data), len(b))
+        data += b
+    return bytes(data), bytes(exe_out)
+
+
 def voice_clips(b=None):
     """{clip id: (file number, first sector of its group, channel, bytes in its channel)}"""
     b = b or exe()

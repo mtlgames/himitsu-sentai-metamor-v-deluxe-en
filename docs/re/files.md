@@ -25,7 +25,8 @@ The EXE also names `\M001.KAO;1`, which is on neither disc: leftover.
 
 12-byte rows in the EXE: u16 id, u16 unused, u32 offset, u32 size. Disc 1 at `0x80059DD0`, 0x9A rows; disc 2 at
 `0x8005A508`, 0xBD rows. A file can grow only if the rows after it (and `STR.D`) move, so the build must rewrite both
-tables in **both** copies of the EXE, keeping the two EXEs identical.
+tables in **both** copies of the EXE, keeping the two EXEs identical: `discdata.pack_str()`. Files are whole sectors, back
+to back in table order, with no gaps (verified: `tests/test_identity.py`).
 
 File read is `0x800235FC`; block loader `0x80037740`; decompressor `0x80037468`; libgpu `LoadImage` `0x8003F5A4`.
 
