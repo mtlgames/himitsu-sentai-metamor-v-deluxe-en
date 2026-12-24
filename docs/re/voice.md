@@ -13,8 +13,10 @@ The whole story is spoken with **no on-screen dialogue**, so subtitles are the m
 - **About 6.9 hours** in total by those sizes. Clips per file: 94, 123, 121, 157, 103, 105, 165, 72.
 - Ids: file x 1000 + n. A few use n >= 900.
 - Voice play routine `0x80038428`, movie play `0x8003A8AC`.
-- 28 clips are played by no scene: 1084, 2117, 3112, 4147, 5098, 7154, 8110, 8201-8217, 8219, 8223, 8224, 8226. The 82xx
-  ones are probably battle or minigame lines (guess); find their callers before calling them unused.
+- 22 clips are played by no scene, all in the menus: 8110, 8201-8217, 8219, 8223, 8224, 8226. The 82xx ones are the lines of the メタモル図鑑 profiles (read in the code: table at `0x80059CBC`, 21 x u16, exactly these 21, one
+  per profile, played with circle on an open card). 8110 is the title call (`0x800174E0` case 5). Six story lines
+  (1084, 2117, 3112, 4147, 5098, 7154) play only after the best battle result (op 27, way 1).
+- To hear or see a clip: `clip_<id>` or, in its scene, `s<scene>_c<id>` (`scenes.md`, Warps).
 
 ## Spoken movies
 

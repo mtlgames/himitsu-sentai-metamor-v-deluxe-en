@@ -6,7 +6,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> `build/metamorv_d1_en.cue`/`.bin` and `build/metamorv_d2_en.cue`/`.bin` (checks the dumps against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/metamorv_d1_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu; same route works on disc 2)
-- Warp:     phase 2 adds `tools/debug/` (never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/metamorv_d1_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='s105_c1025'" --var RUN=1 --frames 3000 --sheet --shot-every 300` (names in the script's header; never ask the user to play to a scene)
+- States:   `python -X utf8 tools/debug/regen.py [--resume]` (all scenes of both discs + edited saves, ~6 min; states in `work/states/d1|d2`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`; then `fetch_emu.py` (skill `scripts/`) for `pcsx`, `psx-bios`, `mkpsxiso`, `xdelta3`, `armips`; copy `tools/emu-config/pcsx.json` into `tools/pcsx/`.

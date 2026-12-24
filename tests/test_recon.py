@@ -24,6 +24,20 @@ def test_every_scene_decodes_and_plays_known_clips():
             assert op != scenes.VOICE or scenes.word(args) in clips, fid
 
 
+def test_jumps_land_on_opcodes():
+    """a wrong opcode length hides whatever it swallows; only the menu's clips (8xxx) are played by no scene"""
+    played = set()
+    for fid, (_, b) in scenes.scenes().items():
+        code = scenes.decode(b)
+        starts = {pc for pc, *_ in code} | {0x10000}  # 0x10000: op 19's filler for an answer that can't happen
+        played |= {scenes.word(a) for _, op, a in code if op == scenes.VOICE}
+        for pc, op, args in code:
+            if op in (scenes.GOTO, 0x19, 0x27, 0x30):
+                after = pc + scenes.LENGTH[op]
+                assert all(after + scenes.word(args[k:]) in starts for k in range(0, len(args), 2)), (fid, hex(pc))
+    assert all(c // 1000 == 8 for c in set(discdata.voice_clips()) - played)
+
+
 def test_voice_groups_inside_their_file():
     for cid, (f, sector, channel, size) in discdata.voice_clips().items():
         path = discdata.tree(discdata.voice_disc(f)) / f"S{f:03}.SXA"

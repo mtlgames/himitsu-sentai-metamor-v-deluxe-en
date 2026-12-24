@@ -14,6 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | [files.md](files.md) | disc files, index tables, FEY compression, free space | verified, except SND.DAT and the EXE zero runs |
 | [text.md](text.md) | strings, control codes, how they are reached | verified; the debug font source is a guess |
-| [scenes.md](scenes.md) | scene bytecode, debug menu | lengths verified, few meanings known |
+| [scenes.md](scenes.md) | scene bytecode, game modes, state addresses, warps | main ops verified |
+| [save.md](save.md) | memory card layout, save editor | verified |
 | [voice.md](voice.md) | voice clips, movies, subtitle plan | clip tables verified |
 | [graphics.md](graphics.md) | every picture with Japanese text, image formats | sources verified, some readings unsure |
