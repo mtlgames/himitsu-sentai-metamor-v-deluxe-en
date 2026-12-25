@@ -1,6 +1,7 @@
 """Every text with the box it is shown in, for the skill's boxes.py: phase 5's check.
 
-    python -X utf8 tools/boxtext.py     write work/qa/boxtext.tsv, then run boxes.py on it and docs/boxes.tsv
+    python -X utf8 tools/boxtext.py [--boot]    write work/qa/boxtext.tsv, then run boxes.py on it and docs/boxes.tsv
+                                                --boot also starts both marker discs up to the title menu
 Subtitles are listed page by page, as they wrap on screen.
 """
 import re
@@ -56,8 +57,13 @@ def rows():
 def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("".join("\t".join(r) + "\n" for r in rows()), encoding="utf-8", newline="\n")
-    return subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/boxes.py"), str(OUT), str(BOXES),
-                           "--root", str(ROOT)]).returncode
+    jobs = [["boxes.py", OUT, BOXES, "--root", ROOT]]
+    if "--boot" in sys.argv:
+        jobs += [["emu.py", f"build/metamorv_d{d}_marker.cue", "--out", f"work/qa/smoke_{d}marker", "--route", "tools/routes/boot.txt",
+                  "--smoke"] for d in (1, 2)]
+    running = [subprocess.Popen([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / j[0]), *map(str, j[1:])], cwd=ROOT)
+               for j in jobs]
+    return 1 if any([p.wait() for p in running]) else 0
 
 
 if __name__ == "__main__":

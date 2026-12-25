@@ -1,7 +1,7 @@
 # group	wrap (px = our own pixel layout)	pixels a line, or cells	shot of the marker build	note
 battle_label	px	152	work/qa/shots/box/battle_label.png	plate 176x24 (B.D, 1011-1017), one line; text up to 152 px between the gold ends
 boot_check	px	-	work/qa/shots/box/boot_check.png	STR9999, 128x96 sheet: two small lines, about 60 px each; also the loading bar of a scene warp
-card_title	none	44	work/qa/shots/box/card_title.png	save title, one line, Shift-JIS full-width letters: 22 fit for sure (the original's length); the field holds 32. The bar was seen, the title in it was not
+card_title	none	42	work/qa/shots/box/card_title.png	save title, one line, Shift-JIS full-width letters: 21 fit for sure (the original's length); the field holds 32. The bar was seen, the title in it was not
 cast_caption	px	240	work/qa/shots/box/cast_caption.png	256x128 picture, two lines (name, actor); keep the English in the top 90 rows, subtitles cover the rest
 choice_screen	px	-	work/qa/shots/box/choice_screen.png	sheet of sprites (2000@e100 256 wide, 2000@4193d 144 wide): each word keeps its own rectangle
 clear_save	px	224	work/qa/shots/box/clear_save.png	STR8000, 256 wide, 4 bits: messages of one to three 12-row lines on a flat panel
@@ -17,8 +17,8 @@ place_name	px	116	work/qa/shots/box/place_name.png	plate 120x16, one line, centr
 preview_title	px	260	work/qa/shots/box/preview_title.png	264x50, 15-bit, the same picture in six scenes
 profile_card	px	185	work/qa/shots/box/profile_card.png	320x240 card: name line, then up to nine lines 17 rows apart from x 110 to x 295
 prop	px	-	work/qa/shots/box/prop.png	text on things in a picture: each keeps its own place
-save_menu	px	216	work/qa/shots/box/save_menu.png	2003, 256 wide: rows of 216x16, はい and いいえ plates 60 px, messages one line of 216 px
-save_message	px	150	work/qa/shots/box/save_message.png	2005: 152 wide, two lines
+save_menu	px	216	work/qa/shots/box/save_menu.png	2003, 256 wide: rows of 216x16, はい and いいえ plates 60 px, the two ファイルを選んで lines 216 px, other messages 90 to 200 px in two columns, each in its own rectangle
+save_message	px	150	work/qa/shots/box/save_message.png	2005: 152 wide, one to three lines of 14 rows (a card that is not formatted, on saving)
 story_choice	px	300	work/qa/shots/box/story_choice.png	160x32 block shown as one 320x16 line: upper half = left
 sub_film	px	300	work/qa/shots/box/sub_film.png	subtitles over battle films: 300 px a line, two lines a page, bottom row 226
 sub_land	px	300	work/qa/shots/box/sub_land.png	subtitles in Metamor Land: as sub_story
