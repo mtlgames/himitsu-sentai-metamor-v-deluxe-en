@@ -11,6 +11,7 @@ colours, each changed pixel gets the nearest colour the picture has.
 import hashlib
 import os
 import re
+import struct
 import sys
 from dataclasses import dataclass
 from functools import lru_cache
@@ -30,7 +31,7 @@ CLEAR = (255, 0, 255)  # how a see-through pixel looks in the PNGs, and what to 
 PLATE = 120 * 16
 SLOT = 0x10000  # BG.D
 # pixels a row, by file or by source; the other raw files are 256, the other blocks are guessed
-WIDTH = {2000: 160, 2005: 152, 9999: 128, 3001: 256, "STR2000@e100": 256, "STR2000@4193d": 144,
+WIDTH = {2000: 160, 2005: 152, 9999: 128, 3001: 256, "STR2000@e100": 256, "STR2000@fff0": 256, "STR2000@4193d": 144,
          **dict.fromkeys(range(1001, 1008), 216), **dict.fromkeys(range(1011, 1018), 176), **dict.fromkeys(range(3010, 3014), 224)}
 BD_LABELS = 176  # B.D blocks: 256 a row, then attack names 176 wide from byte 95 x 256 (block 0x600) or 350 x 256
 
@@ -50,7 +51,7 @@ SHEETS = {3001: (8, {"a": [(0, 180, 256)], "b": [(59904, 70, 240)], "c": [(76704
 def pictures():
     """sources() as the names of PNGs"""
     names = {s: [f"{s}@{k}" for k in SHEETS[fid_of(s)][1]] if s[:3] == "STR" and fid_of(s) in SHEETS else [s] for s in sources() if s != "MET"}
-    return sorted({n for v in names.values() for n in v} - PREVIEWS | {"BD@600t"})  # t: the numbers and 信頼 before the plates
+    return sorted({n for v in names.values() for n in v} - PREVIEWS | {"BD@600t", "STR2000@fff0"})  # t: 信頼; fff0: HUD names
 
 
 def sources():
@@ -72,17 +73,53 @@ def packed(data, pack):
     return out
 
 
-def replace(b, at, data):
-    """file b with the FEY block at `at` holding `data` instead; the block must not outgrow its place"""
+def table_spec(fid):
+    """(table offset, entries, data base, RAM budget) for files whose FEY blocks are indexed by an offset table."""
+    if fid == 2000:
+        return 0xE000, 64, 0xE100, 0x50000
+    if isinstance(fid, int) and 101 <= fid <= 799:
+        return 0x2000, 128, 0x2800, 0xA6000
+    return None
+
+
+def replace(b, at, data, fid=None):
+    """file b with the FEY block at `at` holding `data` instead; grows indexed files and updates their offset table"""
     old, end = fey.decompress(b, at)
     if len(data) != len(old):
         raise ValueError(f"block {at:#x}: {len(data)} bytes, was {len(old)}")
     new = packed(data, fey.compress_pairs)
     if len(new) > end - at:
         new = packed(data, fey.compress_tight)
-    if len(new) > end - at:
+    if len(new) <= end - at:
+        return b[:at] + new + bytes(end - at - len(new)) + b[end:]
+    spec = table_spec(fid)
+    if spec is None:
         raise ValueError(f"block {at:#x}: packs to {len(new)}, place for {end - at}")
-    return b[:at] + new + bytes(end - at - len(new)) + b[end:]
+    tbl_off, count, base, limit = spec
+    entries = list(struct.unpack_from(f"<{count}I", b, tbl_off))
+    n = next((i for i in range(1, count) if entries[i] == 0), count)
+    if any(entries[n:]):
+        raise ValueError(f"file {fid}: unexpected non-zero entry after {n}")
+    if not any(at in (base + o, base + o + 0x200) for o in entries[:n]):
+        raise ValueError(f"file {fid}: block {at:#x} is not in its offset table")
+    last_off = base + entries[n - 1]
+    last_blk = last_off if b[last_off:last_off + 3] == b"FEY" else last_off + 0x200
+    _, last_end = fey.decompress(b, last_blk)
+    if any(b[last_end:]):
+        raise ValueError(f"file {fid}: non-zero data after last block at {last_end:#x}")
+    delta = len(new) - (end - at)
+    for i in range(n):
+        if base + entries[i] >= end:
+            entries[i] += delta
+    out = bytearray(b[:at] + new + b[end:])
+    struct.pack_into(f"<{count}I", out, tbl_off, *entries)
+    trim = min(delta, len(b) - last_end)
+    if trim:
+        del out[len(out) - trim:]
+    out += bytes(-len(out) % 2048)
+    if len(out) > limit:
+        raise ValueError(f"file {fid}: grew to {len(out):#x}, RAM limit {limit:#x}")
+    return bytes(out)
 
 
 def label(img, text, ink, paper, step=24):
@@ -228,7 +265,7 @@ def palette(source, files, bd):
     else:
         off = {"STR2002": 0x2200, "STR2003": 0x2400, "STR2005": 0x2400}.get(name, 0)
         if name == "STR2000" and at != "e100":
-            off = 0x2600 if at == "4193d" else 0x1E00
+            off = 0x200 if at == "fff0" else 0x2600 if at == "4193d" else 0x1E00
     return None if off is None else files[fid][off:off + 512]
 
 
@@ -304,7 +341,7 @@ def from_rgb(pic, rgb):
 
 def english(files, bg, bd):
     """({changed file id: bytes}, BG.D, B.D) with every picture of work/gfx/en/ in place of the Japanese one"""
-    out, bg = {}, bytearray(bg)
+    out, bg, fey_jobs = {}, bytearray(bg), {}
     for path in sorted((discdata.ROOT / "work/gfx/en").glob("*.png")):
         pic = picture(path.stem)
         new = from_rgb(pic, np.asarray(Image.open(path).convert("RGB")))
@@ -328,20 +365,32 @@ def english(files, bg, bd):
                 if p.file == "BG":
                     bg[p.start:p.start + len(raw)] = raw
                     continue
-                b = bd if p.file == "BD" else out.get(p.file, files.get(p.file))
                 if p.at is None:
+                    b = bd if p.file == "BD" else out.get(p.file, files.get(p.file))
                     b = b[:p.start] + raw + b[p.start + len(raw):]
+                    if p.file == "BD":
+                        bd = b
+                    else:
+                        out[p.file] = b
                 else:
-                    old, _ = fey.decompress(b, p.at)
-                    data = old[:p.start] + raw + old[p.start + len(raw):]
-                    # a plate can be in its scene more than once
-                    twins = [q for q, d in gfxdump.blocks(b) if d == old] if len(old) == PLATE else [p.at]
+                    src = bd if p.file == "BD" else files[p.file]
+                    old, _ = fey.decompress(src, p.at)
+                    # a plate can be in its scene more than once; resolve twins on the original file before any shifts
+                    twins = [q for q, d in gfxdump.blocks(src) if d == old] if len(old) == PLATE else [p.at]
                     for q in twins:
-                        b = replace(b, q, data)
-                if p.file == "BD":
-                    bd = b
-                else:
-                    out[p.file] = b
+                        fey_jobs.setdefault((p.file, q), []).append((p.start, raw))
+    # descending offset order per file: growing a later FEY block never shifts an earlier block's original offset
+    for (fid, q), patches in sorted(fey_jobs.items(), key=lambda item: (str(item[0][0]), -item[0][1])):
+        b = bd if fid == "BD" else out.get(fid, files[fid])
+        old, _ = fey.decompress(b, q)
+        data = bytearray(old)
+        for start, raw in patches:
+            data[start:start + len(raw)] = raw
+        b = replace(b, q, bytes(data), fid)
+        if fid == "BD":
+            bd = b
+        else:
+            out[fid] = b
     return out, bytes(bg), bd
 
 

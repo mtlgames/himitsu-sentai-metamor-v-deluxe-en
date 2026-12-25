@@ -31,7 +31,7 @@ Formats (verified: they render correctly):
 | Cast captions | 101 (six blocks, 256x128) | 新条咲慧, 佐山捺紀, 南百合麗子, 高杜くるみ, 友恵もえ子, 大紋寺長官, each with 声・ and the actor |
 | Location plates | 35 blocks, 120x16 | see below |
 | Story choices | 2000 (22 blocks, 160x32) | see below |
-| Story choice screen parts | 2000 at 0xE100, 0x4193D | character names, a heading plate |
+| Story choice screen parts & HUD | 2000 at 0xE100, 0xFFF0, 0x4193D | character names (choices & trust bar), a heading plate |
 | Keyword buttons | 1001-1007 | the 12 keywords of an episode |
 | Battle commands | 1011-1017, B.D at 0x600 and the 0x8E00 + n x 0x20000 blocks | weapon and 必殺 / 超必殺 names, 使用出来ません, 信頼 |
 | Profiles (メタモル図鑑) | 4010-4210, 21 cards, three strips each | a full page of facts per character: the largest block of text on the discs |

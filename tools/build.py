@@ -14,6 +14,8 @@ sys.path.append(str(Path(__file__).resolve().parent))
 import check_rom  # noqa: E402
 import discdata  # noqa: E402
 import gfx  # noqa: E402
+import letter  # noqa: E402
+import movie  # noqa: E402
 import scenes  # noqa: E402
 import subfont  # noqa: E402
 import subs  # noqa: E402
@@ -99,6 +101,10 @@ def edit(kind):
     if kind == "marker":
         pictures, bg, bd = gfx.marker(old[2] | old[1], *((discdata.tree(1) / n).read_bytes() for n in ("BG.D", "B.D")))
         shared = {"BG.D": bg, "B.D": bd}
+    else:
+        letter.main()
+        pictures, bg, bd = gfx.english(old[2] | old[1], *((discdata.tree(1) / n).read_bytes() for n in ("BG.D", "B.D")))
+        shared = {"BG.D": bg, "B.D": bd, "MET.1": movie.build().read_bytes()}
     for disc in DISCS:
         files = {i: pictures.get(i, b) for i, b in old[disc].items()}
         files = {i: sub.scene(i, b) if scenes.is_scene(i) else b for i, b in files.items()}

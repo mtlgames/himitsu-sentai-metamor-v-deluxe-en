@@ -36,3 +36,31 @@ def test_english_lands(tmp_path, monkeypatch):
         new = new.copy()
         new[4:8, 10:40] = old[4:8, 10:40]
         assert (new == old).all(), s
+
+
+def test_replace_grows_indexed_blocks():
+    """Growing a FEY block in a scene file or STR2000 shifts later entries in its offset table and keeps untouched blocks intact."""
+    import struct
+    import fey
+    files, _, _ = gfx.original()
+    rng = np.random.default_rng(7)
+    for fid, at in ((102, 0xB697), (2000, 0x3C56E)):
+        orig = files[fid]
+        old, end = fey.decompress(orig, at)
+        noisy = rng.integers(0, 200, len(old), dtype=np.uint8).tobytes()  # incompressible, forces growth
+        grown = gfx.replace(orig, at, noisy, fid)
+        assert fey.decompress(grown, at)[0] == noisy
+        tbl_off, count, base, limit = gfx.table_spec(fid)
+        assert len(grown) <= limit and len(grown) % 2048 == 0
+        o_ent = struct.unpack_from(f"<{count}I", orig, tbl_off)
+        n_ent = struct.unpack_from(f"<{count}I", grown, tbl_off)
+        n = next((i for i in range(1, count) if o_ent[i] == 0), count)
+        for k in range(n):
+            oa, na = base + o_ent[k], base + n_ent[k]
+            if oa == at or oa + 0x200 == at:
+                continue
+            if orig[oa:oa + 3] == b"FEY":
+                assert fey.decompress(grown, na)[0] == fey.decompress(orig, oa)[0]
+            elif orig[oa + 0x200:oa + 0x203] == b"FEY":
+                assert grown[na:na + 0x200] == orig[oa:oa + 0x200]
+                assert fey.decompress(grown, na + 0x200)[0] == fey.decompress(orig, oa + 0x200)[0]

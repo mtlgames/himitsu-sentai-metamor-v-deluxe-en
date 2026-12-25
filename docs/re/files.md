@@ -36,6 +36,13 @@ Header `FEY` + type byte (1 or 2). `fey.compress()` writes type 2 and decompress
 reproduce the original packer's bytes. `compress_pairs()` writes type 1; `compress_tight()` does too, slower, and packs smaller
 than the game did, so a redrawn picture fits its old place. Raw 512-byte palettes often sit right before a block.
 
+FEY block offset tables (verified across all 127 scenes, `STR2000`, and in-game `regen.py`):
+- Scene files `101`-`799`: 128 little-endian u32 offsets at `0x2000`-`0x21FF`, relative to `0x2800` (pointing to the FEY block
+  or to its preceding 512-byte palette). Loads at `0x80150000`, RAM budget `0xA6000` (before the save block at `0x801F6000`).
+- `STR2000`: 64 little-endian u32 offsets at `0xE000`-`0xE0FF`, relative to `0xE100` (46 entries used). Loads at `0x80100000`,
+  RAM budget `0x50000` (before scene loads at `0x80150000`). `gfx.replace()` grows overflowing blocks in these indexed files
+  and updates their tables cleanly (`tests/test_gfx.py`).
+
 ## Free space
 
 - RAM `0x800B2280-0x800CA000` (97,664 bytes): filled with 0xA5 and never written on six routes (story, battle, zukan,

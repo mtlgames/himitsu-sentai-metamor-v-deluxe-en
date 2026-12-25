@@ -5,6 +5,7 @@ Each picture starts from the Japanese one on the disc (gfx.picture), so nothing 
 Text too wide for its place is squeezed, never cut; below MIN_SQUEEZE it is an error: shorten the text.
 Fonts: docs/fonts.md. Layouts: docs/re/graphics.md.
 """
+import hashlib
 import re
 import sys
 import unicodedata
@@ -418,6 +419,18 @@ def talk_sheet(img, t, source):
     flat(img, 174, 217, 234, 246)
     put(img, start, 173, 235, 230, size=16)
     put(img, menu.capitalize(), 173, 235, 244, size=16)
+
+
+def hud_frame(img, t, source):
+    """STR2000@fff0: the four friends' names under the hearts on the story HUD"""
+    names = script()["STR2000@e100"]
+    for n, ybase, x0, x1, y0, y1 in (
+        (6, 112, 16, 54, 138, 154), (7, 112, 89, 128, 138, 154),
+        (8, 168, 4, 42, 194, 210), (9, 168, 77, 116, 194, 210),
+    ):
+        for y in range(y0, y1):
+            img[y, x0:x1] = img[ybase + (y - ybase) % 16, x0:x1]
+        put(img, names[n], x0, x1 - 1, y1 - 3, TIGHT, 14, WHITE, "r", edge=CREDIT_EDGE)
 
 
 def forge(img, t, source):
@@ -889,7 +902,7 @@ KINDS = [
     (r"BG19$", street), (r"BG20$", timetable),
     (r"STR60[01]1$", heading), (r"STR703@", headline), (r"STR707@", visiting_card), (r"STR105@", film_poster),
     (r"STR301\d", music), (r"STR100\d", keywords), (r"BD@600t", trust), (r"BD@", attacks), (r"STR101\d$", flashing), (r"STR\d{3}$", place),
-    (r"STR2000@(3|40|41250)", choice), (r"STR2000@e100", talk_sheet), (r"STR2000@4193d", forge), (r"STR2002", title_menu),
+    (r"STR2000@(3|40|41250)", choice), (r"STR2000@e100", talk_sheet), (r"STR2000@fff0", hud_frame), (r"STR2000@4193d", forge), (r"STR2002", title_menu),
     (r"STR2003", save_menu), (r"STR2005|STR3001@i", format_card), (r"STR8000", clear_save), (r"STR9999", boot), (r"STR5001", swap),
     (r"STR5004", swap_text), (r"STR3001@[cd]", headings), (r"STR101@", cast), (r"STR6999", credits), (r"STR4\d\d0", profile),
     (r"BG(85|88|9\d|10[03])$", title_card), (r"BG10[69]$", end_card),
@@ -907,11 +920,26 @@ def draw(source):
     return img.round().clip(0, 255).astype(np.uint8)
 
 
-def main(names=()):
+def stamp():
+    h = hashlib.sha1()
+    files = [Path(__file__), Path(gfx.__file__), *sorted((ROOT / "script/graphics").glob("*.tsv")),
+             *sorted((ROOT / "fonts").glob("*.ttf"))]
+    for p in files:
+        h.update(p.read_bytes().replace(b"\r\n", b"\n"))
+    return h.hexdigest()
+
+
+def main(names=(), force=False):
     """draws everything (or `names`); returns the sources nothing draws"""
     OUT.mkdir(parents=True, exist_ok=True)
+    mark = OUT / "stamp"
+    if not names and not force and mark.exists():
+        head, *saved = mark.read_text(encoding="utf-8").splitlines()
+        if head == stamp() and all((OUT / f"{s}.png").exists() for s in set(gfx.pictures()) - set(saved)):
+            return saved
     missing = []
     if not names:
+        mark.unlink(missing_ok=True)
         for old in OUT.glob("*.png"):
             old.unlink()
     for s in names or gfx.pictures():
@@ -920,8 +948,11 @@ def main(names=()):
             missing.append(s)
         else:
             Image.fromarray(img).save(OUT / f"{s}.png")
+    if not names:
+        mark.write_text("\n".join([stamp(), *missing]), encoding="utf-8", newline="\n")
     return missing
 
 
 if __name__ == "__main__":
-    print("not drawn:", *main(sys.argv[1:]))
+    args = [a for a in sys.argv[1:] if a != "--force"]
+    print("not drawn:", *main(args, "--force" in sys.argv[1:]))
