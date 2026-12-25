@@ -33,12 +33,14 @@ File read is `0x800235FC`; block loader `0x80037740`; decompressor `0x80037468`;
 ## FEY compression (verified: all 3,495 blocks decode; `tests/test_recon.py` round-trips)
 
 Header `FEY` + type byte (1 or 2). `fey.compress()` writes type 2 and decompresses back to the same bytes; it does not
-reproduce the original packer's bytes. Raw 512-byte palettes often sit right before a block.
+reproduce the original packer's bytes. `compress_pairs()` writes type 1; `compress_tight()` does too, slower, and packs smaller
+than the game did, so a redrawn picture fits its old place. Raw 512-byte palettes often sit right before a block.
 
 ## Free space
 
 - RAM `0x800B2280-0x800CA000` (97,664 bytes): filled with 0xA5 and never written on six routes (story, battle, zukan,
-  music, load, the locked `???` button), `tools/debug/ramtrap.lua`. **Verified for those routes only**: not covered are Metamor Land, the
-  disc swap, the credits and disc 2.
+  music, load, the locked `???` button), `tools/debug/ramtrap.lua`. With the subtitle engine in it
+  (`0x800B2300-0x800BE000`), `subwatch.lua` saw no overwrite in Metamor Land, the disc swap, the credits, and an ending and a
+  battle of disc 2 either.
 - EXE zero runs (`0x80071FDD`, 4,203 bytes; `0x800733D8`, 1,056) are candidates only. Not trapped.
 - Disc: 229,021 and 202,716 sectors used of about 333,000, so there is room for bigger files on both.

@@ -47,8 +47,13 @@ number: `STR2000@3c0f3_01` = STR.D file 2000, FEY block at 0x3C0F3; `BG85` = BG.
 Layouts found while reading them:
 
 - 2000 story choices: 160x32, really one 320x16 line in two halves (upper half = left). `と連れてくる` is the game's own typo for を.
-- 1001-1007: the 12 keywords of episodes 1-7 (1007 = the special episode). 1011-1017 and the last 84 rows (from byte 350 x 256)
-  of each B.D 0x8E00 block: 176 wide, labels 24 rows apart. B.D 0x600, from byte 95 x 256: the same, ten weapon and 必殺 labels.
+- 1001-1007: the 12 keywords of episodes 1-7 (1007 = the special episode), 72 wide, 16 rows each. 1011-1017 and the last 84 rows
+  (from byte 350 x 256) of each B.D 0x8E00 block: 176 wide, labels 24 rows apart. B.D 0x600, from byte 95 x 256: the same, ten
+  weapon and 必殺 labels.
+- 3010-3013: 224 wide, 12 titles of 16 rows each. 2000 at 0xE100: 256 wide. 2000 at 0x4193D: 144 wide. All widths are in
+  `gfx.WIDTH`, **verified**: every one shows its marker in place in the marker build. 3001 mixes several widths, not worked out.
+- Room to put a picture back: a block must fit its old place. `gfx.replace()` uses the quick packer, then `fey.compress_tight()`,
+  which packs the untouched B.D blocks 4-8% smaller than the game did.
 - 8000: 4 bits per pixel, 256 wide, palette in the first 32 bytes. 2002 and 2003: 256 wide. 2005: 152 wide. 6999 blocks: each has its
   own width, 96 to 250.
 - 5004 + 5005: 15-bit, 128 + 104 pixels side by side; a spare digit `2` at the bottom replaces the `1` in DISC 1.
@@ -75,5 +80,6 @@ Already English or invented script, nothing to do: BG.D 18 (castle sign), 21 (ST
 - The movies were sampled about once a second, so a caption shorter than that could be missed.
 - 1001-1007 and 2004 were seen without their real palettes. 6001-6036 are the credit pictures: only 6001 shows readable
   text; 6036 shows part of the logo.
-- Metamor Land, the disc swap, the credits and the ending were surveyed from the files, not by playing them. Check them
-  against the marker build in phase 5.
+- Metamor Land, the disc swap, the first 12,000 frames of the credits and the clear-data save were checked in the marker build.
+  The rest of the credits and the profile and music pages past the first were only surveyed from the files.
+- The cast captions of scene 101 reach down into the subtitle rows: draw the English in the top 90 rows of their pictures.

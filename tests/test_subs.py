@@ -86,6 +86,15 @@ def test_every_spoken_line_has_its_page(marker):
     assert missing == []
 
 
+def test_save_title():
+    old = discdata.exe()
+    new = build.save_title(old, "Quick Fox 1")
+    assert new[0x26D4:0x26D4 + 42].decode("cp932").rstrip("\0") == "Ｑｕｉｃｋ　Ｆｏｘ　１"
+    assert new[:0x26D4] + new[0x26D4 + 42:] == old[:0x26D4] + old[0x26D4 + 42:]
+    with pytest.raises(ValueError):
+        build.save_title(old, "x" * 22)
+
+
 def test_exe_changes_only_the_hooks(marker):
     old, new = discdata.exe(), marker[1]
     for at, size in HOOKS:

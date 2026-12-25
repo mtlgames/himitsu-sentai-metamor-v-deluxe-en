@@ -1,0 +1,29 @@
+# group	wrap (px = our own pixel layout)	pixels a line, or cells	shot of the marker build	note
+battle_label	px	152	work/qa/shots/box/battle_label.png	plate 176x24 (B.D, 1011-1017), one line; text up to 152 px between the gold ends
+boot_check	px	-	work/qa/shots/box/boot_check.png	STR9999, 128x96 sheet: two small lines, about 60 px each; also the loading bar of a scene warp
+card_title	none	44	work/qa/shots/box/card_title.png	save title, one line, Shift-JIS full-width letters: 22 fit for sure (the original's length); the field holds 32. The bar was seen, the title in it was not
+cast_caption	px	240	work/qa/shots/box/cast_caption.png	256x128 picture, two lines (name, actor); keep the English in the top 90 rows, subtitles cover the rest
+choice_screen	px	-	work/qa/shots/box/choice_screen.png	sheet of sprites (2000@e100 256 wide, 2000@4193d 144 wide): each word keeps its own rectangle
+clear_save	px	224	work/qa/shots/box/clear_save.png	STR8000, 256 wide, 4 bits: messages of one to three 12-row lines on a flat panel
+credits	px	-	work/qa/shots/box/credits.png	STR6999: each block has its own width, 96 to 250 px, one or two lines
+credits_title	px	200	work/qa/shots/box/credits_title.png	STR6001: one centred word under the logo
+disc_swap	px	220	work/qa/shots/box/disc_swap.png	5001 heading 220 px; 5004+5005 panel 232 px, two lines
+end_card	px	90	work/qa/shots/box/end_card.png	BG106, BG109: one line under the small logo
+keyword	px	60	work/qa/shots/box/keyword.png	plate 72x16, one line, 60 px inside
+land_title	px	240	work/qa/shots/box/land_title.png	BG118: a curved heading and the name in the logo
+music_title	px	200	work/qa/shots/box/music_title.png	3010-3013: 224x16 rows, one line, number at the left in the same row
+opening_movie	px	300	work/qa/shots/box/opening_movie.png	24-bit film: captions and song lines go into the frames, not through the subtitle engine
+place_name	px	116	work/qa/shots/box/place_name.png	plate 120x16, one line, centred
+preview_title	px	260	work/qa/shots/box/preview_title.png	264x50, 15-bit, the same picture in six scenes
+profile_card	px	185	work/qa/shots/box/profile_card.png	320x240 card: name line, then up to nine lines 17 rows apart from x 110 to x 295
+prop	px	-	work/qa/shots/box/prop.png	text on things in a picture: each keeps its own place
+save_menu	px	216	work/qa/shots/box/save_menu.png	2003, 256 wide: rows of 216x16, はい and いいえ plates 60 px, messages one line of 216 px
+save_message	px	150	work/qa/shots/box/save_message.png	2005: 152 wide, two lines
+story_choice	px	300	work/qa/shots/box/story_choice.png	160x32 block shown as one 320x16 line: upper half = left
+sub_film	px	300	work/qa/shots/box/sub_film.png	subtitles over battle films: 300 px a line, two lines a page, bottom row 226
+sub_land	px	300	work/qa/shots/box/sub_land.png	subtitles in Metamor Land: as sub_story
+sub_menu	px	300	work/qa/shots/box/sub_menu.png	subtitles in the menus: 300 px a line, two lines a page, bottom row 226
+sub_story	px	300	work/qa/shots/box/sub_story.png	subtitles in scenes: 300 px a line, two lines a page, bottom row 184, or 168 while a plate shows
+title_art	px	-	work/qa/shots/box/title_art.png	3001: logo and headings; rows of several widths, see graphics.md
+title_card	px	250	work/qa/shots/box/title_card.png	BG.D 85-103, 320x240: episode number and a title of up to four lines
+title_menu	px	64	work/qa/shots/box/title_menu.png	2002: oval 88x26 with 64 px of text; green plates 76x16 with 60 px

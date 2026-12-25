@@ -17,4 +17,5 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [scenes.md](scenes.md) | scene bytecode, game modes, state addresses, warps | main ops verified |
 | [save.md](save.md) | memory card layout, save editor | verified |
 | [voice.md](voice.md) | voice clips, movies, subtitle plan | clip tables verified |
+| [subtitles.md](subtitles.md) | the subtitle engine we add: hooks, timing, RAM, limits | verified |
 | [graphics.md](graphics.md) | every picture with Japanese text, image formats | sources verified, some readings unsure |

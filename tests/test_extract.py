@@ -69,7 +69,9 @@ def test_text_pictures_exist_and_repack(files):
 
 
 def test_every_location_plate_is_listed(files):
-    plates = {n for n, b in files.items() if n < 900 for _, x in gfxdump.blocks(b) if len(x) == 120 * 16}
+    size = (120 * 16).to_bytes(4, "little")  # in the block header: only blocks that say so need unpacking
+    plates = {n for n, b in files.items() if n < 900 for m in re.finditer(b"FEY[\x01\x02]" + re.escape(size), b)
+              if len(fey.decompress(b, m.start())[0]) == 120 * 16}
     assert plates and plates <= {int(s) for s in sources() if s.isdigit()}
 
 

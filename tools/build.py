@@ -13,9 +13,11 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent))
 import check_rom  # noqa: E402
 import discdata  # noqa: E402
+import gfx  # noqa: E402
 import scenes  # noqa: E402
 import subfont  # noqa: E402
 import subs  # noqa: E402
+import transcript  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DISCS = (1, 2)
@@ -76,15 +78,35 @@ def assemble(exe, resident, work):
     return new[:0x1C] + struct.pack("<I", len(new) - 2048) + new[0x20:]
 
 
+def save_title(exe, text):
+    """the EXE with `text` as the memory-card title: full-width letters, the only ones every console's card screen shows"""
+    at, old = 0x26D4, "ひみつ戦隊　メタモルファイブ　セーブデータ".encode("cp932")
+    if exe[at:at + len(old)] != old:
+        raise ValueError("the save title is not where it was")
+    new = "".join("　" if c == " " else chr(ord(c) + 0xFEE0) if "!" <= c <= "~" else c for c in text).encode("cp932")
+    if len(new) > len(old):
+        raise ValueError(f"save title {text!r}: {len(new) // 2} letters, room for {len(old) // 2}")
+    return exe[:at] + new.ljust(len(old), b"\0") + exe[at + len(old):]
+
+
 def edit(kind):
     """{disc: {file name: new bytes}}"""
     rows = subs.script()
     sub = subs.Subs(subs.marker(rows) if kind == "marker" else rows)
     exe, new = discdata.exe(), {}
+    old = {disc: discdata.str_files(disc) for disc in DISCS}
+    pictures, shared = {}, {}
+    if kind == "marker":
+        pictures, bg, bd = gfx.marker(old[2] | old[1], *((discdata.tree(1) / n).read_bytes() for n in ("BG.D", "B.D")))
+        shared = {"BG.D": bg, "B.D": bd}
     for disc in DISCS:
-        files = {i: sub.scene(i, b) if scenes.is_scene(i) else b for i, b in discdata.str_files(disc).items()}
+        files = {i: pictures.get(i, b) for i, b in old[disc].items()}
+        files = {i: sub.scene(i, b) if scenes.is_scene(i) else b for i, b in files.items()}
         data, exe = discdata.pack_str(disc, files, exe)
-        new[disc] = {"STR.D": data}
+        new[disc] = {"STR.D": data, **shared}
+    title = "[80011ed4] Quick Fox" if kind == "marker" else transcript.read(ROOT / "script/exe.tsv")[0]["en"]
+    if title:
+        exe = save_title(exe, title)
     work = ROOT / f"work/asm_{kind}"
     exe = assemble(exe, sub.resident, work)
     (work / "clips").mkdir(exist_ok=True)

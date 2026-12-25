@@ -2,7 +2,8 @@
 
     python -X utf8 tools/debug/regen.py [--resume]     run scene_states.py on both scene lists and the edited saves;
                                                        states and proof shots land in work/states/d1 and d2
-    python -X utf8 tools/debug/regen.py --write        rewrite scenes_d1.tsv and scenes_d2.tsv from the discs
+    python -X utf8 tools/debug/regen.py --marker       the same on the marker build, into work/states_marker
+    python -X utf8 tools/debug/regen.py --write       rewrite scenes_d1.tsv and scenes_d2.tsv from the discs
 
 --resume skips scenes whose state is newer than the build. Exit 1 if any scene or save misses.
 """
@@ -22,7 +23,8 @@ from skill import SKILL  # noqa: E402
 
 SCRIPTS = Path(SKILL) / "scripts"
 WARP = "tools/debug/warp.lua"
-STATES, SAVES = ROOT / "work/states", ROOT / "work/saves"
+KIND = "marker" if "--marker" in sys.argv else "en"
+STATES, SAVES = ROOT / ("work/states" if KIND == "en" else "work/states_marker"), ROOT / "work/saves"
 JOBS = 5  # per disc; emu.py itself caps how many run at once on the machine
 FRAMES = 15000  # warp.lua stops as soon as the scene shows
 SCENE_ID, EPISODE, TITLE, PAUSE = 0x801F700C, 0x801F7024, 0x80073D75, 0x80073EB1
@@ -90,7 +92,7 @@ def skill(script, *args):
 def cards():
     """edited memory cards, from one the game writes now: full = 18 slots, everything at its maximum"""
     out = STATES / "_card"
-    subprocess.run(skill("emu.py", "build/metamorv_d1_en.cue", "--out", out, "--script", WARP, "--var", "SCENE='save_done'",
+    subprocess.run(skill("emu.py", f"build/metamorv_d1_{KIND}.cue", "--out", out, "--script", WARP, "--var", "SCENE='save_done'",
                          "--var", f"SCENE_FLAG={PAUSE}", "--var", "SCENE_VAL=8", "--frames", FRAMES),
                    cwd=ROOT, check=True, capture_output=True)
     SAVES.mkdir(parents=True, exist_ok=True)
@@ -117,8 +119,8 @@ def main(resume):
             if old.stat().st_mtime < (ROOT / WARP).stat().st_mtime:
                 old.unlink()
         log = open(STATES / f"d{d}.log", "w", encoding="utf-8")
-        cmd = skill("scene_states.py", "regen", path(d).relative_to(ROOT), "--rom", f"build/metamorv_d{d}_en.cue",
-                    "--warp", WARP, "--out", STATES / f"d{d}", "--jobs", JOBS, "--frames", FRAMES,
+        cmd = skill("scene_states.py", "regen", path(d).relative_to(ROOT), "--rom", f"build/metamorv_d{d}_{KIND}.cue",
+                    "--warp", WARP, "--var", f"LISTS='work/asm_{KIND}/clips/'", "--out", STATES / f"d{d}", "--jobs", JOBS, "--frames", FRAMES,
                     "--sav-cases", f"work/saves/d{d}_*.mcd", "--sav-route", LOAD, "--sav-flag", f"{PAUSE:X}=1",
                     *["--resume"] * resume)
         procs.append((d, log, subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)))

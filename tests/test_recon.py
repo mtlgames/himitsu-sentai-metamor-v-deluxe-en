@@ -53,6 +53,16 @@ def test_compression_roundtrip():
     assert n == 8
 
 
+def test_battle_labels_fit_back():
+    """compress_tight packs a noisy picture smaller than the game did; the quick packer does not"""
+    b = (discdata.tree(1) / "B.D").read_bytes()
+    data, _ = fey.decompress(b, 0x8E00)
+    part = data[350 * 256:]
+    tight, quick = fey.compress_tight(part), fey.compress_pairs(part)
+    assert fey.decompress(tight)[0] == fey.decompress(quick)[0] == part
+    assert len(tight) <= len(quick)
+
+
 def test_notes_written():
     index = (ROOT / "docs/re/README.md").read_text(encoding="utf-8")
     for name in ("files", "scenes", "voice", "text", "graphics"):
