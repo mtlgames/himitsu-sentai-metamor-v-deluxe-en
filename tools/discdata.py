@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EXE_BASE = 0x8000F800  # RAM address of file offset 0; both discs carry the same EXE
 STR_DIR = {1: (0x80059DD0, 0x9A), 2: (0x8005A508, 0xBD)}
 VOICE_DIR, VOICE_FILES = 0x8005E6DC, 8
+FILM_DIR = {1: (0x8005E74C, 66), 2: (0x8005E95C, 59)}
 XA_SECTOR = 2336
 XA_SECONDS = 4032 / 18900  # one mono 18.9 kHz sector
 
@@ -64,6 +65,31 @@ def voice_clips(b=None):
             cid, _, size = (u32(clips + i * 12 + k) for k in (0, 4, 8))
             out[cid] = (f + 1, u32(groups + i // 32 * 4) // XA_SECTOR, i % 32, size)
     return out
+
+
+def films(b=None):
+    """{film name: (disc, first sector, sectors)} of the battle movies in BM.1. The name is the id; 7 ids stand for another
+    film on disc 2, which is named "IDd2" here"""
+    b, out = b or exe(), {}
+    for disc in (1, 2):
+        addr, n = FILM_DIR[disc]
+        rows = [struct.unpack_from("<II", b, addr - EXE_BASE + i * 8) for i in range(n)]
+        size = (tree(disc) / "BM.1").stat().st_size
+        rows = sorted((off, fid) for fid, off in rows)
+        for (off, fid), (end, _) in zip(rows, rows[1:] + [(size, 0)]):
+            count, name = (end - off) // XA_SECTOR, str(fid)
+            if name in out:
+                if film_bytes(*out[name]) == film_bytes(disc, off // XA_SECTOR, count):
+                    continue
+                name += "d2"
+            out[name] = disc, off // XA_SECTOR, count
+    return dict(sorted(out.items()))
+
+
+def film_bytes(disc, first, count):
+    with open(tree(disc) / "BM.1", "rb") as f:
+        f.seek(first * XA_SECTOR)
+        return f.read(count * XA_SECTOR)
 
 
 def voice_disc(file_no):

@@ -12,7 +12,7 @@ The player sees **no string-based text** except the memory-card title. Everythin
 |---|---|---|
 | `0x80011ED4` | ひみつ戦隊　メタモルファイブ　セーブデータ | yes: save title in the BIOS memory-card screen |
 | `0x80011EBC` | `BISLPS-01626 MTMFIVE` | save file name: **do not change**, or old saves are lost |
-| `0x80010018-0x800102F0` | debug menus (戦闘デバッグ, ストーリーデバック, サウンドデバッグ, ムービーデバッグ) | no: debug mode only, leave as is |
+| `0x80010018-0x80010310` | debug menus (戦闘デバッグ, ストーリーデバック, サウンドデバッグ, ムービーデバッグ) | no: debug mode only, leave as is |
 | `0x80012440` | ０-９Ａ-Ｆ | no: number printing for the debug text |
 
 - Control codes in the debug strings: `\n` new line, `~cRGB` text colour, `%d` numbers.

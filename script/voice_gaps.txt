@@ -1,0 +1,124 @@
+# sound with no words (laughs, growls, noise): clip, start, end, what the recogniser heard. Written by transcript.py merge
+1014 0.1 2.7 ー
+1042 42.1 45.7 ...
+1045 0.1 3.4 ー
+1050 2.8 4.7 ふぁ...っ
+1051 0.1 1.6 フフフフフ
+1052 0.0 1.6 きゅーっ!
+1063 24.0 28.2 フフフフフ...
+1071 19.9 23.1 グルルルルルッ!
+1075 0.7 3.0 れろれろぉっ!
+1077 21.1 23.2 ぢゅるるるるるっ!
+1082 51.6 55.2 うっはっはっは
+2001 30.0 33.0 オイヤロォォ!
+2001 33.2 35.4 やああっ!
+2021 11.1 15.5 ギギギッ!ギギィッ!
+2033 0.1 1.6 うみゅぅ...
+2039 15.6 20.5 ゥゥゥ...ッ!
+2046 0.1 7.2 ーっ
+2054 1.6 4.4 っ!
+2055 0.1 1.8 はっはっはっ
+2096 1.9 3.8 クククク...
+2104 3.4 5.1 ギャーッ!
+2113 4.8 7.0 グルルルルルッ!
+2932 1.5 5.9 ぶじゅるるるるるっ!
+3002 0.1 2.3 ー
+3007 32.8 34.7 うわああぁぁーっ!
+3007 34.8 36.8 ああぁぁっ!
+3015 0.1 2.3 はははははははははははっ!
+3021 2.5 5.8 グアッ、グウゥゥッ...!
+3025 0.4 4.4 ...
+3040 0.1 8.0 ーっ!
+3064 0.3 7.6 はぁ、はぁ...
+3065 0.0 1.8 ...え?
+3069 0.1 3.8 うおおっ!
+3071 0.0 1.5 ーっ!
+3072 0.1 1.9 グググググ...
+3091 3.5 6.2 クワァッ!キャアアッ!
+3094 - - no words in the whole clip
+3105 27.3 29.1 ...
+3110 22.1 24.2 うみー!
+3804 2.5 6.4 なーっ!ひねぎのみっ!
+4003 0.1 4.7 ー
+4022 0.1 7.3 ーっ!
+4033 0.1 3.8 ー
+4095 51.4 54.3 そう?
+4102 4.3 6.0 あははははははははははは!
+4110 2.1 4.0 ー!
+4138 10.3 12.9 グルルルルル...
+4145 14.7 16.2 黙り黙り
+5001 0.0 6.4 グルルルルル...
+5001 14.7 18.7 かっひょっ!ひょっひょっひゃっ!
+5001 29.6 31.8 ど...
+5021 1.6 4.3 ...!?
+5056 0.1 3.9 ーっ!
+5088 3.8 6.1 グルルルルルッ!
+5095 6.6 10.2 きゃああっ!
+6001 9.4 11.7 クククク...
+6018 33.7 36.0 フフフフフ...
+6033 7.2 10.2 ぶははははは!
+6034 39.0 40.8 むぅぅー!
+6035 10.7 14.7 だ!ぐはははははははははは!
+6040 7.9 10.8 ぶわははははは!
+6041 70.2 73.0 くぬぅぅーっ!
+6048 0.1 1.9 ぷわぁー...
+6058 2.7 4.6 グルルルルル!
+6097 43.4 45.0 ああ...
+6999 3.7 8.1 グルルルルル...
+7003 0.3 4.8 ちゅううっ...
+7012 0.2 6.4 はぁぁ...
+7012 54.0 56.0 グルルルルル...
+7032 0.2 3.4 ぐぅぅ...
+7040 0.8 2.8 ...
+7070 - - no words in the whole clip
+7082 0.1 4.9 すぴー...
+7087 32.4 41.5 んんっ、んんーっ!
+7088 0.0 2.6 オオォォ...
+7088 46.4 49.3 よ。...
+7089 - - no words in the whole clip
+7090 7.8 12.6 ザマザマゾ...
+7130 0.0 2.0 ...
+7134 - - no words in the whole clip
+7139 14.1 17.4 ギャアアッッ!
+7141 21.3 25.1 ッッ!
+7142 - - no words in the whole clip
+7142 0.0 8.1 ...ッ!
+7143 0.0 7.0 じゅるるるるるっ...はぁ、はぁ、はっ...
+7145 14.0 17.5 ぶじゅるるるるるっ!
+7152 22.4 25.3 うぐぐぐぐぐ...
+7164 19.2 26.9 じゃあ...
+8007 47.3 50.2 あははははははははははっ
+8015 0.9 6.3 じゅるるるるるっ!
+8016 10.5 12.2 んぐぅっ...!
+8017 9.5 12.4 イエーイ!
+8101 - - no words in the whole clip
+8102 - - no words in the whole clip
+8103 - - no words in the whole clip
+8103 2.8 9.9 あ、あ...あ...
+8104 - - no words in the whole clip
+8105 - - no words in the whole clip
+8106 - - no words in the whole clip
+8107 - - no words in the whole clip
+8108 - - no words in the whole clip
+8108 3.2 5.2 バアアッ!
+8109 - - no words in the whole clip
+8505 31.0 32.5 にゃああっ!
+film_1505 - - no words in the whole clip
+film_1510 - - no words in the whole clip
+film_1511 - - no words in the whole clip
+film_1514 - - no words in the whole clip
+film_1606 - - no words in the whole clip
+film_1703 - - no words in the whole clip
+film_1706 - - no words in the whole clip
+film_1708 - - no words in the whole clip
+film_1709 - - no words in the whole clip
+film_1711 - - no words in the whole clip
+film_1803 - - no words in the whole clip
+film_1806 - - no words in the whole clip
+film_1811 - - no words in the whole clip
+film_1906 - - no words in the whole clip
+film_1912 - - no words in the whole clip
+film_2204 - - no words in the whole clip
+film_2206 - - no words in the whole clip
+film_2214 - - no words in the whole clip
+film_9007 - - no words in the whole clip

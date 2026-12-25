@@ -21,8 +21,30 @@ The whole story is spoken with **no on-screen dialogue**, so subtitles are the m
 ## Spoken movies
 
 - `MET.1`: opening, a song. Whether lyrics get subtitles is a phase 6 choice.
-- `BM.1`: the characters' mouths move in the battle movies, so these likely carry shouted lines (guess: judged from
-  frames, audio not listened to).
+- `BM.1`: 119 short films. **Seven ids are a different film on each disc** (1002, 1010, 1102, 1202, 1302, 1402, 9000); disc 2's
+  is called `film_IDd2` here. 9005 runs straight on into 9003: one spoken line crosses the cut. Index in the EXE: disc 1 `0x8005E74C` (66 rows), disc 2 `0x8005E95C` (59), 8-byte rows: u32 film
+  id, u32 byte offset (sector x 2336). They carry spoken lines: attack names, shouts, and the long finale films 9000-9005
+  (カラードジェネシス). **Verified** with speech recognition; `discdata.films()` splits them.
+
+## The voice script: `script/voice/*.tsv`
+
+One row per spoken line: `id` (clip_line), `start` and `end` in seconds from the clip's start, `who`, `ja`, `en`. `ja` = `-`: no words
+(breath, noise). `(?)` at the end: not sure what was said. `／`: the second speaker's words start here. Nobody has checked the
+transcript by ear. How it was made, all resumable:
+
+1. `tools/voice.py`: every clip and film to `work/voice/ID.wav`.
+2. `tools/transcribe.py large`, then `anime`: two speech recognisers, which make different mistakes.
+3. `tools/transcript.py draft`: lines cut at pauses, sentence ends and speaker changes. The speaker comes from the mouth
+   animation in the scene code (`tools/speakers.py`, faces named in `script/pictures.tsv`), or from the voice print
+   (`tools/voiceprint.py`: 93% right on lines it had not seen, 99% when its lead is clear).
+4. `split`, agents following `docs/transcript-brief.md`, `check`, `merge`. `gaps` finds sound that got no line; where its words
+   turned out to be in the line next to it, `merge` stretches that line over the sound. Rows can last over 4.5 s and hold long
+   text: the subtitle tool has to page them.
+
+**`script/voice/` is now the source: edit it directly.** Running `merge` again would undo Japanese fixed there by hand, and a new
+`gaps` would lose the line that crosses from film 9005 into 9003 (added by hand).
+
+`script/voice_gaps.txt` lists the sound that has no line on purpose; `tests/test_extract.py` fails on any other.
 
 ## Subtitle plan for phase 5 (not built yet)
 
