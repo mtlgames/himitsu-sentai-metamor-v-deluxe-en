@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done 2026-12-25 (v1.0 zip built and verified, unpublished).
+- **Phase:** 9. Release: done 2026-12-25 (v1.0 published 2026-12-26: https://github.com/mtlgames/himitsu-sentai-metamor-v-deluxe-en/releases/tag/v1.0).
 - **What the game is made of:** no dialogue text at all. The story is about 6.9 hours of voice (940 clips), so the job is
   subtitles drawn at runtime, plus redrawing pictures. The only real string is the memory-card save title.
 - **Done:**
@@ -56,9 +56,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   unchanged runs). Six parts of 3001 are not drawn: five have no Japanese, `@h` is the title logo with ★デラックス★, which stays (D5).
 - **English opening movie:** `python -X utf8 tools/movie.py` writes `work/movie/MET.1` (2 min, only after a change; stamp-cached).
 - **Phase 9 done:** `python -X utf8 tools/release.py --version 1.0 --force` -> `release/Metamor_V_Deluxe_EN_v1.0.zip` (two
-  xdelta patches + `docs/zip/README.md`), not published (D9). Four agent playtesters covered every chapter; reports and
+  xdelta patches + `docs/zip/README.md`), published (D12). Four agent playtesters covered every chapter; reports and
   rulings in `docs/bugs.md`. The playtesters sampled frames, so short lines were not all seen; `s695`, `s802`, `s890` not played.
-- **Next:** nothing required; the owner decides on publishing.
+- **Next:** nothing required. `build/` and most of `work/` were deleted after publishing (`tools/clean.py`): fetch the emulator
+  tools again (AGENTS.md, Fresh clone) and build before any check. Speech-recognition output and notes: `work/saves/pre-clean/`.
   - Optional cosmetic polish noted during Phase 8 (see `docs/re/graphics.md` & `work/qa/verdicts/recheck_p8.tsv`): `s801`
     Metamor Land gallery still (one of `BG.D 121-136`) partial school-gate pillar plaque `かも` behind Moeko; faint
     erasure/corkboard speckles on `BG106/109/91` and profile cards; flat green rect behind `Scene`/`Saves` in `STR2003`
@@ -75,4 +76,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
   X = cross, D = circle. Pad input passed `emu.py --selfcheck`.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Default taken for the movie's size: D10 in `docs/decisions.md`. Default taken: spoken lines get subtitles and the Japanese voices stay. A listener
-  who knows Japanese could check the `(?)` lines (`grep "(?)" script/voice/*.tsv`; audio in `work/voice/ID.wav`).
+  who knows Japanese could check the `(?)` lines (`grep "(?)" script/voice/*.tsv`; audio in `work/voice/ID.wav`, made by `tools/voice.py`).
