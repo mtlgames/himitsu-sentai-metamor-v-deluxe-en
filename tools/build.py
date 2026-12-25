@@ -13,9 +13,11 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent))
 import check_rom  # noqa: E402
 import discdata  # noqa: E402
+import fey  # noqa: E402
 import gfx  # noqa: E402
 import letter  # noqa: E402
 import movie  # noqa: E402
+import numpy as np  # noqa: E402
 import scenes  # noqa: E402
 import subfont  # noqa: E402
 import subs  # noqa: E402
@@ -91,12 +93,36 @@ def save_title(exe, text):
     return exe[:at] + new.ljust(len(old), b"\0") + exe[at + len(old):]
 
 
+def battle_loading(exe, text="Loading"):
+    """Replace the EXE's compressed battle loading banner (0x4BB98, 512B 15-bit pal + 64x48 8bpp) keeping the bar intact."""
+    at = 0x4BB98
+    raw, comp_len = fey.decompress(exe[at:])
+    pal = np.frombuffer(raw[:512], "<u2")
+    pal_rgb = np.stack([(pal & 31) * 8, ((pal >> 5) & 31) * 8, ((pal >> 10) & 31) * 8], -1).astype(float)
+    px = np.frombuffer(raw[512:], np.uint8).reshape(48, 64).copy()
+    back_idx = int(px[0, 0])
+    img = pal_rgb[px[:24]].copy()
+    img[:] = pal_rgb[back_idx]
+    letter.put(img, text, 1, 63, 17, letter.TIGHT, 14, (248, 248, 248), shade=None)
+    # Map modified top rows back to nearest palette index while leaving bar rows 24..47 untouched.
+    d = ((img[:, :, None, :] - pal_rgb[None, None, :, :]) ** 2).sum(-1)
+    px[:24] = d.argmin(-1).astype(np.uint8)
+    new_raw = raw[:512] + px.tobytes()
+    packed = fey.compress_tight(new_raw)
+    if len(packed) > comp_len:
+        raise ValueError(f"battle_loading: {len(packed)} > {comp_len}")
+    if fey.decompress(packed)[0] != new_raw:
+        raise ValueError("battle_loading roundtrip failed")
+    return exe[:at] + packed.ljust(comp_len, b"\0") + exe[at + comp_len:]
+
+
 def log_exe_writes(orig, new, path):
     """Write every in-place EXE change in romdiff.py --writes format (OFFSET ORIG_HEX NEW_HEX writer)."""
     base = discdata.EXE_BASE
     regions = [
         (0x1C, 0x20, "exe_header_size"),
         (0x26D4, 0x26D4 + 42, "save_title"),
+        (0x4BB98, 0x4BB98 + 1711, "battle_loading"),
         *((addr - base, addr - base + n * 12, f"str_dir_d{disc}") for disc, (addr, n) in discdata.STR_DIR.items()),
         *((at - base, at - base + size, name) for at, size, name in (
             (0x80016190, 4, "hook_title"), (0x8002335C, 8, "hook_load"), (0x80030DFC, 4, "hook_story"),
@@ -138,6 +164,8 @@ def edit(kind):
     title = "[80011ed4] Quick Fox" if kind == "marker" else transcript.read(ROOT / "script/exe.tsv")[0]["en"]
     if title:
         exe = save_title(exe, title)
+    if kind != "marker":
+        exe = battle_loading(exe, "Loading")
     work = ROOT / f"work/asm_{kind}"
     exe = assemble(exe, sub.resident, work)
     log_exe_writes(orig_exe, exe, work / "exe_writes.txt")

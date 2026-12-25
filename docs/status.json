@@ -53,8 +53,8 @@
     {
       "phase": 8,
       "name": "QA in the emulator",
-      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
-      "passes": false
+      "check": "python -X utf8 -c \"import subprocess,sys; sys.path.append('tools'); from skill import SKILL; sys.exit(subprocess.call([sys.executable,'-X','utf8',SKILL+'/scripts/qa_gate.py','check','work/qa/manifest.tsv','work/qa/verdicts','--polish','docs/polish.md']))\"",
+      "passes": true
     },
     {
       "phase": 9,

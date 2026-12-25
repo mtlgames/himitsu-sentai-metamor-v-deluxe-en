@@ -24,6 +24,7 @@ Formats (verified: they render correctly):
 | Save, load, memory card | 2003, 2005, 3001 | about 20 messages, 第一..六話, 特別篇, 未使用, はい, いいえ |
 | Clear-data save (disc 2) | 8000 | about 15 messages |
 | Boot memory-card check | 9999 | メモリーカードチェック中, ロード中 |
+| Battle loading | EXE `0x4BB98` (RAM `0x8005B398`, FEY type 2, 1711 B -> 512B pal + 64x48 8bpp) | ロード中 + gold bar (found in Phase 8 QA) |
 | Disc swap | 5001-5005 | DISCを入れ替えてね！, DISC 1に入れ替えて○ボタンを押して下さい, データロード中, これはDISC 1ではありません..., DISCが入っていません, ディスクホルダーが開いています |
 | Episode title cards | BG.D 85, 88, 91, 94, 97, 100, 103 | see below |
 | Episode end cards | BG.D 106, 109 | logo + またみてね |
@@ -86,6 +87,10 @@ character), so there is nothing to translate:
 - BG.D 19: the small black print on the banner (two lines at the left, one above the red words), the oval lantern sign, the
   menu boards and the pink sign in the wreaths.
 - BG.D 49 (street, scenes 703 and 712): the white sign on the pole, the shop's white plate, the brown board, the orange banner.
+
+Found in Phase 8 QA (open minor follow-up for Phase 9 polish):
+- `s801` Metamor Land gallery still (one of `BG.D 121-136`): partial school-gate pillar plaque `かも` behind Moeko.
+- `BG.D 139` (`Math` notebook): tiny unreadable squiggles below the cat and white tag at bottom-left (`さんすう` itself is redrawn as `Math`).
 
 ## Not covered
 

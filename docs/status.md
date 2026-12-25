@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Phase 7 (insert, fit, check) done 2026-12-25.
+- **Phase:** 9. Release: not started. Phase 8 (QA in the emulator) done 2026-12-25.
 - **What the game is made of:** no dialogue text at all. The story is about 6.9 hours of voice (940 clips), so the job is
   subtitles drawn at runtime, plus redrawing pictures. The only real string is the memory-card save title.
 - **Done:**
@@ -31,6 +31,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     to `letter.stamp()`.
   - Both English discs pass `emu.py --smoke` and `tools/debug/regen.py` (315/315 disc 1 + 214/214 disc 2, including all 4 edited
     saves; fresh English savestates in `work/states/d1` and `d2`).
+  - Phase 8 (QA in the emulator): built `tools/tour.py`, `tools/qa_sheets.py`, and `docs/visual-qa-brief.md`; captured 185 QA
+    sheets/frames (44 paired EN|JP against `work/qa/tour_jp/`), verified via `vqa.py antigravity:gemini-4-neon-high` (full
+    round 1 + 135-sheet round 2 re-review after fixes). Fixed 14 verified defects: `BD@600t` clipped HUD digit `0` in all
+    battles (`letter.trust()` `x=35..60`, `TIGHT` 12px); missed survey row `EXE@4bb98` battle loading `"ロード中"` redrawn as
+    `"Loading"` in `tools/build.py` (logged in `exe_writes.txt`); `STR116` Next Episode Preview centred at `x=64..255`
+    (fixed off-centre + `x=263` wrap sliver); `STR2000@e100` HUD pill clear rect widened to `239` (removed katakana slivers);
+    `STR2003` `Saves` dakuten rows cleared; `STR1004_05` keyword padding; `STR101@493c` cast caption clamped to `[8, width-8]`;
+    `BG94/97/100/103` title card sizing; `BG106/109` end card mask tightened; `STR3001@c` Music Collection heading raised to
+    `y=51`; `STR3001@d` Metamor Profiles erase mask widened; `STR5004` disc-swap line 2 centred; `STR4010..4210` profile right
+    margin `290` + `cards()` switched to `order[1]`; stress-save Load route fixed to open real Load menu page 1 & 2. Rebuilt
+    (`d1` sha1 `11a0d628f9e481975f55a5ad6a9380601ee259d4`, `d2` sha1 `18de88f14efe453ca73bd93b90847b7b63134d8b`), passed
+    `tools/check.py`, smoke, `regen.py`, `ocr_jp.py` (1,078 frames, 0 unexpected Japanese), `inkbox.py` (`load_ask`,
+    `save_ask`, `save_over` all exit 0), `subwatch.lua` (0 `SUBS DAMAGED`), and `qa_gate.py check` (185/185 ok/fixed).
 - **The script (all English, every chapter reviewed `ok`):**
   - `script/voice/S001-S008.tsv`: 7,904 spoken lines with times and speaker. `movies.tsv`: 252 more in the battle films and
     the opening. How the Japanese was made and its marks (`-`, `(?)`, `／`): `docs/re/voice.md`.
@@ -42,14 +55,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **English pictures:** `python -X utf8 tools/letter.py` draws all 199 pictures into `work/gfx/en/` (input-hashed stamp skips
   unchanged runs). Six parts of 3001 are not drawn: five have no Japanese, `@h` is the title logo with ★デラックス★, which stays (D5).
 - **English opening movie:** `python -X utf8 tools/movie.py` writes `work/movie/MET.1` (2 min, only after a change; stamp-cached).
-- **Next: phase 8 (QA in the emulator).**
-  - Build contact sheets and zoomed dialogue/graphics crops from the English build (cold-boot shots via `work/states/d1|d2` and
-    `warp.lua`), run read-only visual QA via `review_agent.py` / `vqa.py` (`claude:claude-opus-5-6:high`, D8), and pass
-    `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`.
-  - Check every graphics-text row in `docs/re/graphics.md` in zoomed cold-boot shots (chapter cards, game over / end cards,
-    profiles, music player, battle labels, disc swap, clear-data save, Metamor Land, credits, opening movie, props).
-  - Run `inkbox.py` on choice/centred boxes, check stress saves (`work/saves/d*_full.mcd`), run `textcover.py`, and run
-    `ocr_jp.py` backstop on tour frames.
+- **Next: phase 9 (Release).**
+  - Create `tools/release.py` (`assets/release.py`), verify release zip, patch re-apply audit (`MAX_CARRY_MB = 48` for `MET.1`
+    only, see D10), agent playtest on RC, and README hashes.
+  - Optional cosmetic polish noted during Phase 8 (see `docs/re/graphics.md` & `work/qa/verdicts/recheck_p8.tsv`): `s801`
+    Metamor Land gallery still (one of `BG.D 121-136`) partial school-gate pillar plaque `かも` behind Moeko; faint
+    erasure/corkboard speckles on `BG106/109/91` and profile cards; flat green rect behind `Scene`/`Saves` in `STR2003`
+    (`Scene01` spacing); `STR2000@3bdea` gap before keyword pill; `BG139` tiny unreadable notebook squiggles.
   - Note for phase 9: the movie makes each disc's patch carry about 40 MB (20 MB packed), over the 16 MB default of
     `patchaudit.py`: see D10 (`MAX_CARRY_MB = 48` in `tools/release.py`, for `MET.1` only).
 - **Tools:** `discdata.py` (index tables), `fey.py` (compression), `scenes.py` (scene code), `gfxdump.py` (render all graphics),

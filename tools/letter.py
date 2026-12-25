@@ -166,8 +166,9 @@ def music(img, t, source):
 def keywords(img, t, source):
     for k in range(12):
         x, y = k % 3 * 72, k // 3 * 16
-        flat(img, x + 4, y + 2, x + 67, y + 14)
-        put(img, t[k + 1], x + 6, x + 66, y + 12, size=14)
+        flat(img, x + 4, y + 2, x + 68, y + 14)
+        sz = 12 if len(t[k + 1]) > 14 else 14
+        put(img, t[k + 1], x + 7, x + 65, y + 12, size=sz)
 
 
 def attacks(img, t, source):
@@ -186,10 +187,11 @@ def flashing(img, t, source):
 
 
 def trust(img, t, source):
-    part = img[117:132, 35:62]
+    # Digit "0" starts at x=61 in BD@600t; keep x>=60 untouched so battle HUD counters are never clipped.
+    part = img[117:132, 35:60]
     back, body = part[0, 0].copy(), (57, 107, 180)
     part[:] = back
-    put(img, script()["BD@600"][11], 35, 62, 129, size=14, ink=body, edge=BLACK)
+    put(img, script()["BD@600"][11], 35, 60, 129, TIGHT, 12, ink=body, edge=BLACK)
 
 
 def place(img, t, source):
@@ -259,6 +261,8 @@ def save_menu(img, t, source):
     for n, x0, y, x1 in ((2, 208, 81, 256), (3, 2, 16, 52), (4, 56, 16, 81), (5, 152, 129, 176), (7, 78, 48, 140), (8, 150, 48, 212)):
         if n == 2:                                 # its dense letters outnumber the plate's own green
             img[y - 1:y + 15, x0:x1] = img[0:16, 1:2]
+        elif n == 5:                               # clear the dakuten above セーブ
+            flat(img, x0, y, x1, y + 14)
         else:
             flat(img, x0, y + 2, x1, y + 14)
         put(img, t[n], x0 + 1, x1 - 1, y + 12, size=14)
@@ -341,9 +345,9 @@ def swap_text(img, t, source):
     """The panel's picture is on the sheet several times; where one has letters another is clean. The digit 1 stays in its
     place: on disc 1 the game puts a 2 over it."""
     old = img.copy()
-    white = old.min(-1) > 110
-    dark = old.max(-1) < 12
-    near = cv2.dilate(white.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+    white = old.min(-1) > 135
+    dark = old.max(-1) < 10
+    near = cv2.dilate(white.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
     mask = cv2.dilate((white | dark & near).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
     red = (old[..., 0] > 150) & (old[..., 1] < 110)
     red[:, :8] = red[:, 60:] = False
@@ -354,20 +358,24 @@ def swap_text(img, t, source):
     keep[4:18, 92:106] = keep[86:100, 110:124] = keep[190:, 214:] = True
     mask &= ~keep & ~frame
     mask[:, :3] = mask[:, 229:] = False
-    heal(img, mask)
+    heal(img, mask, 2)
     style = dict(name=ROUND, size=12)
 
     def button(text, top, x, base):
         """a line with the ring of the original in place of the letter O"""
         before, after = text.split(" O ")
-        x = put(img, before, x, 226, base, align="l", **style) + 4
         ys, xs = np.nonzero(red[top:top + 16])
+        ring_w = xs.max() - xs.min()
+        if x is None:
+            total = width(before, ROUND, 12) + 4 + ring_w + 4 + width(after, ROUND, 12)
+            x = round((232 - total) / 2)
+        x = put(img, before, x, 226, base, align="l", **style) + 4
         img[ys - ys.min() + base - 10, xs - xs.min() + x] = old[top:top + 16][ys, xs]
-        put(img, after, x + xs.max() - xs.min() + 4, 226, base, align="l", **style)
+        put(img, after, x + ring_w + 4, 226, base, align="l", **style)
     a, b = t[1].split("1"), t[5].split("1")
     put(img, a[0].strip(), 8, 92, 16, align="r", **style)
     put(img, a[1].strip(), 107, 200, 16, align="l", **style)
-    button(t[2], 19, 44, 31)
+    button(t[2], 19, None, 31)
     put(img, t[3], 8, 224, 50, **style)
     put(img, t[4], 8, 224, 72, **style)
     put(img, b[0].strip(), 8, 110, 98, align="r", **style)
@@ -387,7 +395,7 @@ def headings(img, t, source):
         wipe(img, [(29, 19), (76, 19), (76, 36), (29, 36)], lambda r, g, b: (r < 120) | (g > 150) & (b > 150), 3, 2)
         put(img, script()["STR2002"][7], 26, 80, 32, size=17)
         grain(img, 66, 40, 230, 56, 26, cork)
-        put(img, t[4], 40, 250, 54, ROUND, 14)
+        put(img, t[4], 40, 250, 51, ROUND, 14)
         grain(img, 120, 171, 224, 187, 26, cork)
         put(img, t[5].split(": ")[1].capitalize(), 126, 224, 183, size=15, align="l")
         a, b = (s.split(": ")[1].capitalize() for s in t[6].split(" / "))
@@ -399,11 +407,11 @@ def headings(img, t, source):
     else:
         box = np.s_[14:40, 96:226]
         v = img[box]
-        white, red = v.min(-1) > 190, (v[..., 0] > 130) & (v[..., 1] < 60) & (v[..., 2] < 90)
-        dark = v.max(-1) < 50
+        white, red = v.min(-1) > 175, (v[..., 0] > 120) & (v[..., 1] < 65) & (v[..., 2] < 95)
+        dark = v.max(-1) < 85
         near = cv2.dilate(red.astype(np.uint8), np.ones((7, 7), np.uint8)).astype(bool)
         mask = np.zeros(img.shape[:2], bool)
-        mask[box] = cv2.dilate(((white | dark) & near | red).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+        mask[box] = cv2.dilate(((white | dark) & near | red).astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
         heal(img, mask)
         put(img, t[3], 80, 236, 33, HEAVY, 18, edge=(180, 16, 50), thick=2)
 
@@ -414,7 +422,7 @@ def talk_sheet(img, t, source):
         put(img, t[n], 40 * k, 40 * k + 40, 244, ROUND, 13, WHITE, "r", edge=(82, 82, 82))
     for k, n in enumerate((2, 3, 4, 5)):
         y = 172 + 8 * k
-        flat(img, 208, y + 1, 237, y + 7)
+        flat(img, 208, y + 1, 239, y + 7)
         put(img, t[n], 208, 238, y + 7, size=9, shade=None)
     flat(img, 170, 175, 203, 188)
     put(img, t[1], 169, 204, 186, size=15)
@@ -458,7 +466,7 @@ def cast(img, t, source):
     bright = v[(v.max(1) - v.min(1)) >= np.percentile(v.max(1) - v.min(1), 80)] if not dark_edge else v[v.min(1) > 150]
     name = np.median(bright, axis=0) if len(bright) else seen.max(0)
     old_x = np.flatnonzero((img != CLEAR).any(-1).any(0))
-    x0, x1 = max(old_x[0] - 30, 0), min(old_x[-1] + 30, img.shape[1])
+    x0, x1 = max(old_x[0] - 30, 8), min(old_x[-1] + 30, img.shape[1] - 8)
     img[:] = CLEAR
     edge, ink = (BLACK, WHITE) if dark_edge else (WHITE, (16, 16, 24))
     put(img, t[1], x0, x1, 62, HEAVY, 17, name, edge=edge, thick=2)
@@ -548,7 +556,7 @@ def rows_of(text):
 def cards():
     """all 21 cards, and the panel without text: at each pixel one of the darker cards"""
     pics = np.stack([gfx.to_rgb(gfx.picture(f"STR4{i:02d}0")).astype(float) for i in range(1, 22)])
-    order = np.argsort(pics.sum(-1), axis=0)[4]
+    order = np.argsort(pics.sum(-1), axis=0)[1]
     return pics, np.take_along_axis(pics, order[None, ..., None], 0)[0]
 
 
@@ -579,12 +587,12 @@ def profile(img, t, source):
         white = source in WHITE_VALUES
         if colon:
             start = put(img, label + ":", 150, 230, y, size=13, align="l") + 3
-            end = DOODLES[source][0] if n == 10 and source in DOODLES else 304
+            end = DOODLES[source][0] if n == 10 and source in DOODLES else 290
             put(img, value, start, end, y, size=13, align="l", ink=WHITE if white else accent)
         elif n in MORE.get(source, ()):            # goes on from the value above
-            put(img, t[n], start, 304, y, size=13, align="l", ink=WHITE if white else accent)
+            put(img, t[n], start, 290, y, size=13, align="l", ink=WHITE if white else accent)
         else:
-            put(img, t[n], 150, 304, y, size=13, align="l")
+            put(img, t[n], 150, 290, y, size=13, align="l")
 
 
 WHITE_VALUES = {f"STR4{n}0" for n in ("07", "08", "09", "10", "11", "16")}
@@ -631,7 +639,7 @@ def title_card(img, t, source):
         rgba = np.asarray(Image.open(patch).convert("RGBA"), float)
         a = rgba[..., 3:4] / 255
         img[:] = img * (1 - a) + rgba[..., :3] * a
-    size, most = 27, 226
+    size, most = (22, 226) if source in ("BG94", "BG97", "BG100", "BG103") else (27, 226)
     lines = []
     for n in sorted(t)[1:]:
         line = ""
@@ -644,9 +652,9 @@ def title_card(img, t, source):
         lines.append(line)
     red = colours[0] if source == "BG103" else INK
     shadowed(img, t[1], 20, 53, 20, (239, 74, 57) if source == "BG103" else INK if red is INK else INK)
-    step = min(40, 136 // len(lines))
-    if len(lines) == 4:
-        size = 26
+    step = min(36, 128 // len(lines))
+    if len(lines) >= 4:
+        size = min(size, 22)
     left = list(word.replace(" ", ""))
     total, base = len(left), 74 + step - 8
     for line in lines:
@@ -679,24 +687,25 @@ def shadowed(img, text, x, base, size, ink):
 
 def preview(img, t, source):
     img[:] = 0
-    put(img, t[1], 6, 260, 35, HEAVY, 30, shade=None)
+    # The original 次回予告 sits at x=60..259 (centred on screen x=160); keep strictly < 256 so nothing wraps to x=263.
+    put(img, t[1], 64, 255, 35, HEAVY, 27, shade=None)
 
 
 def end_card(img, t, source):
     """また みてね in five colours under the logo"""
-    y0, y1, x0, x1 = 201, 224, 193, 299
-    if source == "BG106":                          # only sky behind it
-        img[y0:y1, x0 + 10:x1] = np.median(img[y0:y1, 302:318], axis=1, keepdims=True)
-        img[y0:y1, x0:x0 + 10] = img[y0:y1, x0 + 10:x0 + 11]
-    else:
-        mask = np.zeros(img.shape[:2], bool)
-        mask[y0:y1, x0:x1] = True
-        heal(img, mask, 4)
-    cv2.fillPoly(img, [np.int32([(234, y0), (260, y0), (247, 209)])], (239, 74, 99))  # the tip of the logo's heart
+    y0, y1, x0, x1 = 201, 225, 192, 301
+    part = img[y0:y1, x0:x1]
+    white = part.min(-1) > 205
+    sat = (part.max(-1) - part.min(-1)) > 55
+    mask = np.zeros(img.shape[:2], bool)
+    mask[y0:y1, x0:x1] = cv2.dilate((white | sat).astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+    mask[:204, 232:262] = False                    # preserve the bottom edge of the logo's heart
+    heal(img, mask, 2)
+    cv2.fillPoly(img, [np.int32([(234, 201), (260, 201), (247, 209)])], (239, 74, 99))  # the tip of the logo's heart
     colours = [(240, 80, 90), (80, 110, 230), (240, 180, 40), (90, 180, 110), (170, 100, 230)]
-    size, n, k, spots = 16, len(t[1].replace(" ", "")), 0, []
+    size, n, k, spots = 14, len(t[1].replace(" ", "")), 0, []
     first, rest = t[1].rsplit(" ", 2)[0], " ".join(t[1].rsplit(" ", 2)[1:])
-    for line, base in ((first, 212), (rest, 226)):
+    for line, base in ((first, 216), (rest, 230)):
         x = 246 - width(line, HEAVY, size) / 2
         for c in line:
             if c != " ":
