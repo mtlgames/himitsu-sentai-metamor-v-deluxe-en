@@ -11,14 +11,24 @@ helps most.
 
 ## Translation status
 
-In progress; see `docs/status.md`.
+Complete; open cosmetic items are in `docs/status.md`.
 
 | Part | Status |
 |---|---|
-| Dialogue / story | Not started |
-| Menus, system messages | Not started |
-| Title screen, graphics with text | Not started |
-| Voiced movies, credits | Not started |
+| Dialogue / story (voiced) | English subtitles; Japanese voices kept |
+| Menus, system messages | English |
+| Title screen, graphics with text | English; the title logo stays Japanese |
+| Voiced movies, credits | Subtitled; opening movie and credits in English |
+
+Base discs (your own dump):
+
+| Disc | Size (bytes) | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|---|
+| 1 | 538657392 | AFFE75E9 | 2add4219bcb04c1356d067b0d33411e2 | 9a3c7136fa68a646134ea9385aadfc3882204bb6 |
+| 2 | 476788032 | 2A3120F2 | be96ca58910a65bb45775f63fc1cf4aa | 2fc09e82eafa3d91b6e9f2fdd1b24303a3a58097 |
+
+Tested in the PCSX-Redux emulator only. Start from a cold boot: savestates from the Japanese discs keep Japanese
+pictures.
 
 ## What's here
 

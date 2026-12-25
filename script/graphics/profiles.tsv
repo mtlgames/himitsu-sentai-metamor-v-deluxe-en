@@ -14,7 +14,7 @@ STR4020_02	10才	Age 10
 STR4020_03	4月27日生まれ おうし座 A型	Born April 27, Taurus, type A
 STR4020_04	好きなたべもの ビーフシチュー	Likes: beef stew
 STR4020_05	嫌いなたべもの 別にないよ	Dislikes: nothing, really
-STR4020_06	好きな科目 体育	Best subject: P.E.
+STR4020_06	好きな科目 体育	Best subject: physical education
 STR4020_07	苦手な科目 家庭科	Worst subject: home economics
 STR4020_08	尊敬する人 ボク以外のみんな	Looks up to: everyone but me
 STR4020_09	特技 ギターの弾き語り	Skill: singing with a guitar
@@ -35,7 +35,7 @@ STR4040_03	12月31日生まれ 山羊座 AB型	Born December 31, Capricorn, type
 STR4040_04	好きなたべもの アップルパイ	Likes: apple pie
 STR4040_05	嫌いなたべもの ありませんわ	Dislikes: none, I assure you
 STR4040_06	好きな科目 理科、家庭科	Best subject: science, home economics
-STR4040_07	苦手な科目 体育	Worst subject: P.E.
+STR4040_07	苦手な科目 体育	Worst subject: physical education
 STR4040_08	尊敬する人 キューリー婦人	Looks up to: Madame Curie
 STR4040_09	習い事 書道 ピアノ パソコン	Lessons: calligraphy, piano, computers
 STR4040_10	将来のゆめ 宇宙飛行士	Dream: astronaut
@@ -101,7 +101,7 @@ STR4110_07	超強力しびれ薬	Super Numbing Drug
 STR4110_08	武器 巨大注射器	Weapon: Giant Syringe
 STR4120_01	シャトナー	Shatner
 STR4120_02	38才	Age 38
-STR4120_03	階級 太陽系方面警察長官	Rank: Solar System Police Chief
+STR4120_03	階級 太陽系方面警察長官	Rank: Solar System Police Commander
 STR4120_04	部下 0名（代理刑事5名）	Staff: 0 (5 deputy sheriffs)
 STR4120_05	矢印の意味 強い自信	The arrow means: great confidence
 STR4120_06	変身のかけ声 「激者！」	Transformation call: "Gekisha!"
@@ -168,7 +168,7 @@ STR4180_06	在位 42年7カ月16日	Reign: 42 years, 7 months, 16 days
 STR4180_07	好きな食べ物 アドニス焼き	Likes: Adonis-yaki
 STR4180_08	嫌いな食べ物 革命どんぶり	Dislikes: Revolution Rice Bowl
 STR4180_09	特技 料理	Skill: cooking
-STR4180_10	趣味 乗馬、子供と遊ぶ	Hobby: riding, playing with kids
+STR4180_10	趣味 乗馬、子供と遊ぶ	Hobby: horse riding, playing with kids
 STR4190_01	シャロン	Sharon
 STR4190_02	28才	Age 28
 STR4190_03	誕生日 10月29日 蠍座	Born October 29, Scorpio

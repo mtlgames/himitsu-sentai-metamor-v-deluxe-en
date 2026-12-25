@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started. Phase 8 (QA in the emulator) done 2026-12-25.
+- **Phase:** 9. Release: done 2026-12-25 (v1.0 zip built and verified, unpublished).
 - **What the game is made of:** no dialogue text at all. The story is about 6.9 hours of voice (940 clips), so the job is
   subtitles drawn at runtime, plus redrawing pictures. The only real string is the memory-card save title.
 - **Done:**
@@ -55,15 +55,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **English pictures:** `python -X utf8 tools/letter.py` draws all 199 pictures into `work/gfx/en/` (input-hashed stamp skips
   unchanged runs). Six parts of 3001 are not drawn: five have no Japanese, `@h` is the title logo with ★デラックス★, which stays (D5).
 - **English opening movie:** `python -X utf8 tools/movie.py` writes `work/movie/MET.1` (2 min, only after a change; stamp-cached).
-- **Next: phase 9 (Release).**
-  - Create `tools/release.py` (`assets/release.py`), verify release zip, patch re-apply audit (`MAX_CARRY_MB = 48` for `MET.1`
-    only, see D10), agent playtest on RC, and README hashes.
+- **Phase 9 done:** `python -X utf8 tools/release.py --version 1.0 --force` -> `release/Metamor_V_Deluxe_EN_v1.0.zip` (two
+  xdelta patches + `docs/zip/README.md`), not published (D9). Four agent playtesters covered every chapter; reports and
+  rulings in `docs/bugs.md`. The playtesters sampled frames, so short lines were not all seen; `s695`, `s802`, `s890` not played.
+- **Next:** nothing required; the owner decides on publishing.
   - Optional cosmetic polish noted during Phase 8 (see `docs/re/graphics.md` & `work/qa/verdicts/recheck_p8.tsv`): `s801`
     Metamor Land gallery still (one of `BG.D 121-136`) partial school-gate pillar plaque `かも` behind Moeko; faint
     erasure/corkboard speckles on `BG106/109/91` and profile cards; flat green rect behind `Scene`/`Saves` in `STR2003`
     (`Scene01` spacing); `STR2000@3bdea` gap before keyword pill; `BG139` tiny unreadable notebook squiggles.
-  - Note for phase 9: the movie makes each disc's patch carry about 40 MB (20 MB packed), over the 16 MB default of
-    `patchaudit.py`: see D10 (`MAX_CARRY_MB = 48` in `tools/release.py`, for `MET.1` only).
+  - The movie makes each disc's patch carry about 49 MB (25 MB packed): see D10 (`MAX_CARRY_MB = 52`).
 - **Tools:** `discdata.py` (index tables), `fey.py` (compression), `scenes.py` (scene code), `gfxdump.py` (render all graphics),
   `psxstate.py` (RAM and VRAM from a savestate), `save.py` (memory card), `subfont.py` (font), `letter.py` (English pictures), `movie.py` (opening), `voice.py` to `voiceprint.py` (how the
   voice script was made), `debug/warp.lua` and `regen.py` (land on any scene, clip, film, menu by name), `debug/subwatch.lua` (log

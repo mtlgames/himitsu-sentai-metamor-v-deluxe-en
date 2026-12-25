@@ -45,10 +45,23 @@ def wrap(text):
     return lines
 
 
+# an episode title read out over its title card, which already shows the same English: a subtitle would cover it
+TITLE_CARDS = {"1002_01", "2002_01", "2002_02", "3001_01", "4002_01", "4002_02", "5002_01", "5002_02", "6004_01",
+               "6004_02", "7002_01"}
+
+
 def pages(text):
     out = []
     for page in text.split("|"):
         lines = wrap(page.strip())
+        # a word or two left alone on the last page would flash by: share the words out more evenly
+        if "\\n" not in page and len(lines) == MAX_LINES + 1 and subfont.width(lines[-1]) < MAX_WIDTH / 3:
+            words = page.split()
+            halves = [(" ".join(words[:i]), " ".join(words[i:])) for i in range(1, len(words))]
+            a, b = min((h for h in halves if max(len(wrap(x)) for x in h) <= MAX_LINES),
+                       key=lambda h: abs(subfont.width(h[0]) - subfont.width(h[1])))
+            out += ["\n".join(wrap(a)), "\n".join(wrap(b))]
+            continue
         for i in range(0, len(lines), MAX_LINES):
             out.append("\n".join(lines[i:i + MAX_LINES]))
     return out
@@ -139,7 +152,7 @@ class Subs:
             film = name.startswith("film_")
             length = (films[name[5:]][2] / 150 if film
                       else clips[int(name)][3] / discdata.XA_SECTOR * discdata.XA_SECONDS)
-            items = timed(own, length)
+            items = timed([r for r in own if r["id"] not in TITLE_CARDS], length)
             if items:
                 self.pages[name] = encode_pages(items, FILM_RATE if film else CLIP_RATE)
         played = {c for _, b in scenes.scenes().values() for c in scene_clips(b)}

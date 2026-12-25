@@ -85,7 +85,7 @@ def test_every_spoken_line_has_its_page(marker):
     seen = "\n".join(clips.values())
     n = struct.unpack_from("<H", sub.resident)[0]
     seen += "\n".join(p[2] for i in range(n) for p in find(sub.resident, struct.unpack_from("<H", sub.resident, 2 + 4 * i)[0]))
-    missing = [r["id"] for name, rows in subs.script().items() if name != "met" for r in rows if f"[{r['id']}]" not in seen]
+    missing = [r["id"] for name, rows in subs.script().items() if name != "met" for r in rows if r["id"] not in subs.TITLE_CARDS and f"[{r['id']}]" not in seen]
     assert missing == []
 
 

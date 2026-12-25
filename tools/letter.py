@@ -449,8 +449,8 @@ def forge(img, t, source):
     put(img, t[2], 8, 84, 175, size=15)            # the game writes the number at 86
     a, b = t[3].split()
     grain(img, 1, 182, 40, 204, 20, sample=(50, 184, 130, 203))
-    put(img, a, 2, 40, 194, size=11, align="l")
-    put(img, b, 2, 40, 204, size=11, align="l")
+    put(img, a, 2, 40, 192, size=11, align="l")    # the bar on screen ends above the piece's last rows
+    put(img, b, 2, 40, 201, size=11, align="l")
     flat(img, 6, 206, 66, 217)
     put(img, t[1], 6, 66, 217, size=15)
 
@@ -554,21 +554,24 @@ def rows_of(text):
 
 @lru_cache(1)
 def cards():
-    """all 21 cards, and the panel without text: at each pixel one of the darker cards"""
+    """all 21 cards, and the panel without text: per channel a darker-than-middle card, past text and its shadow"""
     pics = np.stack([gfx.to_rgb(gfx.picture(f"STR4{i:02d}0")).astype(float) for i in range(1, 22)])
-    order = np.argsort(pics.sum(-1), axis=0)[1]
-    return pics, np.take_along_axis(pics, order[None, ..., None], 0)[0]
+    return pics, np.sort(pics, axis=0)[3]
 
 
 def profile(img, t, source):
     _, empty = cards()
-    x0, x1, y0, y1 = 146, 306, 38, 184
+    x0, x1, y0, y1 = 140, 306, 38, 184              # the panel starts at 136; some names at 145
     if source in PROPS_Y:
         y1 = PROPS_Y[source]
     part, base = img[y0:y1, x0:x1], empty[y0:y1, x0:x1]
     tint = np.median(part - base, axis=(0, 1))     # some panels are red or blue
-    mask = (part - base - tint).max(-1) > 34
+    diff = part - base - tint
+    mask = (diff.max(-1) > 24) | (np.ptp(diff, axis=-1) > 32)  # dim coloured edges of the old letters
     mask = cv2.dilate(mask.astype(np.uint8), np.ones((3, 3), np.uint8)).astype(bool)
+    if source == "STR4210":                          # Gamman's head and a tentacle reach into the panel
+        for spot in (np.s_[:, :146 - x0], np.s_[160 - y0:, :170 - x0]):
+            mask[spot] &= part[spot][..., 1] - part[spot][..., 0] < 30
     if source in DOODLES:
         a, b, c, d = DOODLES[source]
         spot = np.s_[b - y0:d - y0, a - x0:c - x0]
@@ -587,7 +590,7 @@ def profile(img, t, source):
         white = source in WHITE_VALUES
         if colon:
             start = put(img, label + ":", 150, 230, y, size=13, align="l") + 3
-            end = DOODLES[source][0] if n == 10 and source in DOODLES else 290
+            end = DOODLES[source][0] - 4 if n == 10 and source in DOODLES else 290
             put(img, value, start, end, y, size=13, align="l", ink=WHITE if white else accent)
         elif n in MORE.get(source, ()):            # goes on from the value above
             put(img, t[n], start, 290, y, size=13, align="l", ink=WHITE if white else accent)
