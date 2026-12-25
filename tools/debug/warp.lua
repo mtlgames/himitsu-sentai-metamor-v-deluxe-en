@@ -24,7 +24,8 @@ local BLOCK, BATTLE_BLOCK, SEEN, SAVE1 = 0x801F7000, 0x801F7100, 0x801F7200, 0x8
 local CODE, PC = 0x80150000, 0x80073E4C        -- scene bytecode and the interpreter's position
 local STATE = 0x80073D75                       -- title mode: which screen
 local PAUSE = 0x80073EB1                       -- story mode: 1 = eyecatch waiting, 2.. = its pause menu
-local STUB = 0x800B2280                       -- free RAM (docs/re/files.md)
+local STUB = 0x800C5000                        -- free RAM behind the subtitles (docs/re/files.md)
+local SUBS, SUBS_PTR, SUBS_BUF = 0x800B2300, 0x800B2304, 0x800BF000   -- asm/subs.asm: PAYLOAD, scene_ptr, SCENE_BUF
 
 -- opcode lengths: the same table as tools/scenes.py, read from it so there is one copy
 local LEN = {}
@@ -261,15 +262,30 @@ local KINDS = {
     table.sort(list)
     if list[1] ~= first then error("warp.lua: no clip " .. first) end
     while #list > (COUNT or 1) do table.remove(list) end
+    set(at, 0x05, 0, 30)
+    at = at + 3
     for i, id in ipairs(list) do
       set(at + (i - 1) * 7, 0x21, math.floor(id / 256), id % 256, 0x01, 0x05, 0, 30)
     end
     local stop = at + #list * 7
     set(stop, 0x05, 0xFF, 0xFF)
     local mode = resume(DISC == 1 and 202 or 502, function(o) return o == 0x21 end, 1)
-    set32(SAVE1 + 8, at)
-    local cur
+    set32(SAVE1 + 8, at - 3)
+    local cur, given
     tick = function(n)
+      -- the clips are not this scene's: during the wait before each one, hand the game that clip's own subtitles
+      local pc = u32(PC)
+      local nxt = list[math.floor((pc - at + 3) / 7) + 1]
+      if pc >= at - 3 and pc <= stop and (pc - at + 3) % 7 == 0 and nxt ~= given and u32(SUBS) == 0x53425553 then
+        given = nxt
+        local f = nxt and io.open(ROOT .. (LISTS or "work/asm_en/clips/") .. nxt .. ".bin", "rb")
+        p32(SUBS_PTR, f and SUBS_BUF or 0)
+        if f then
+          local s = f:read("*a")
+          f:close()
+          for i = 1, #s do p8(SUBS_BUF + i - 1, s:byte(i)) end
+        end
+      end
       local i = math.floor((u32(PC) - at) / 7) + 1
       if i ~= cur and list[i] and u32(PC) >= at then
         cur = i

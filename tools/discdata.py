@@ -86,6 +86,11 @@ def films(b=None):
     return dict(sorted(out.items()))
 
 
+def film_ids(disc):
+    addr, n = FILM_DIR[disc]
+    return [struct.unpack_from("<I", exe(), addr - EXE_BASE + i * 8)[0] for i in range(n)]
+
+
 def film_bytes(disc, first, count):
     with open(tree(disc) / "BM.1", "rb") as f:
         f.seek(first * XA_SECTOR)

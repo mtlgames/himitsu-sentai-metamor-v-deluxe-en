@@ -1,9 +1,10 @@
-"""Build both patched discs: rom/*.bin -> work/discN/tree (pristine files) -> build/metamorv_dN_en.bin + .cue.
+"""Build both patched discs: rom/*.bin -> work/discN/tree (pristine files) -> work/discN/en (changed files)
+-> build/metamorv_dN_en.bin + .cue.
 
-    python -X utf8 tools/build.py
-
-No edits are applied yet, so the output equals the dumps.
+    python -X utf8 tools/build.py             the translation
+    python -X utf8 tools/build.py --marker    build/metamorv_dN_marker: every text replaced by its own id
 """
+import struct
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -11,20 +12,26 @@ from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent))
 import check_rom  # noqa: E402
+import discdata  # noqa: E402
+import scenes  # noqa: E402
+import subfont  # noqa: E402
+import subs  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DISCS = (1, 2)
+EXE_NAME = {1: "SLPS_016.26", 2: "SLPS_016.27"}
+PAYLOAD, PAYLOAD_END = 0x800B2300, 0x800BE000  # asm/subs.asm
 
 
-def tool(name):
-    hits = sorted((ROOT / "tools/mkpsxiso").rglob(name + ".exe")) or sorted((ROOT / "tools/mkpsxiso").rglob(name))
+def tool(name, home="mkpsxiso"):
+    hits = sorted((ROOT / "tools" / home).rglob(name + ".exe")) or sorted((ROOT / "tools" / home).rglob(name))
     if not hits:
-        sys.exit(f"{name} missing: python -X utf8 \"$(python tools/skill.py)/scripts/fetch_emu.py\" mkpsxiso")
+        sys.exit(f"{name} missing: python -X utf8 \"$(python tools/skill.py)/scripts/fetch_emu.py\" {home}")
     return str(hits[0])
 
 
-def run(cmd):
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, errors="replace")
+def run(cmd, cwd=ROOT):
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, errors="replace")
     if r.returncode:
         raise RuntimeError(f"{cmd[0]} exit {r.returncode}\n{r.stdout[-2000:]}{r.stderr[-2000:]}")
 
@@ -33,8 +40,8 @@ def rom(disc):
     return f"rom/Himitsu Sentai Metamor V Deluxe (Japan) (Disc {disc}).cue"
 
 
-def out(disc):
-    return ROOT / f"build/metamorv_d{disc}_en.bin"
+def out(disc, kind="en"):
+    return ROOT / f"build/metamorv_d{disc}_{kind}.bin"
 
 
 def unpack(disc):
@@ -52,12 +59,66 @@ def pack(layout, image):
     return image
 
 
-def build(disc):
-    return pack(unpack(disc), out(disc))
+def assemble(exe, resident, work):
+    """asm/subs.asm onto the EXE, which grows over its zeroed variables up to the end of the payload"""
+    work.mkdir(parents=True, exist_ok=True)
+    advances, glyphs = subfont.table()
+    for name, data in (("advances", advances), ("glyphs", glyphs), ("resident", resident)):
+        (work / f"{name}.bin").write_bytes(data)
+    (work / "in.exe").write_bytes(exe + bytes(PAYLOAD_END - discdata.EXE_BASE - len(exe)))
+    args = [x for k, v in {"EXE_IN": "in.exe", "EXE_OUT": "out.exe", "ADVANCES_BIN": "advances.bin",
+                           "GLYPHS_BIN": "glyphs.bin", "RESIDENT_BIN": "resident.bin"}.items() for x in ("-strequ", k, v)]
+    run([tool("armips", "armips"), str(ROOT / "asm/subs.asm"), "-root", str(work), "-erroronwarning", *args])
+    new = (work / "out.exe").read_bytes().rstrip(b"\0")
+    if new[PAYLOAD - discdata.EXE_BASE:][:4] != b"SUBS":
+        raise ValueError("no payload in the assembled EXE")
+    new += bytes(-len(new) % 2048)
+    return new[:0x1C] + struct.pack("<I", len(new) - 2048) + new[0x20:]
+
+
+def edit(kind):
+    """{disc: {file name: new bytes}}"""
+    rows = subs.script()
+    sub = subs.Subs(subs.marker(rows) if kind == "marker" else rows)
+    exe, new = discdata.exe(), {}
+    for disc in DISCS:
+        files = {i: sub.scene(i, b) if scenes.is_scene(i) else b for i, b in discdata.str_files(disc).items()}
+        data, exe = discdata.pack_str(disc, files, exe)
+        new[disc] = {"STR.D": data}
+    work = ROOT / f"work/asm_{kind}"
+    exe = assemble(exe, sub.resident, work)
+    (work / "clips").mkdir(exist_ok=True)
+    for name, data in sub.pages.items():  # for warp.lua's clip viewer
+        if name.isdigit():
+            (work / f"clips/{name}.bin").write_bytes(subs.listing({int(name): data}))
+    for disc in DISCS:
+        new[disc][EXE_NAME[disc]] = exe
+    return new
+
+
+def write(disc, files, kind):
+    """the changed files beside the pristine tree, and a layout that takes them from there"""
+    home = ROOT / f"work/disc{disc}"
+    layout = (home / "layout.xml").read_text(encoding="utf-8")
+    (home / kind).mkdir(exist_ok=True)
+    for name, data in files.items():
+        (home / kind / name).write_bytes(data)
+        if layout.count(f'<file name="{name}"') != 1:
+            raise ValueError(f"disc {disc}: {name} not in layout.xml")
+        layout = layout.replace(f'<file name="{name}"', f'<file name="{name}" source="{kind}/{name}"')
+    path = home / f"layout_{kind}.xml"
+    path.write_text(layout, encoding="utf-8")
+    return path
+
+
+def build(kind="en"):
+    with ThreadPoolExecutor() as pool:
+        list(pool.map(unpack, DISCS))
+        new = edit(kind)
+        return list(pool.map(lambda d: pack(write(d, new[d], kind), out(d, kind)), DISCS))
 
 
 if __name__ == "__main__":
     check_rom.check()
-    with ThreadPoolExecutor() as pool:
-        for path in pool.map(build, DISCS):
-            print(path.relative_to(ROOT))
+    for path in build("marker" if "--marker" in sys.argv else "en"):
+        print(path.relative_to(ROOT))
