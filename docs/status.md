@@ -22,6 +22,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     plus piece-exact BG.D and unpacked B.D checks, hook branch-target safety, STR.D content-level leaf/offset-table integrity,
     full 199+5 English picture pixel verification + `STR3001@i == STR2005` parity + cast caption top-90-row bounds, `docs/polish.md`
     fully ticked).
+  - Phase 7 re-review (r2) I1: `gfx/patches/BG97.png` redrawn, paints only the pixels under the Japanese text.
+    r2 Minors (BG85/BG91 smudges, shared `STR.D` test gap) left open.
   - Phase 7 review fixes: fixed `STR3001@c` (palette 58880) and `STR3001@i` (`STR2005` palette) + `headings()` colour wipe;
     committed hand-repaired RGBA patches in `gfx/patches/` for episode title cards (`BG85`, `BG88`, `BG91`, `BG97`, `BG100`, `BG103`);
     changed `STR2003_22` to "Load?", raised `STR2003_06` "Page" so `g` is unclipped, expanded `STR4040_06` to "Best subject:",
