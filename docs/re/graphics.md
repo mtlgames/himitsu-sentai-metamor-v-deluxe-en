@@ -51,7 +51,7 @@ Layouts found while reading them:
   (from byte 350 x 256) of each B.D 0x8E00 block: 176 wide, labels 24 rows apart. B.D 0x600, from byte 95 x 256: the same, ten
   weapon and 必殺 labels.
 - 3010-3013: 224 wide, 12 titles of 16 rows each. 2000 at 0xE100: 256 wide. 2000 at 0x4193D: 144 wide. All widths are in
-  `gfx.WIDTH`, **verified**: every one shows its marker in place in the marker build. 3001 mixes several widths, not worked out.
+  `gfx.WIDTH`, **verified**: every one shows its marker in place in the marker build. 3001 mixes several widths: parts `@a` to `@i` in `gfx.py`.
 - Room to put a picture back: a block must fit its old place. `gfx.replace()` uses the quick packer, then `fey.compress_tight()`,
   which packs the untouched B.D blocks 4-8% smaller than the game did.
 - 8000: 4 bits per pixel, 256 wide, palette in the first 32 bytes. 2002 and 2003: 256 wide. 2005: 152 wide. 6999 blocks: each has its

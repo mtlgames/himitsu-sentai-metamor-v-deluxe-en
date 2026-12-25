@@ -11,7 +11,7 @@ id	start	end	who	ja	en
 7001_10	29.57	31.09	Commander	志望は何かね？	And what is your goal?
 7001_11	31.46	33.24	Sharon	もちろん、宇宙刑事です！／ほーう。	- Space Sheriff, of course!\n- Oho.
 7001_12	34.00	38.92	Sharon	早く現場に出て、宇宙の平和を守りたいと願っています！	I want to get out in the field soon and protect the peace of the universe!
-7001_13	39.43	42.22	Commander	はっはっは、頼もしい限りだ。	Ha ha ha! How very reassuring.
+7001_13	39.43	42.22	Commander	はっはっは、頼もしい限りだ。	Ha ha ha! Most promising indeed.
 7001_14	43.02	47.20	Commander	しかしそのためには、この学校で様々なことを学ばねばならんぞ？	But for that, you have a great many things to learn at this school.
 7001_15	47.54	47.86	Sharon	はい。	Yes, sir.
 7001_16	48.34	50.08	Sharon	ご指導よろしくお願いします！	I look forward to your guidance!
@@ -58,7 +58,7 @@ id	start	end	who	ja	en
 7006_06	12.62	15.54	Commander	この地球に謎の航行物体が飛来した。	A mysterious craft has come to Earth.
 7006_07	16.10	17.96	Commander	その反応をキャッチしたのだ。	The searcher picked up its trace.
 7007_01	0.00	3.10	Sakie	またアドニスの手下ね！切り刻んでやる！	Adonis's goons again! I'll slash them to bits!
-7007_02	3.52	5.44	Moeko	咲慧ちゃん、過激！	Sakie-chan, that's extreme!
+7007_02	3.52	5.44	Moeko	咲慧ちゃん、過激！	Sakie-chan, that's so violent!
 7007_03	5.62	8.08	Commander	いや、反応を照会してみたところ、	No. I ran a check on that trace,
 7007_04	8.68	12.32	Commander	銀河警察連邦でも未確認の航行物体だ。	and even the Galactic Police Federation can't identify it.
 7007_05	12.64	15.10	Natsuki	銀河警察連邦でも未確認？	Not even the Galactic Police Federation?
@@ -146,7 +146,7 @@ id	start	end	who	ja	en
 7011_20	53.81	54.95	Kurumi	何よ、その態度は！	What's with that attitude!?
 7011_21	55.31	57.01	Sakie	慎重にいかなくちゃダメってこと！	I'm saying we have to be careful!
 7011_22	58.41	62.71	Sakie	まあ、ちょっと弱気すぎなのは認めるけどさ。	Okay, I admit I'm being kind of a chicken about it.
-7012_01	6.68	7.72	Reiko	海ですわ。	It is the sea!
+7012_01	6.68	7.72	Reiko	海ですわ。	Oh my, the sea!
 7012_02	8.30	8.94	Natsuki	そうか、	Oh, right,
 7012_03	9.52	11.68	Natsuki	麗子は海を見るのが初めてなんだね。	you've never seen the sea, Reiko.
 7012_04	12.02	12.86	Reiko	そうよ。	That's right.
@@ -200,7 +200,7 @@ id	start	end	who	ja	en
 7017_06	17.61	18.69	Commander	何が牛だ。	Cows? Nonsense!
 7017_07	18.99	22.39	Commander	生物調査であれば、死体を残すようなことはせん。	Real biological research would never leave carcasses.
 7017_08	22.69	25.05	Reiko	でも、キャトルミューティレーションといって…	But there is a thing called cattle mutilation...
-7017_09	25.28	32.42	Reiko	宇宙人によって牛や馬の血が抜き取られる事件が1967年、アメリカのコロラドで報告されていますわ。	In 1967, in Colorado, America, it was reported that aliens had drained the blood of cattle and horses.
+7017_09	25.28	32.42	Reiko	宇宙人によって牛や馬の血が抜き取られる事件が1967年、アメリカのコロラドで報告されていますわ。	In 1967, in Colorado, aliens were reported to have drained the blood of cattle and horses.
 7017_10	32.48	37.38	Commander	それは自然現象と、それに釣られた人為的な謀略による誤った情報だ。	That is false information, born of natural causes and the hoaxes they inspired.
 7017_11	38.14	43.06	Commander	恒星間航行能力を持つ宇宙人が、そんなくだらんことをするわけがない。	Aliens capable of interstellar flight would never do anything so silly.
 7017_12	43.60	45.08	Sakie	どうでもいいけど、麗子、	Not that it matters, but Reiko,
@@ -230,7 +230,7 @@ id	start	end	who	ja	en
 7020_05	8.38	10.54	Sharon	銀河警察連邦の宇宙刑事よ。	Space Sheriff, Galactic Police Federation.
 7020_06	11.36	12.66	Natsuki	銀河、警察…？	Galactic Police...?
 7021_01	0.00	5.53	Sakie	長官、銀河警察連邦って何種類ぐらいの宇宙人が加盟してるんですか？	Commander, about how many kinds of aliens belong to the Galactic Police Federation?
-7021_02	5.77	6.13	Sakie	うん。	Mm-hm.
+7021_02	5.77	6.13	Sakie	うん。	Right.
 7021_03	6.81	12.25	Commander	現在、789種類の知的生命体が連邦に加盟しておる。	At present, 789 species of intelligent life are members of the Federation.
 7021_04	13.41	16.97	Commander	しかしそれでも数十年に一度、新種の報告もある。	Even so, every few decades a new species is reported.
 7021_05	17.59	18.85	Reiko	今回がそうなんですね。	And this is one of those.
@@ -437,7 +437,7 @@ id	start	end	who	ja	en
 7036_08	26.84	27.80	Kurumi	そんなの嫌！	I don't want that!
 7036_09	28.32	29.98	Sakie	ちょっとの辛抱だよ。	It's just for a little while.
 7036_10	30.26	34.08	Sakie	それにさ、付き合ってみれば結構いい人かもしれないよ？	And you know, she might be pretty nice once you get to know her.
-7036_11	35.08	37.52	Kurumi	大紋寺長官と仲いいのが許せないのよ！	She's close to Commander Daimonji, and I can't forgive that!
+7036_11	35.08	37.52	Kurumi	大紋寺長官と仲いいのが許せないのよ！	I can't stand her being so close to Commander Daimonji!
 7036_12	38.90	43.78	Kurumi	嫌がらせなんてしてもしゃあないってのはOKだけど、あいつを好きになるなんてできないわ。	Okay, mean tricks won't get me anywhere. Fine. But there's no way I could ever like her.
 7036_13	44.13	45.11	Sakie	くるみー。	Kurumiii...
 7036_14	45.77	47.51	Natsuki	本格的な捜査は明日だ。	The real search starts tomorrow.
@@ -447,7 +447,7 @@ id	start	end	who	ja	en
 7036_18	57.45	58.93	Natsuki	こんな言い方しかできなくって。	That's the only way I know how to put it.
 7037_01	0.00	3.54	Kurumi	大紋寺長官がもう少し勘がよければ、	If Commander Daimonji were just a bit quicker to notice things,
 7037_02	3.80	5.34	Kurumi	くるみもこんなに…。	Kurumi wouldn't have to...
-7037_03	6.46	9.94	Natsuki	あの人は事件のことと食べることしか頭にないからね。	All he ever has on his mind is the case and food.
+7037_03	6.46	9.94	Natsuki	あの人は事件のことと食べることしか頭にないからね。	All he ever has on his mind is cases and food.
 7037_04	10.43	11.33	Kurumi	そうなのよね。	Isn't that the truth.
 7037_05	11.93	13.99	Sakie	まあ、うまくいくって。	Oh, it'll all work out.
 7037_06	14.75	18.13	Kurumi	ふぅ、ほんと新条って能天気よね。	Haah... You really are carefree, aren't you, Shinjo?
@@ -493,7 +493,7 @@ id	start	end	who	ja	en
 7041_07	21.34	21.92	Sakie	そうだね。	Good idea.
 7042_01	0.40	7.64	Sakie	なんか、嫌われてない？	Uh... is it me, or do they not like us here?
 7042_02	8.76	12.56	Reiko	UFO騒ぎまでは静かな漁村だったそうですから。	They say this was a quiet fishing village until the UFO uproar.
-7042_03	13.49	21.03	Reiko	町の人たちはともかく、わたくしたちみたいな旅行者を快く思わない人たちがいても、仕方がありませんわ。	Not all the townspeople, perhaps, but we can hardly blame those who do not care for travelers like us.
+7042_03	13.49	21.03	Reiko	町の人たちはともかく、わたくしたちみたいな旅行者を快く思わない人たちがいても、仕方がありませんわ。	Whatever the town as a whole may think, we can hardly blame those who do not care for travelers like us.
 7042_04	22.50	25.18	Sakie	でも、これじゃあ聞き込みもやりづらいなぁ。	But that makes it hard to ask around.
 7042_05	25.76	30.66	Reiko	でも、この人たちの誰かがUFOや宇宙人を見ている可能性がありますわ。／んー…。	- Still, any one of these people may have seen the UFO or the aliens.\n- Hmm...
 7042_06	32.54	36.04	Yahagi	やあやあ、君たちもUFO目当てで来たのかい？／え？	- Hey there! Did you kids come for the UFO too?\n- Huh?
@@ -502,7 +502,7 @@ id	start	end	who	ja	en
 7043_03	4.74	6.00	Reiko	矢作順二…。	Junji Yahagi"...
 7043_04	6.56	9.62	Yahagi	いや、アマチュアの研究家なんだけれどもね。	Well, I'm only an amateur researcher, you know.
 7043_05	10.58	12.38	Sakie	いきなり名刺出すなんて…。	Who hands out a card just like that...?
-7043_06	13.30	14.06	Yahagi	そうだよね。	Of course you did.
+7043_06	13.30	14.06	Yahagi	そうだよね。	It's only natural.
 7043_07	14.78	19.20	Yahagi	この一件は日本でもこれまでにない大規模なUFO事件だからね。	This is a UFO case on a scale Japan has never seen before!
 7043_08	19.86	23.18	Yahagi	君たちのようなちびっ子が興味を持ってもおかしくない。	No wonder it's got little kids like you interested.
 7044_01	0.06	1.66	Sakie	うん、興味あるある。	Yeah, we're super interested!
@@ -544,7 +544,7 @@ id	start	end	who	ja	en
 7045_19	45.75	47.53	Sakie	麗子、変だよ。	Reiko, you're being weird.
 7045_20	48.09	49.99	Sakie	あたしたちメタモルVなんだよ？	We're Metamor V, remember?
 7045_21	50.69	52.89	Sakie	そんなインチキっぽい本読まないでよ。	Don't go reading phony-sounding books like that.
-7046_01	0.00	4.04	Reiko	とにかく、やっと宇宙人らしい宇宙人が現れたのね。	In any case, at long last we have an alien who is like a proper alien.
+7046_01	0.00	4.04	Reiko	とにかく、やっと宇宙人らしい宇宙人が現れたのね。	In any case, at long last we have an alien worthy of the name.
 7046_02	4.28	4.66	Yahagi	え？	Huh?
 7046_03	5.16	9.28	Reiko	あ、あはは…いや、なんでもありませんわ。	Oh, ahaha... No, it is nothing at all.
 7047_01	0.00	2.99	Yahagi	あ、そうそう、これなんだが…。	Oh, that's right, I've got this thing here...
@@ -556,7 +556,7 @@ id	start	end	who	ja	en
 7047_07	14.21	17.49	Yahagi	ここだけの話、地元の人から買ったんだよ。	Just between us, I bought it from a local.
 7047_08	17.85	21.07	Yahagi	UFOが現れた翌朝、海で発見されたらしい。	They say it was found in the sea, the morning after the UFO came.
 7047_09	21.63	25.57	Sakie	でも、UFOかどうかわかんないよね？	But you can't tell if it's from a UFO, can you?
-7047_10	26.01	26.29	Yahagi	いや。	Oh, yes.
+7047_10	26.01	26.29	Yahagi	いや。	I can!
 7047_11	26.96	30.34	Yahagi	こんなに硬くて軽い素材は地球じゃ作れないよ。	Nobody on Earth can make a material this hard and light.
 7047_12	30.42	31.54	Reiko	ねえ、	Excuse me,
 7047_13	31.54	32.18	Reiko	貸してくださいます？	may I borrow it?
@@ -570,11 +570,11 @@ id	start	end	who	ja	en
 7048_07	20.31	21.69	Reiko	終わりましたわ。	I have finished.
 7048_08	22.71	23.65	Sakie	ありがとう、おじさん！	Thank you, mister!
 7048_09	24.30	26.14	Sakie	私たち、別荘に帰ります。	We'll go back to the villa now.
-7048_10	26.68	27.24	Yahagi	そうかい？	Will you?
+7048_10	26.68	27.24	Yahagi	そうかい？	So soon?
 7048_11	27.90	30.38	Yahagi	まあ、君たちもマメに調べてみることだな。	Well, you kids keep at your research too.
 7048_12	30.80	33.48	Yahagi	まだ他に破片を持っている奴がいるかもしれない。	Somebody else may have more fragments.
 7048_13	33.68	34.50	Sakie	そりゃどうも。	Thanks for the tip.
-7048_14	35.06	36.50	Sakie	麗子、帰るよ。	Reiko, let's go home.
+7048_14	35.06	36.50	Sakie	麗子、帰るよ。	Reiko, let's go.
 7048_15	36.96	37.28	Reiko	ええ。	Yes.
 7049_01	0.00	2.37	Sakie	おじさんはどこまで調べたんですか？	How much have you found out, mister?
 7049_02	2.67	3.75	Yahagi	今回の事件かい？	About this case?
@@ -633,11 +633,11 @@ id	start	end	who	ja	en
 7051_18	51.90	53.08	Reiko	新条さん？	Shinjo-san?
 7051_19	54.00	54.92	Sakie	なによ。	What?
 7051_20	55.44	57.92	Reiko	あなたは新条咲慧なんですよ？	You are Sakie Shinjo, are you not?
-7051_21	58.20	60.70	Reiko	懐疑的になってどうするんですか！	What will become of us if YOU turn skeptic!?
+7051_21	58.20	60.70	Reiko	懐疑的になってどうするんですか！	What will become of us if YOU turn skeptical!?
 7051_22	63.67	64.03	Sakie	え？	Huh?
 7051_23	64.03	66.39	Yahagi	写真と目撃証言が一致している。	The photos match what the witnesses say.
-7051_24	66.81	68.65	Yahagi	偽造や加工はありえないね。	They can't be faked or altered.
-7051_25	68.75	69.79	Reiko	そうですわよね。	They cannot, can they!
+7051_24	66.81	68.65	Yahagi	偽造や加工はありえないね。	No way they're faked or altered.
+7051_25	68.75	69.79	Reiko	そうですわよね。	None whatsoever!
 7051_26	70.37	73.05	Sakie	麗子、別人みたい…。	Reiko's like a different person...
 7052_01	0.00	4.20	Yahagi	大体この国は未知の飛行物体に対して関心がなさすぎる！	This country takes far too little interest in unidentified flying objects!
 7052_02	4.62	7.42	Yahagi	このままではUFO後進国になってしまうぞ！	At this rate, we'll end up a backward nation in UFOs!
@@ -707,7 +707,7 @@ id	start	end	who	ja	en
 7056_20	50.99	54.13	Sharon	だけど、あたしはあなたの体を心配して言ってるのよ！	But I'm saying this because I worry about your health!
 7056_21	54.25	57.25	Commander	俺の指揮だとゾルバ星系事件の二の舞になると言いたいのか！	You think my command would bring another Zorba system incident!?
 7056_22	57.37	57.55	Commander	-	
-7056_23	57.55	59.43	Sharon	今度は左足じゃ済まなくなるかもしれないわ！	This time you could lose more than your left leg!
+7056_23	57.55	59.43	Sharon	今度は左足じゃ済まなくなるかもしれないわ！	Next time, it may not stop at your left leg!
 7057_01	0.00	0.69	Moeko	喧嘩だ。	They're fighting.
 7057_02	0.99	5.17	Natsuki	ああ、それもいろんな感情がごちゃごちゃになったね。	Yeah, and with all sorts of feelings jumbled up in it.
 7057_03	5.67	6.93	Reiko	困りましたわね。	Oh dear, what are we to do?
@@ -747,7 +747,7 @@ id	start	end	who	ja	en
 7059_09	20.88	21.90	Sharon	いいえ、結構。	No, thank you.
 7059_10	22.40	26.34	Sharon	インスタントやオートグリルのボタンしか押さない人がいても、邪魔なだけですから。	Someone who only pushes buttons for instant meals and the auto-grill would just be in my way.
 7060_01	0.00	1.07	Commander	すまんな、	Forgive me.
-7060_02	1.77	3.83	Commander	みっともないところを見せてしまって。	That was an unseemly thing for you to see.
+7060_02	1.77	3.83	Commander	みっともないところを見せてしまって。	You shouldn't have had to see that.
 7060_03	4.41	8.45	Sakie	シャロンさんって、優しそうな人ですね。	Sharon-san seems like a kind person.
 7060_04	9.27	11.17	Moeko	きついとこもあるけど…。	She's kinda harsh sometimes, though...
 7060_05	11.63	15.23	Commander	ああ、俺ももっと気を遣えればな。	Yeah, if only I could be more considerate, too.
@@ -810,7 +810,7 @@ id	start	end	who	ja	en
 7065_05	12.26	12.66	Moeko	うん！	Uh-huh!
 7066_01	0.58	3.62	Moeko	ふ、二人とも！喧嘩はやめて！	B-Both of you! Stop fighting!
 7066_02	3.86	5.00	Commander	な、なんだ？	Wh-What is it?
-7066_03	5.46	6.84	Sharon	もえ子…さん？	Moeko... -san?
+7066_03	5.46	6.84	Sharon	もえ子…さん？	Moeko...-san?
 7066_04	8.00	10.26	Moeko	せっかくの旅行なのに…ううう…。	And on our special trip, too... Waaah...
 7066_05	12.14	13.62	Commander	どうしたんだ、友恵君。	What's wrong, Tomoe-kun?
 7066_06	14.30	17.29	Moeko	大人同士で…喧嘩ばっかり！	You're grown-ups... and all you do is fight!
@@ -857,7 +857,7 @@ id	start	end	who	ja	en
 7071_g1	2.57	3.22	Sakie	ねー。	It was!
 7071_02	3.52	7.50	Sakie	シャロンさんってさ、料理上手だよねー。	Sharon-san's a really good cook, isn't she?
 7071_03	8.68	12.32	Natsuki	長官もなんだかんだ言って、残さず食べてたからなー。	The Commander grumbled, but he didn't leave a single bite.
-7071_04	12.94	15.88	Kurumi	ふん、あんなのくるみにだって作れるわ。	Hmph. Even Kurumi could make that stuff.
+7071_04	12.94	15.88	Kurumi	ふん、あんなのくるみにだって作れるわ。	Hmph. Kurumi could make that stuff too.
 7071_05	16.24	21.24	Moeko	でも、高杜さん、この間の「ディナー万歳」ってテレビで、	But, Takamori-san, on TV the other day, on "Hooray for Dinner,"
 7071_06	21.66	23.78	Moeko	お料理失敗してたけど。	your cooking was a flop.
 7071_07	23.78	25.14	Reiko	わたくしもそれ見ましたわ！	I saw that as well!
@@ -896,7 +896,7 @@ id	start	end	who	ja	en
 7072_22	66.91	69.29	Natsuki	冷静さだけは失っちゃいけない。	Just don't lose your cool.
 7072_23	69.43	73.07	Reiko	もちろん。南百合麗子はいつだって冷静よ。	Of course. Reiko Minamiyuri is always cool-headed.
 7072_24	73.65	74.01	-	ああ。	Yeah.
-7073_01	0.01	3.77	Commander	そんな装置、当てになるのか？／本部で開発された新型よ。	- Can we rely on that gadget?\n- It's HQ's newest model.
+7073_01	0.01	3.77	Commander	そんな装置、当てになるのか？／本部で開発された新型よ。	- Is that gadget reliable?\n- It's the latest from headquarters.
 7073_02	4.05	6.67	Sharon	あなた、自分が使えないものは何でも疑うのよ。	You doubt anything you can't use yourself.
 7073_03	6.67	7.59	Commander	そんなことは言ってない。	I never said that.
 7073_04	7.83	9.15	Moeko	また喧嘩してるや。	They're fighting again.
@@ -914,7 +914,7 @@ id	start	end	who	ja	en
 7074_10	31.80	33.06	Sakie	何よ、捺紀。	What, Natsuki?
 7074_11	33.74	35.68	Natsuki	そういった話に嘘は多い。	A lot of those stories are lies.
 7074_12	36.40	40.28	Natsuki	ボクたちは自分で確認できた情報のみを頼りにした方がいい。	We should only rely on information we've confirmed ourselves.
-7074_13	40.52	41.78	Reiko	嘘なんかじゃないわ。	They are not lies!
+7074_13	40.52	41.78	Reiko	嘘なんかじゃないわ。	They aren't lies!
 7074_14	41.96	42.28	Natsuki	麗子。	Reiko.
 7074_15	43.42	46.64	Natsuki	小さい頃聞いた話を信じたいのはわかるけど。	I know you want to believe the stories you heard when you were little.
 7074_16	46.86	49.22	Kurumi	わたしたちはメタモルVなんですからね！	We're Metamor V, remember!
@@ -1040,7 +1040,7 @@ id	start	end	who	ja	en
 7088_14	41.22	42.26	Sakie	わたしたちはメタモルV。	We're Metamor V!
 7088_15	42.96	46.14	Sakie	侵入者からこの星を守る成長ヒロインよ！	The growing heroines who protect this planet from invaders!
 7089_01	0.00	1.75	-	-	
-7090_01	0.00	7.50	Alien	今の光は脅しだが、これ以上関わり合いを持とうとすれば、命の保証はできんぞ。	That light was a mere threat. But if you involve yourselves any further, we cannot guarantee your lives.
+7090_01	0.00	7.50	Alien	今の光は脅しだが、これ以上関わり合いを持とうとすれば、命の保証はできんぞ。	That light was merely a warning. But if you involve yourselves any further, we cannot guarantee your lives.
 7091_01	0.54	2.88	Sharon	逃げられた！？麗子さん、反応は！？	It got away!? Reiko-san, the reading!?
 7091_02	3.70	5.96	Reiko	消えています、痕跡も！	It is gone! The trail as well!
 7091_03	6.66	9.02	Reiko	でもトレースは続けていました！	But I kept the trace running!
@@ -1089,12 +1089,12 @@ id	start	end	who	ja	en
 7095_14	37.15	37.77	Kurumi	甘いわ。	Dream on.
 7095_15	38.33	42.41	Sharon	メタモルVに的確な指示を出すのが長官の職務よ。	A Commander's duty is to give Metamor V the right orders.
 7095_16	43.45	45.53	Sakie	シャロンさん、ごめんなさい。	I'm sorry, Sharon-san.
-7095_17	46.03	47.81	Sakie	こいつ、口が悪くって…	She's got such a big mouth...
+7095_17	46.03	47.81	Sakie	こいつ、口が悪くって…	She's got such a sharp tongue...
 7095_18	48.13	48.69	Sharon	ううん。	Not at all.
 7095_19	48.97	50.35	Sharon	正直なのはいいことよ。	It's good to be honest.
 7095_20	51.54	54.38	Sharon	誰でも上司が変わるのって不安だもの。	Anyone would worry about getting a new boss.
 7095_21	55.52	59.88	Reiko	ああ、シャロンさんも大紋寺長官の部下でしたものね。	Ah, you too served under Commander Daimonji, Sharon-san.
-7095_22	60.48	63.22	Kurumi	でも見捨てて本部に戻ったんだよねー。	But you dumped him and went back to HQ.
+7095_22	60.48	63.22	Kurumi	でも見捨てて本部に戻ったんだよねー。	But you ditched him and went back to headquarters.
 7095_23	63.44	64.12	Sakie	くるみ。	Kurumi!
 7095_24	64.64	65.64	Sharon	でもわかってね。	But please understand.
 7095_25	66.72	70.34	Sharon	彼の足の怪我は早く治療しなくちゃいけないの…	His leg injury has to be treated soon...
@@ -1126,7 +1126,7 @@ id	start	end	who	ja	en
 7099_02	3.25	5.27	Natsuki	宇宙人を見たって言ってたけど。	You said you saw an alien?
 7099_03	5.43	8.35	Witness	見たよ。学校の帰り、松崎牧場で。	I did! Coming home from school, at Matsuzaki Ranch.
 7099_04	8.62	10.74	Moeko	う、牛をさらってたの？	W-Was it stealing cows?
-7099_05	10.74	13.38	Witness	そうよ！見て回ってたの！触りながらね！	Yeah! It went round looking at them! And touching them!
+7099_05	10.74	13.38	Witness	そうよ！見て回ってたの！触りながらね！	Yeah! It went around looking at them! And touching them!
 7099_06	14.38	15.26	Sakie	牛をねえ…	Cows, huh...
 7099_07	16.76	19.04	Sakie	なんかやっぱり変な宇宙人だな。	That's still one weird alien.
 7099_08	20.28	23.08	Moeko	この子、どういうのなんだろう？	What is it with this girl?
@@ -1175,7 +1175,7 @@ id	start	end	who	ja	en
 7102_10	20.39	24.37	Sakie	人間にも昔はしっぽがあったって言うもんね。	They say humans used to have tails too.
 7102_11	24.67	27.47	Witness	一番太った牛を円盤でさらっていったのよ。	It took the fattest cow away in its saucer.
 7102_12	28.18	29.26	Natsuki	食べるためか。	To eat it, huh.
-7102_13	29.32	31.10	Witness	うん、きっとそうだよ。	Yeah, I bet it did.
+7102_13	29.32	31.10	Witness	うん、きっとそうだよ。	Yeah, I bet that's why.
 7102_14	31.26	34.12	Witness	どれが一番おいしそう？って聞いてきたもん。	It asked me which one looked tastiest!
 7102_15	34.58	35.44	Moeko	タコが…	An octopus...
 7102_16	35.98	37.78	Moeko	牛を食べるなんて…	eating a cow...
@@ -1196,8 +1196,8 @@ id	start	end	who	ja	en
 7103_12	30.30	32.62	Commander	タコが牛を食ってもおかしかないって。	Why shouldn't an octopus eat a cow?
 7103_13	33.16	33.90	Witness	だよね。うんうん、あははは！	Right? Yep, yep! Ahahaha!
 7103_14	34.82	38.72	Commander	俺は何をやってるんだ？	What am I doing?
-7104_01	0.00	1.13	Sakie	自信なくしちゃうなあ。	That's kind of a letdown.
-7104_02	2.17	4.41	Sakie	こんな地元の子に見られたなんて。	Imagine just some local kid seeing it.
+7104_01	0.00	1.13	Sakie	自信なくしちゃうなあ。	This is kind of a blow to my pride.
+7104_02	2.17	4.41	Sakie	こんな地元の子に見られたなんて。	Some local kid saw it before we did.
 7104_03	5.63	8.83	Natsuki	でも、どうして宇宙人ってわかったんだい？	But how did you know it was an alien?
 7104_04	9.06	12.26	Witness	タコみたいな形で、私に話しかけてきたの。	It looked like an octopus, and it talked to me.
 7104_05	12.52	14.20	Witness	地球の生き物じゃないわ。	No Earth animal does that.
@@ -1215,17 +1215,17 @@ id	start	end	who	ja	en
 7104_17	50.18	53.78	Witness	UFOに乗って、牛をさらったんだよ！	It came in a UFO and took a cow!
 7105_01	0.00	0.53	Sakie	長官…	Commander...
 7105_02	0.97	5.51	Commander	ああ、異星人の操るバイオドロイドという可能性もあるな。	Ah, it may also have been a biodroid controlled by aliens.
-7105_03	6.33	9.43	Commander	危うく自分の価値観から抜け出せなくなるところだった。	I very nearly got trapped in my own set of values.
+7105_03	6.33	9.43	Commander	危うく自分の価値観から抜け出せなくなるところだった。	I very nearly let my own preconceptions blind me!
 7105_04	10.19	10.75	Witness	じゃあね。	Bye now.
 7106_01	0.00	0.96	Natsuki	変わった子だな…	What an odd girl...
 7106_02	1.78	2.14	Moeko	ふぅ。	Phew.
 7106_03	2.72	6.10	Commander	諸君、もう少し聞き込みをしたら、別荘に帰るぞ。	Team, we ask around a little more, then return to the villa.
 7106_04	6.52	6.82	Crowd	はい。	Yes, sir.
 7108_01	0.00	2.80	Sakie	追跡班の成果は宇宙人との接触。	The tracking team made contact with the alien.
-7108_02	3.24	7.30	Sakie	聞き込み班は、宇宙人がどんな目的を持っているかがわかった。	And the asking-around team found out what the aliens are after.
+7108_02	3.24	7.30	Sakie	聞き込み班は、宇宙人がどんな目的を持っているかがわかった。	And the witness team found out what the aliens are after.
 7108_03	7.77	12.99	Natsuki	もっとも、聞き込みの方は信憑性に乏しいって長官が言ってたけどね。	Mind you, the Commander said that witness wasn't very reliable.
 7108_04	13.35	17.36	Kurumi	どっちにしてももうちょいよ。	Either way, we're nearly there.
-7108_05	17.92	20.74	Reiko	タコ型宇宙人か、惜しい。グレイじゃないのね。	Octopus aliens. What a pity. Not Greys, then.
+7108_05	17.92	20.74	Reiko	タコ型宇宙人か、惜しい。グレイじゃないのね。	Octopus aliens? Aw, so close. Not Greys, huh.
 7108_06	21.02	27.46	Moeko	れ、麗子ちゃん。／あ、あははは、なんでもありませんわ。	- R-Reiko-chan?\n- A-Ahahaha, it is nothing at all.
 7108_07	28.20	33.10	Sakie	とにかく、長官とシャロンさんが情報を検討してるから、	Anyway, the Commander and Sharon-san are going over the information.
 7108_08	33.10	35.20	Sakie	明日になったら捜査再開だよ！／おーっ！	- So tomorrow we're back on the case!\n- Yeah!
@@ -1244,7 +1244,7 @@ id	start	end	who	ja	en
 7109_13	27.27	28.09	Moeko	ホント？	Really?
 7109_14	28.33	31.83	Sakie	へー、くるみいいとこあるじゃん。	Wow, Kurumi, so you do have a nice side.
 7109_15	32.32	33.78	Kurumi	勘違いしないでよね！	Don't get the wrong idea!
-7109_16	34.16	38.76	Kurumi	夏休みの宿題が間に合わなかったら、たっぷり居残り勉強させられるのよ！	If our summer homework isn't done in time, we'll be kept after school forever!
+7109_16	34.16	38.76	Kurumi	夏休みの宿題が間に合わなかったら、たっぷり居残り勉強させられるのよ！	If our summer homework isn't done in time, we'll get tons of detention!
 7109_17	39.28	40.74	Kurumi	そんなのくるみ嫌だもん！	Kurumi doesn't want that!
 7109_18	42.24	43.20	Sakie	あ…そっか。	Ah... right.
 7109_19	44.02	48.58	Reiko	わたくしはシャロンさんにトレーサーの分析結果を聞きに行こうと思うんですけど。	I was thinking of asking Sharon-san about the tracer's results.
@@ -1300,7 +1300,7 @@ id	start	end	who	ja	en
 7114_21	78.20	79.18	Reiko	そうですわね。	That is true.
 7115_01	0.00	5.94	Sakie	まあでも、長官も元気でやってるみたいですし、あまり気にしないでください。あはは。	But hey, the Commander's doing just fine, so don't let it bother you too much. Ahaha.
 7115_02	6.92	8.38	Sakie	長官って。	The Commander...
-7115_03	9.07	16.67	Sakie	間抜けでドジなところもあるけど、勇気があるし、真面目ですから。地球の平和は一応平気ですって。	can be a dope and a klutz, but he's brave, and he's serious. Earth's peace is safe with us, more or less.
+7115_03	9.07	16.67	Sakie	間抜けでドジなところもあるけど、勇気があるし、真面目ですから。地球の平和は一応平気ですって。	can be a dope and a klutz, but he's brave, and he's serious. So Earth's peace is safe, more or less.
 7115_04	17.14	20.16	Natsuki	咲慧くん、間抜けとドジは余計だよ。あはは。	Sakie-kun, you could've left out the dope and klutz. Ahaha.
 7115_05	22.02	22.38	Sharon	ありがとう。	Thank you.
 7115_06	24.06	28.14	Sharon	そうね、昔のことを悔やんでも仕方がないものね。	You're right. There's no use regretting the past.
@@ -1309,7 +1309,7 @@ id	start	end	who	ja	en
 7116_02	4.86	5.18	Sakie	え？	Huh?
 7116_03	6.74	9.34	Sharon	今日はもう休みなさい。明日は早いから。	Get some rest now. We start early tomorrow.
 7116_04	9.82	10.14	Crowd	はい。	Yes, ma'am.
-7117_01	0.00	5.32	Sakie	ねえねえ、シャロンさんと長官って、昔はどんな関係だったんですか？	Hey, hey, what were you and the Commander to each other back then, Sharon-san?
+7117_01	0.00	5.32	Sakie	ねえねえ、シャロンさんと長官って、昔はどんな関係だったんですか？	Hey, hey, Sharon-san, what was the deal with you and the Commander back then?
 7117_02	5.42	6.26	Natsuki	咲慧くん。	Sakie-kun.
 7117_03	6.28	8.14	Sakie	だって、興味あるじゃん。	What? I'm curious!
 7117_04	9.81	10.43	Sharon	そうね。	Let's see...
@@ -1324,16 +1324,16 @@ id	start	end	who	ja	en
 7118_07	15.14	15.90	Sharon	複雑よ。	Complicated.
 7118_08	17.04	23.94	Sharon	私と彼は、個人的な仲がどうって前に、地球の平和を守るパートナー同士だったから。	Before anything personal, he and I were partners, protecting the peace of Earth.
 7118_09	25.00	27.94	Natsuki	まずは、仕事の関係があったんですね。	So first of all, it was about work.
-7118_10	28.26	29.54	Sharon	突き詰めていっちゃえばね。	If you thrust to the core of it, yes.
+7118_10	28.26	29.54	Sharon	突き詰めていっちゃえばね。	If you thrust right to the point, yes.
 7118_11	30.86	33.06	Sharon	それに彼って仕事第一だったから。	And for him, work always came first.
 7118_12	34.23	38.77	Sharon	こっちがどう思っても、気持ち伝わらなかったな。	Whatever I felt for him, it never got through.
 7118_13	40.25	40.69	Reiko	なんか…切ないですね。	That is... rather sad.
 7118_14	44.70	53.54	Sharon	昔はね。でも今は吹っ切れてるもの。この仕事をしてる以上、個人的な感情より任務が優先されるから。	It was, once. But I'm over it now. As long as I do this job, the mission comes before my personal feelings.
 7119_01	0.00	2.14	Natsuki	シャロンさんは大人なんですね。	You're so grown-up, Sharon-san.
 7119_02	3.14	7.12	Natsuki	ボクたち、いつも感情的になって喧嘩ばかりだもんな。	We're always getting emotional and fighting with each other.
-7119_03	9.35	11.03	Sharon	うふふ、子供はそれでいいのよ。	Hee hee, children should.
+7119_03	9.35	11.03	Sharon	うふふ、子供はそれでいいのよ。	Hee hee, that's fine for children.
 7119_04	11.31	17.45	Sakie	あの、私…シャロンさんが新しい長官になっても全然平気ですから。	Um, I'm... totally fine with it if you become our new Commander, Sharon-san.
-7119_05	18.35	22.59	Sakie	くるみなんかは納得しないだろうけど、きっと説得します。	Kurumi won't like it, but I'll talk her round, I promise.
+7119_05	18.35	22.59	Sakie	くるみなんかは納得しないだろうけど、きっと説得します。	Kurumi won't like it, but I'll talk her into it, I promise.
 7119_06	23.37	23.71	Sharon	ありがとう。	Thank you.
 7119_07	24.99	26.93	Sharon	今日はもう遅いから、おやすみなさい。	It's late now, so good night.
 7119_08	27.41	29.27	Natsuki	はい、おやすみなさい。	Yes, ma'am. Good night.
@@ -1371,7 +1371,7 @@ id	start	end	who	ja	en
 7122_08	27.21	29.47	Sharon	今日はもう休みなさい。明日は早いから。	Get some rest now. We start early tomorrow.
 7122_09	30.07	30.43	Reiko	はい！	Yes, ma'am!
 7123_01	0.00	1.19	Moeko	えーっと…	Ummm...
-7123_02	1.19	4.93	Kurumi	ほらほら、そこの計算間違ってるよ。	Look, look, you got that sum wrong there.
+7123_02	1.19	4.93	Kurumi	ほらほら、そこの計算間違ってるよ。	Look, look, you got that part wrong.
 7123_03	5.11	7.39	Sakie	分数って難しいもんなー。	Fractions sure are hard.
 7123_04	7.75	10.31	Kurumi	だけど、間違ってたら恥ずかしい問題だよ。	But this one's embarrassing to get wrong.
 7123_05	11.47	13.19	Moeko	うん！もう一回やってみる！	Okay! I'll try again!
@@ -1391,7 +1391,7 @@ id	start	end	who	ja	en
 7124_10	23.83	27.89	Kurumi	大紋寺長官。この事件が解決したら…	Commander Daimonji. When this case is solved...
 7124_11	27.89	28.61	Commander	ん？	Hm?
 7124_12	29.45	32.15	Kurumi	足の治療に、戻るんですか？	are you going back to get your leg treated?
-7124_13	33.17	38.91	Commander	まだ決めてはいないが、キンブル先生は放浪癖のある天才外科医でな。	I haven't decided yet. Dr. Kimble is a genius surgeon with a wandering habit.
+7124_13	33.17	38.91	Commander	まだ決めてはいないが、キンブル先生は放浪癖のある天才外科医でな。	I haven't decided yet. Dr. Kimble is a genius surgeon with a habit of wandering off.
 7124_14	39.99	45.17	Commander	10年に一度、一定の星系にやってきては、2ヶ月ほど滞在してな。	Once every ten years he comes to a certain star system, stays for about two months...
 7124_15	46.05	47.99	Commander	再び旅に出てしまう。	and sets off on his travels again.
 7124_16	48.65	50.03	Commander	変わった名医なんだ。	An odd man, but a great doctor.
@@ -1416,7 +1416,7 @@ id	start	end	who	ja	en
 7125_19	52.02	52.84	Sakie	くるみ？	Kurumi?
 7125_20	53.84	55.92	Kurumi	大紋寺長官はやっぱり悩んでる。	You're still torn, Commander Daimonji.
 7125_21	56.44	59.34	Kurumi	なら、治療にかけてみる方がいいもん。	Then it's better to take a chance on the treatment.
-7125_22	60.18	61.02	Kurumi	寂しいけど…	Kurumi will miss you, but...
+7125_22	60.18	61.02	Kurumi	寂しいけど…	I'll miss you, but...
 7125_23	62.32	63.34	Commander	考えておこう。	I'll think about it.
 7126_01	0.00	0.67	Sakie	名医なんだ…	A great doctor, huh...
 7126_02	2.01	3.09	Moeko	ふーん。	Hmm.
@@ -1453,7 +1453,7 @@ id	start	end	who	ja	en
 7128_07	16.23	17.11	Sakie	重いんでしょう？	is serious, right?
 7128_08	17.47	21.41	Commander	そうだが、キンブル先生は宇宙的に評価されているんだ。	It is, but Dr. Kimble is renowned all over the universe.
 7128_09	22.27	25.07	Commander	これまで治療した人数は数十万以上だ。	He has treated hundreds of thousands of people.
-7128_10	25.83	31.53	Sakie	ふーん…でも、絶対治せるって保証はないんでしょ？	Hmm... But there's no guarantee he can absolutely cure it, right?
+7128_10	25.83	31.53	Sakie	ふーん…でも、絶対治せるって保証はないんでしょ？	Hmm... But he can't absolutely guarantee he'll cure it, right?
 7128_11	31.65	32.47	Commander	そりゃそうだ。	Well, of course not.
 7128_12	33.09	36.45	Commander	この宇宙に絶対という言葉は存在しない。	The word "absolutely" does not exist in this universe.
 7128_13	36.81	37.51	Kurumi	ですよね？	See?
@@ -1489,7 +1489,7 @@ id	start	end	who	ja	en
 7132_04	7.58	10.62	Alien	我々はガンマ星系からやってきた。	We have come from the Gamma system.
 7132_05	11.02	12.28	Alien	ガンマ星人。	We are the Gammans.
 7132_06	13.15	18.79	Alien	君たちとは全く異なる進化を遂げた、知的生命体だ。	Intelligent life forms who evolved in an entirely different way from you.
-7132_07	19.13	20.83	Kurumi	目的を聞きましょうか？	Shall we hear your purpose?
+7132_07	19.13	20.83	Kurumi	目的を聞きましょうか？	Okay, so what's your purpose?
 7132_08	21.59	22.61	Alien	どちらのだ？	Which one?
 7132_09	23.13	23.87	Kurumi	両方よ！	Both of them!
 7132_10	24.41	28.13	Kurumi	地球に来た目的は！？くるみたちを誘拐した目的は！？	Your purpose for coming to Earth! And for kidnapping Kurumi and the others!
@@ -1544,7 +1544,7 @@ id	start	end	who	ja	en
 7137_06	19.15	21.21	Kurumi	こそこそ誘拐なんてしないでさ。	Instead of sneaking around kidnapping them.
 7137_07	21.59	24.87	Alien	それでは地球の文化に干渉することになる。	That would be interfering with Earth's culture.
 7137_08	25.88	31.38	Alien	我々は、貴様たちのような下等生物と交流するつもりはない。	We have no intention of associating with lower life forms such as yourselves.
-7137_09	32.30	33.62	Reiko	私たちが下等…	We are lower...?
+7137_09	32.30	33.62	Reiko	私たちが下等…	We are... lower life forms?
 7137_10	34.00	38.78	Moeko	はっきりと言うよね。(?)	It sure doesn't mince words.
 7137_11	38.78	40.44	Alien	二つ目の質問に答えよう。	Now to answer your second question.
 7137_12	41.68	48.66	Alien	我々の狩猟を妨害するお前たちには、少々ここにいてもらおう。	You who would obstruct our hunt shall remain here for a while.
@@ -1565,9 +1565,9 @@ id	start	end	who	ja	en
 7138_14	31.45	35.73	Alien	あんなにうまい肉は、宇宙でも珍しいのだ！	Meat that delicious is rare even in space!
 7138_15	36.17	36.43	Kurumi	ちょっと！	Hello?
 7138_16	37.00	38.48	Kurumi	勝手言ってんじゃないわよ！	Don't be so selfish!
-7138_17	38.62	41.64	Kurumi	地球のものはくるみたち地球人のものなんだからね！	What's on Earth belongs to Kurumi and us Earthlings!
+7138_17	38.62	41.64	Kurumi	地球のものはくるみたち地球人のものなんだからね！	What's on Earth belongs to Earthlings like Kurumi!
 7138_18	41.80	43.52	Sakie	そ、そうだよ！	Y-Yeah!
-7138_19	43.86	47.56	Reiko	どうしても欲しいのなら、正式な手続きが必要ですわ！	If you simply must have them, you have to go through the proper channels!
+7138_19	43.86	47.56	Reiko	どうしても欲しいのなら、正式な手続きが必要ですわ！	If you simply must have them, you must go through the proper channels!
 7138_20	48.21	51.63	Alien	我々は地球の法に従うつもりはない。	We have no intention of obeying Earth's laws.
 7138_21	52.13	55.01	Alien	我々が宇宙の法なのだ。	We are the law of the universe.
 7138_22	56.20	58.16	Alien	そして二つ目の答え。	And now, the second answer.
@@ -1588,8 +1588,8 @@ id	start	end	who	ja	en
 7140_07	9.72	13.12	Sakie	なら、大気圏突入と軌道調整は任せたわ。	Then atmospheric entry and orbit control are all yours.
 7140_08	13.26	13.78	Natsuki	了解。	Roger.
 7141_01	0.00	3.06	Moeko	しっかし、あっけなく成功したよね。	Man, that was way too easy!
-7141_02	3.06	7.52	Reiko	そりゃそうよ。このタコだって、あたくしたちが成長できるなんて、	Well, naturally. That we can grow is something this octopus
-7141_03	7.81	9.47	Reiko	想像もしてなかったんだろうしね。	never even imagined, I'm sure.
+7141_02	3.06	7.52	Reiko	そりゃそうよ。このタコだって、あたくしたちが成長できるなんて、	Well, naturally. Us, able to grow?
+7141_03	7.81	9.47	Reiko	想像もしてなかったんだろうしね。	This octopus never even imagined it, I bet.
 7141_04	11.13	12.05	Sakie	進路クリア！	Course clear!
 7141_05	12.67	13.75	Sakie	遮蔽シールドオン！	Cloaking shield on!
 7141_06	16.71	19.89	Sakie	さあ、地球に戻ったら、戦闘だよ！	Okay, once we're back on Earth, it's battle time!
@@ -1640,7 +1640,7 @@ id	start	end	who	ja	en
 7154_02	2.23	6.25	Commander	これからもこの調子で、地球の平和を守り抜くぞ。	Let's keep it up, and protect the peace of Earth to the end!
 7154_03	6.69	7.05	Crowd	はい！	Yes, sir!
 7155_01	0.00	3.08	Commander	うーん、今回の戦いはまあまあだったな。	Hmm, today's battle was so-so.
-7155_02	3.80	6.22	Commander	しかし、この程度の相手に手こずりすぎだ。	But you struggled far too much with a foe like that.
+7155_02	3.80	6.22	Commander	しかし、この程度の相手に手こずりすぎだ。	But you struggled far too much against such a weak foe.
 7155_03	6.76	8.62	Commander	さらなる精進に期待するぞ。	I expect you to train even harder.
 7155_04	9.22	9.54	Crowd	はい。	Yes, sir.
 7156_01	0.04	1.66	Commander	なんだなんだ、今回の戦いは。	What on earth was that battle?
@@ -1666,9 +1666,9 @@ id	start	end	who	ja	en
 7158_10	33.15	37.19	Sakie	でも、長官はやりそうだなぁ…／んん？	- But you'd do it, wouldn't you, Commander?\n- Hmm!?
 7159_01	0.00	1.70	Sakie	今回は危なかったなぁ。	That was a close one.
 7159_02	2.36	6.16	Moeko	もしかしたら、地球に戻れなかったかも。	We might never have made it back to Earth.
-7159_03	6.44	7.96	Reiko	でも、それはそれで…	But then again...
-7159_04	8.67	12.27	Reiko	ガンマ星に行けるんでしたら、わたくし、それはそれで…	if we could have gone to planet Gamma, I would, then again...
-7159_05	12.27	15.33	Kurumi	いやだよ！そしたらお仕事できなくなっちゃうもん！	No way! Then Kurumi couldn't do her job anymore!
+7159_03	6.44	7.96	Reiko	でも、それはそれで…	Although, in its own way...
+7159_04	8.67	12.27	Reiko	ガンマ星に行けるんでしたら、わたくし、それはそれで…	if it meant visiting planet Gamma, I might not have minded...
+7159_05	12.27	15.33	Kurumi	いやだよ！そしたらお仕事できなくなっちゃうもん！	No way! Then I couldn't do my job anymore!
 7159_06	15.45	17.51	Sakie	周りはタコばっかりだしね。	And there'd be nothing but octopuses around.
 7159_07	18.91	22.53	Natsuki	咲慧くんなら、彼らともうまく付き合えるだろうけどね。	You'd get along just fine with them, though, Sakie-kun.
 7159_08	23.39	29.78	Sakie	あー？それ、私がタコ並みってこと？／あははははは！	- Huh!? You mean I'm on the same level as an octopus?\n- Ahahahaha!
@@ -1681,7 +1681,7 @@ id	start	end	who	ja	en
 7161_02	2.33	2.65	Commander	ああ。	Yes.
 7161_03	4.29	5.03	Commander	シャロン…	Sharon...
 7161_04	5.11	5.79	Sharon	安心して。	Don't worry.
-7161_05	6.63	9.23	Sharon	ガンマ星人は必ず私が送り届けるから。	I'll make sure the Gammans get there.
+7161_05	6.63	9.23	Sharon	ガンマ星人は必ず私が送り届けるから。	I'll deliver the Gammans myself.
 7161_06	9.33	9.41	Commander	ああ。	Good.
 7161_07	12.21	17.59	Sharon	あなたの足は一生治らないかもしれないけれど、	Your leg may never heal for as long as you live...
 7161_08	19.19	20.13	Sharon	今のあなたには…	but now, you have...
@@ -1718,14 +1718,14 @@ id	start	end	who	ja	en
 7165_08	22.22	22.50	Crowd	はい、	Yes, sir,
 7165_09	22.86	23.50	Moeko	長官！	Commander!
 7166_01	0.00	5.88	Sharon	シャトナー、あなたの足はもう治ることはないかもしれない。	Shatner, your leg may never heal now.
-7166_02	8.94	12.98	Sharon	でも、今のあなたには素晴らしい部下が、いえ、仲間がいる。	But today you have wonderful subordinates. No... wonderful comrades.
+7166_02	8.94	12.98	Sharon	でも、今のあなたには素晴らしい部下が、いえ、仲間がいる。	But now, you have wonderful subordinates. No... wonderful comrades.
 7166_03	14.90	16.94	Sharon	これからも、頑張って。	Keep giving it your best.
 7500_01	0.00	2.20	Sakie	さあ、楽しい夏休み！	Yay, summer vacation!
 7500_02	2.40	3.98	Sakie	海に山に、	The sea, the mountains...
 7500_03	3.98	5.82	Sakie	どこに遊びに行こうかなーと。	Where should we go and play?
 7500_04	6.36	10.04	Sakie	でも、あたしたちは謎の円盤事件の捜査に駆り出されて…	But we get roped into investigating a mystery saucer...
 7500_05	10.75	13.13	Sakie	次回、ひみつ戦隊メタモルV、	Next time on Himitsu Sentai Metamor V...
-7500_06	13.71	14.95	Sakie	「銀色の遭遇」。	"Silver Encounter"!
-7500_07	15.09	17.07	Sakie	大紋寺長官の過去に、	To Commander Daimonji's past...
+7500_06	13.71	14.95	Sakie	「銀色の遭遇」。	"Silver Encounter!
+7500_07	15.09	17.07	Sakie	大紋寺長官の過去に、	Commander Daimonji's Past"!
 7500_08	17.19	18.37	Sakie	メタモル	Metamor...
 7500_09	18.37	19.21	Sakie	チェーンジ！	Chaaaange!

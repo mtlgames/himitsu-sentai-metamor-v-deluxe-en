@@ -1,0 +1,268 @@
+- [x] 1065_09 - 生身で私を逮捕するだと？ "arrest me with an untransformed body?" - "in the flesh" means "in person" in English, so the taunt about his lost power is blurred - EN: And mere flesh would arrest me? Preposterous!
+- [x] 1081_04 - 生まれの違いを思い知るがいい！ "learn the difference in our birth" - "how far apart our births have set us" is tangled, and this is his battle cry - EN: Now learn the gulf between your birth and mine!
+- [x] 1957_12 - ここでうだうだしててもしゃーないか "no use dithering here" - うだうだ is dawdling, not "moping"; nobody is sulking - EN: No use dithering around here.
+- [x] 1901_13 - まなみの穴よね "it's the gap Manami left" - "It's the hole Manami left, huh." is literal and does not connect to the talk of being short-handed - EN: Manami left a real hole, huh.
+- [x] 1083_06 - メタモルVよ - "Hear me" is also the King's and Dandy's phrase (1051_09, 1061_05), so the Commander sounds like the villains; style-reference has plain "Metamor V!" - EN: Metamor V!
+- [x] 1901_04 - メタモルVよ - same as 1083_06 - EN: Metamor V!
+- [x] 1007_07 - そっちは学校行ってないんだろうけど - "skipping school" makes it truancy. Sakie assumes this grown-up-looking cosplayer doesn't go to school, which sets up Kurumi's "I've gotta get to school too!" (1007_16). - EN: Maybe you don't go to school, but it's my very first day at a new one!
+- [x] 1033_03 - 新条さんは、その…。 (runs into 1033_04 運動って…) - joined up, the English is "are you... at sports...", with the adjective missing; 1033_04 can stay as it is. - EN: Um, Shinjo-san, are you good...
+- [x] 1032_08 - 君にマニュアルを進呈しよう。 - "present you the manual" is ungrammatical. - EN: Allow me to give you the manual.
+- [x] 1046_01 - 別にいいけど。はぁ… - "Sigh..." reads as a stage direction, but the player hears a breath. - EN: I don't mind, I guess. Haah...
+- [x] 1015_02 - あ、さっきの子。 - "you're from before" is stiff. - EN: Oh, the girl from before.
+- [x] 1028_01 - 一緒に悩んで解決できればいいけど - "worry it out" is not an English phrase. - EN: Hmm... I wish we could work it out together, but I guess we can't...
+- [x] 1037_06 - 偉いなー、すごいなー。 - "good of you" thanks someone for a favor; this is flattery for putting schoolwork first. - EN: Wow, good for you! Amazing!
+- [x] 1037_07 - ふーん, Kurumi pleased by the flattery - "Hmph" sounds offended, which blurs the joke that she fell for it. - EN: Well, well. For a new girl, you sure know what's what.
+- [x] 1035_10 - 嫌な子！ - "horrid" is Reiko's vocabulary; Kurumi is snappy, and the line is only 0.6 s long. - EN: What a brat!
+- [x] 1044_02 - そりゃ頼もしいぞ。 - "How very..." is Reiko's pattern in the style reference, not the Commander's. - EN: Is that so? Now that's reassuring!
+- [x] 1011_06 - もえ子さんに対して冷静な対処。 - "So calm in her handling of" is stiff even for Reiko. - EN: How calmly she dealt with Moeko-san.
+- [x] 2042_01 - あんな性格だったら素敵 - Sakie is finishing Moeko's broken-off sentence (2029_17), and Moeko replies "You guessed just what Moeko was going to say". "I'd love to" sounds like Sakie's own wish, so the guess is lost. - EN: `You wish you were always like that.`
+- [x] 2051_01 - 何よケチ！カッコばっかりつけちゃってさ！ - She says this to Natsuki's face to make her mad (2051_04). "What a meanie!" talks about Natsuki instead of to her. - EN: `You meanie! Always trying to look so cool!`
+- [x] 2056_02 - そういえば… - "Now that I think..." is a broken idiom and reads as an error, not a trailing thought. - EN: `That reminds me...`
+- [x] 2056_08 - 忠誠の帽子がこの銀河にあると - The colon construction is hard to follow, and nobody would say it aloud, least of all Reiko. - EN: `Somewhere in this galaxy is a Hat of Loyalty that endlessly heals one who swears loyalty to a master.`
+- [x] 2049_18 - なんて強さなの - "How strong can you get?" sounds like a question to Sakie. Kurumi is muttering in awe, and 2049_20 is in the third person. - EN: `Shinjo... She's so strong.`
+- [x] 2048_01 - やめたくて… - "You want to, so you quit..." leaves "want to" with nothing to attach to. - EN: `You want out, so you quit...`
+- [x] 2043_16 - それがわかっちゃうのがもったいないのか - "It's a waste to find that out" is a literal もったいない. - EN: `Oh, I see. It's a shame to find that out already.`
+- [x] 2039_01 - 2人だから仕掛けたのだ - "because you were two" can be misread as an age. - EN: `I only struck as there were two of you.`
+- [x] 2039_02 - 3人いては今の私に勝ち目は… - 今の私 is "as I am now", which sets up his later power-up. "I now stand no chance" loses that. - EN: `Against three, as I am, I have no chance...`
+- [x] 2019_01 - か、敵いっこない…(?) - Labelled Sakie, but it comes right after Dandy's scream (2018_01) and before Reiko's taunt (2020_01), so it may be Dandy. Check by ear. The current English works for either speaker; change it only if it is Dandy. - EN: `I c-cannot win...` (waived: only a listener can tell who speaks; the line fits either)
+- [x] 2068_01 - ダメだよ, answering Reiko's "please leave this to me" (2060_02) - "No, you can't." sounds like Reiko isn't able to; Sakie is declining the offer - EN: No, I can't let you.
+- [x] 2070_11 - 佐山さんがメタモルブルーになってくれるんだ - said to Natsuki's face, but the English talks about her in the third person - EN: Sayama-san, you're going to be Metamor Blue!
+- [x] 2076_03 - ダンディめ、足止めに失敗したな - Dandy isn't there; "Dandy, you fool! You failed" sounds like Erika is speaking to him - EN: That fool Dandy! He failed to hold them back!
+- [x] 2082_05 - 君の気持ちはよく理解できたつもりだ - "how you feel very well" misreads easily - EN: was honestly hard to follow, but I think I understand your feelings.
+- [x] 2062_17 - 身体だけじゃなくって、心も大きくなる - comma splice, and it loses the team's word "grow" right after "what do we grow for?" - EN: Metamor V grows our hearts, too, not just our bodies, doesn't it?
+- [x] 2071_02 - 貴様がいなくなれば…必殺技が使えまい - wordy for a cold threat - EN: Without you, Metamor V cannot use its special move.
+- [x] 2089_04 - キャリアはくるみの方が上だよ - "career is longer than yours" is stiff - EN: Kurumi's had a longer career than you!
+- [x] 2093_06 - そう思ったんだ - "That's what I thought." can sound smug after 2093_05 - EN: That's how it felt to me.
+- [x] 2096_04 - お待たせ！ - "Thanks for waiting!" sounds like a shop clerk, not a hero's entrance - EN: Sorry we're late!
+- [x] 2500_03 - くるみはせっかち - "hasty" is bookish for Kurumi - EN: and Kurumi's impatient.
+- [x] 2930_05 - なんか嫌だな、そういうのって - "that kind of thing" is vague and literal - EN: Just sitting around kind of bugs me. Heh heh...
+- [x] 7042_03 - 町の人たちはともかく、…快く思わない人たちがいても仕方がない - "Not all the townspeople, perhaps, but..." is muddled: it is unclear who dislikes whom - EN: `Whatever the town as a whole may think, we can hardly blame those who do not care for travelers like us.`
+- [x] 7036_11 - 仲いいのが許せないのよ - "I can't forgive that" is literal and flattens Kurumi's snap - EN: `I can't stand her being so close to Commander Daimonji!`
+- [x] 7037_03 - 事件のことと食べることしか頭にない - "the case and food" sounds like one particular case, but this is a general jab at him - EN: `All he ever has on his mind is cases and food.`
+- [x] 7001_13 - 頼もしい限りだ - "How very reassuring" can sound sarcastic, but he is sincerely pleased - EN: `Ha ha ha! Most promising indeed.`
+- [x] 7012_01 - 海ですわ - Reiko's first sight of the sea; "It is the sea!" is stiff and loses the wonder - EN: `Oh my, the sea!`
+- [x] 7017_09 - 1967年、アメリカのコロラドで報告 - "in Colorado, America, it was reported that" is clumsy to say aloud - EN: `In 1967, in Colorado, aliens were reported to have drained the blood of cattle and horses.`
+- [x] 7007_02 - 過激！ - "that's extreme!" is a dictionary rendering, not a timid child's reaction to "slash them to bits" - EN: `Sakie-chan, that's so violent!`
+- [x] 7021_02 - うん - tagged Sakie, but it directly follows her own question and precedes the Commander's answer, so it is probably his grunt. Needs a listen; if it is his - EN: `Right.`
+- [x] 3054_12 - When Kurumi gets mad and Moeko flusters, it angers her more - Kurumi calls herself "Kurumi", so "she panics" reads as Kurumi panicking - EN: When Kurumi gets mad and Tomoe panics, that only makes me madder.
+- [x] 3048_02 - Kurumi agrees to be in the same group as Tomoe - "in Tomoe's group" sounds as if Moeko leads it - EN: Kurumi can be in a group with Tomoe.
+- [x] 3018_03 - Erika does the arithmetic: two Metamor V members against her - "That is two of Metamor V!" is stiff and blunts the punchline - EN: There are two of you!
+- [x] 3018_02 - Stormed out on impulse, but thinking calmly... - "now that I think calmly" is literal; this line sets up the joke in 3018_03 - EN: Ngh... I stormed out here on impulse, but now that I think about it...
+- [x] 3013_04 - Let's get information out of them - "Let us get information" is unnatural and loses that it comes from the enemy - EN: We should question them.
+- [x] 3011_10 - If you get into a pinch, I'll rush over - "In a pinch" alone is an idiom for "if need be", so the condition blurs - EN: If you're in a pinch, I'll come. Okay?
+- [x] 3003_03 - Lessons are less advanced than she expected - "You're" sounds like a remark on Natsuki's own progress - EN: Class isn't as far along as I expected.
+- [x] 3042_01 - Limit your selfishness to your schedule - "Keep the selfishness to" is awkward aloud - EN: Save the selfishness for your schedule.
+- [x] 3005_12 - However much you do, it's meaningless - clumsy word order; ending on "pointless" also answers "The point!?" better - EN: However much you do, it's pointless!
+- [x] 3059_08 - Sakie likes this Metamor V, the five of them - "this Metamor V" is literal and loses the warmth - EN: I like our Metamor V, though.
+- [x] 3004_12 - "Ah, oh, right" - labeled Moeko, but it follows her own "I'm finished" and runs into Kurumi's "Hold on a sec", so it is probably Kurumi caught off guard (judged from text, audio not checked); this wording fits either speaker - EN: Oh. Uh, right.
+- [x] 3111_02 - 今日のことは、借りにしとくかんね - stiff. This is Kurumi's grudging payoff to 3096_04 ("You think Kurumi owes you for this?"), so it should be short and snappy - EN: About today... I owe you one. Got it?
+- [x] 3084_04 - 麗子は性格優しいもんね - Sakie means Reiko may be too gentle to talk Moeko round, which is why she doubts her call. "Does have a kind heart" reads as plain praise and doesn't follow from "prepared for the worst" - EN: Reiko's too kind to push her, huh.
+- [x] 3080_17 - 麗子もそのことがわかるから、説得は難しいかも - the English adds a bare "Moeko", but Natsuki says "Moeko-kun" - EN: Reiko knows that too, so she may struggle to persuade Moeko-kun.
+- [x] 3081_03 - 麗子、あれで言うときゃガツンって言う子だから - あれで ("you wouldn't think it, but") is lost, and it is the reason to trust her - EN: Reiko may not look it, but she can really let you have it.
+- [x] 3068_05 - 人と人のやりとりだ - "a matter between people" is opaque as an answer to "kidnapping me that easily", and does not lead into 3068_06 - EN: It is only people against people.
+- [x] 3109_01 - 支度は終わったグミね (corrected per the notes) - Sakie's "And so's our battle plan!" needs a subject and verb to answer - EN: My gettin' ready's all done, gumi.
+- [x] 3083_10 - これからもどんどん言って - "telling me things" is vague; she is inviting Natsuki to question her - EN: Keep on speaking up like that.
+- [x] 3069_12 - 勝利の確率は私の医学的な力によって上昇した - "medically, my skill has raised" is awkward. The replacement keeps the "Medically" keyword - EN: So, medically speaking, I have raised the odds of victory even higher.
+- [x] 3082_03 - このテンポはかなり近いな - "With this tempo" is literal - EN: Going by this tempo, it's very close.
+- [x] 3112_03 - これからも頼んだぞ - "from here on, too" is translationese; the same line at 4147_03 has no "too" - EN: I'm counting on you from here on!
+- [x] 3068_10 - 近所の雑貨屋で買ったような縄 - "corner shop" is British (the glossary rules American spelling), and the joke lands faster if shorter - EN: You think you can hold Kurumi with some rope from the corner store? Heh.
+- [x] 3077_01 - あはは、わたくしの考えすぎでしたわね - "Hahaha" is too hearty for Reiko, and あはは is "Ahaha" elsewhere in the chapter - EN: Ahaha, it seems I was overthinking it.
+- [x] 7051_24 - 偽造や加工はありえない (there is no chance these were faked) - "They can't be faked" can read as "photos are impossible to fake", which misses Sakie's point about computers. Change together with 7051_25. - EN: No way they're faked or altered.
+- [x] 7051_25 - そうですわよね - has to answer the new 7051_24; "They cannot, can they!" is also stiff. - EN: None whatsoever!
+- [x] 7046_01 - 宇宙人らしい宇宙人 - "an alien who is like a proper alien" is literal and clumsy, so the joke is weak. - EN: In any case, at long last we have an alien worthy of the name.
+- [x] 7048_10 - そうかい？, as the girls say they are leaving - "Will you?" is not a natural reply to "We'll go back to the villa now." - EN: So soon?
+- [x] 7048_14 - 帰るよ, meaning back to the villa - "go home" suggests leaving Izu, and 7048_09 has just said "the villa". - EN: Reiko, let's go.
+- [x] 7066_03 - もえ子…さん？ - the space leaves "-san" hanging on its own and looks like a typo. - EN: Moeko...-san?
+- [x] 7074_13 - 嘘なんかじゃないわ, said to Natsuki without ですわ - Reiko drops her formal manner with Natsuki, so she should use a contraction here. - EN: They aren't lies!
+- [x] 7104_01 - 自信なくしちゃうなあ - Sakie's professional pride is hurt because a local kid saw the alien first; "letdown" loses that - EN: `This is kind of a blow to my pride.`
+- [x] 7104_02 - こんな地元の子に見られたなんて - stiff, and does not explain the line before - EN: `Some local kid saw it before we did.`
+- [x] 7102_13 - うん、きっとそうだよ - "I bet it did" does not answer "To eat it, huh." - EN: `Yeah, I bet that's why.`
+- [x] 7095_17 - こいつ、口が悪くって - "big mouth" means boastful or indiscreet; the Japanese means rude - EN: `She's got such a sharp tongue...`
+- [x] 7095_22 - 見捨てて本部に戻った - "dumped him" sounds like a romantic breakup, stated as fact before 7117-7118 raises the question; the Japanese is "abandoned" - EN: `But you ditched him and went back to HQ.`
+- [x] 7118_10 - 突き詰めていっちゃえばね - "thrust to the core of it" is not idiomatic, and is awkward right after the "sweethearts" talk; this keeps the keyword - EN: `If you thrust right to the point, yes.`
+- [x] 7119_03 - 子供はそれでいいのよ - "children should" tells them to fight; she means it is all right at their age - EN: `Hee hee, that's fine for children.`
+- [x] 7115_03 - 地球の平和は一応平気 - the sentence vouches for the Commander, but "with us" moves the credit to the girls - EN: `can be a dope and a klutz, but he's brave, and he's serious. So Earth's peace is safe, more or less.`
+- [x] 7105_03 - 自分の価値観から抜け出せなくなる - literal; nobody would say "trapped in my own set of values" - EN: `I very nearly let my own preconceptions blind me!`
+- [x] 7090_01 - 今の光は脅しだが - "a mere threat" is stiff; it was a warning shot - EN: `That light was merely a warning. But if you involve yourselves any further, we cannot guarantee your lives.`
+- [x] 7108_02 - 聞き込み班は - "the asking-around team" is clumsy beside "the tracking team" - EN: `And the witness team found out what the aliens are after.`
+- [x] 7109_16 - たっぷり居残り勉強 - 居残り勉強 is "detention" throughout episode 3 - EN: `If our summer homework isn't done in time, we'll get tons of detention!`
+- [x] 7117_01 - どんな関係だったんですか - "what were you... to each other" is too formal for a nosy Sakie - EN: `Hey, hey, Sharon-san, what was the deal with you and the Commander back then?`
+- [x] 7119_05 - きっと説得します - "talk her round" is British; the glossary rules American - EN: `Kurumi won't like it, but I'll talk her into it, I promise.`
+- [x] 7099_05 - 見て回ってたの - "went round" is British; the glossary rules American - EN: `Yeah! It went around looking at them! And touching them!`
+- [x] 7161_05 - ガンマ星人は必ず私が送り届けるから - "get there" has no "there" anywhere before it, and the stressed 私が is lost - EN: I'll deliver the Gammans myself.
+- [x] 7166_02 - でも、今のあなたには… - finishes the sentence cut off in 7161_08 ("but now, you have..."), so the wording should match - EN: But now, you have wonderful subordinates. No... wonderful comrades.
+- [x] 7141_02 - そりゃそうよ。このタコだって、あたくしたちが成長できるなんて - "That we can grow is something this octopus" is tangled across two subtitles; fix with 7141_03 - EN: Well, naturally. This octopus never even dreamed
+- [x] 7141_03 - 想像もしてなかったんだろうしね - second half of the same sentence - EN: that we were able to grow, I'm sure.
+- [x] 7155_02 - この程度の相手に手こずりすぎだ - "a foe like that" can read as a strong foe; he means a weak one - EN: But you struggled far too much against such a weak foe.
+- [x] 7137_09 - 私たちが下等… - "We are lower...?" sounds unfinished in the wrong place - EN: We are... lower life forms?
+- [x] 7138_17 - 地球のものはくるみたち地球人のもの - "Kurumi and us Earthlings" is awkward from Kurumi's own mouth - EN: What's on Earth belongs to Earthlings like Kurumi!
+- [x] 7138_19 - 正式な手続きが必要ですわ - "you have to" is too casual beside "If you simply must" - EN: If you simply must have them, you must go through the proper channels!
+- [x] 7159_05 - そしたらお仕事できなくなっちゃうもん - no くるみ in the Japanese, so no third person here - EN: No way! Then I couldn't do my job anymore!
+- [x] 7125_22 - 寂しいけど… - no くるみ here either; the plain "I" is also more tender after 7125_17 - EN: I'll miss you, but...
+- [x] 7123_02 - そこの計算間違ってるよ - "got that sum wrong there" is British and clumsy - EN: Look, look, you got that part wrong.
+- [x] 4017_01 - 放課後になったら、麗子と三人でやろ？ - "let's do it together, you, me and Reiko" can be misread as innuendo and is a loose comma splice; name the task instead - EN: Moeko, let's ask her after school. You, me and Reiko.
+- [x] 4012_02 - 限られた色でなければ (pair with 4012_03) - "all save a limited few colors cannot" is a tangled double negative, and this is the rule the recruitment plot rests on - EN: But only a limited few colors
+- [x] 4012_03 - 成長作用に耐えきれん - second half of the pair above; change both or neither - EN: can withstand the growth process of Metamor V.
+- [x] 4034_15 - くるみはあんたの、ボンバイエは私の - "Kurumi for you, and Bombaye for me" does not say who does what, so the deal is unclear - EN: Kurumi does yours, Bombaye does mine:
+- [x] 4034_16 - 望みを一つずつ言って、それに従う - "do what it says" is clumsy (a wish does not say anything) - EN: we each name one wish, and the other has to grant it.
+- [x] 4031_09 - 悪い方の女幹部 - "commander" is Daimonji's title all through the game, so it blurs the hidden-truth joke; "lady general" is the usual English for this stock role - EN: I'd be the evil side's lady general. They're cool.
+- [x] 4031_10 - 女幹部… - echo of 4031_09; must match it - EN: Lady general...
+- [x] 4039_06 - 友達とかじゃなくって、はっきり言ってよ - "And it's not being friends" is stiff and hard to parse by ear - EN: Never mind the friends stuff. Just say it!
+- [x] 4035_02 - こういうことだったんですね - the trailing "I see" sits badly after Sakie's half of the sentence, and the dry deflation is lost - EN: was something of this sort...
+- [x] 4007_03 - うん。 - no speaker is marked; if it is the Commander acknowledging Kurumi, "Yeah" is off-voice, and a neutral grunt suits anyone - EN: Mm.
+- [x] 4057_01 - その通りよ！信じるわけないでしょ！ - Stiff for breezy Erika snapping back. - EN: You got that right! No way I'd believe that!
+- [x] 4062_14 - 勝手ばっかり言ってる - "Kurumi, for one, only ever says what suits her" is not how a ten-year-old talks. - EN: Kurumi's always saying whatever she likes.
+- [x] 4063_10 - だからもつんですわ - "Hold up" is unclear. She means Sakie can bear the strain because she lets it out. - EN: That is how you bear up.
+- [x] 4067_03 - そうなんですよね - "Yes, that is so" is a literal, empty reply to "there are jobs that only you can do". - EN: Yes, I suppose there are.
+- [x] 4067_09 - そうですわよね - Same stiffness. She is giving in to Sakie's point. - EN: I suppose you are right.
+- [x] 4067_15 - そう考えるとちょっと悲しい - "When you think of it so" is unnatural even for Reiko. - EN: It is a little sad, put that way.
+- [x] 4074_02 - 何とかしてもらうしかないんじゃない？ - しかない means it is the only option left, not "can't we just". - EN: Guess it's up to Commander Daimonji now, huh?
+- [x] 4077_02 - ああいう南百合は嫌いじゃない - "I don't dislike Minamiyuri like that" is easy to misparse. - EN: Well, I don't mind that side of Minamiyuri.
+- [x] 4085_08 - より冷静になれる - "Get even cooler" reads as "more stylish". She means calm. - EN: But you see, at times like this I keep a cooler head.
+- [x] 4085_09 - 南百合の代わりを、あんたなりに… - The broken-up English is hard to follow and sets up "Analyzing it" poorly. - EN: Hmm. So you're filling in for Minamiyuri, in your own way...
+- [x] 4086_05 - 名案ね - "What a splendid idea" is her formal voice. She speaks plainly to Erika, and that shift is the clue. - EN: Yes, let's do that. What a great idea!
+- [x] 4098_04 - 宿題大丈夫なんでしょ？ - "Your homework is no trouble" sounds as if it is easy. She is asking whether Moeko is free to play. - EN: Tomoe-san, your homework can wait, can it not?
+- [x] 4117_11 - そう思えた初めての子なの - "The first girl I've ever felt that way about" is a stock romantic phrase. She means the first girl she could think of as a best friend. - EN: The first girl I could ever truly call that!
+- [x] 4151_04 - うちで夕飯を召し上がっていってください - The Commander's next joke, "When you say everyone...", has no "everyone" to pick up in the English. (The Japanese only implies it too.) - EN: everyone, please dine at my house.
+- [x] 4132_06 - 今回は怒りで戦う - "Fight in anger" is literal and stiff for Sakie. - EN: This time, I'm fighting mad!
+- [x] 4126_02 - 新条咲慧じゃできない体験 - "Those things" refers to nothing earlier. The contrast is between plain Sakie and Metamor Red. - EN: Plain old Sakie Shinjo could never have done all this!
+- [x] 4104_13 - 取引条件は便宜でしかない - "Were a mere convenience" is word-for-word and unclear when heard once. - EN: but our deal was only ever a means to an end.
+- [x] 4111_01 - 一度受けた毒なんて…いくらでも解毒できる - The object comes first and the sentence tangles. Kurumi should sound snappy. - EN: If I've had a poison once, Metamor Purple can cure it as many times as you like!
+- [x] 4125_15 - 誘惑に負けただけとかさ - "Simply" is too formal for Sakie. - EN: Maybe you just gave in to temptation.
+- [x] 4123_03 - ふーん - The speaker tag says Moeko, but this is the Natsuki route and Moeko is waiting outside until 4121. It is probably Sakie or Natsuki, so check the voice. The text can stay. - EN: Hmm.
+- [x] 5054_05 - ううん、かっこいいじゃん - after "Don'tcha like Moeko this way?", "No, I think it's cool" sounds like she agrees she doesn't like it - EN: Sure I do. I think it's cool.
+- [x] 5055_02 - 人の顔色ばっかりうかがってて - "checkin' everyone's faces" is literal; the idiom means fretting over what others think - EN: Sittin' on the fence, always frettin' what folks think...
+- [x] 5055_07 - ニューもえ子様の誕生さ - "From today, it's the birth of" is stiff for a delinquent, and this line sets up the motel joke - EN: Startin' today, the great New Moeko is born!
+- [x] 5062_02 - さあ、偽物 - "faker" means someone who pretends; everywhere else the clone is "a fake" - EN: Great! Now, you fake.
+- [x] 5070_15 - そんなつもりはないよ - Moeko is denying that she worries about Grams; "I don't mean it like that" half admits it - EN: N-No, it's nothing like that.
+- [x] 5082_03 - グラムス！友恵！ - Kurumi seems to hail enemy and friend in one breath, and Moeko's "Oh, yeah!" answers only a call to her. Possibly misheard (0.7 s clip); check the audio. If it can't be settled, keep only the part Moeko answers - EN: Tomoe! (waived: cannot settle without a listener; the English follows the transcript)
+- [x] 5082_05 - わかってる - "I know." answers nothing after Moeko's "Oh, yeah!"; it may be a question to Moeko (わかってる？). Check together with 5082_03 - EN: Got it? (waived: with 5082_03)
+- [x] 5092_01 - 最強のウサギはどっちか - どっち compares two, the real Yellow and the clone; "strongest" loses the duel - EN: So, which bunny is stronger?
+- [x] 5092_02 - 白黒はっきりつけましょうか - "settle it in black and white" suggests putting it in writing; the idiom means to settle it for good - EN: Let's settle this once and for all!
+- [x] 5096_08 - 望むところだ - "Just what I wanted." is flat as the Commander's reply to the Emperor's challenge - EN: I welcome the challenge!
+- [x] 5103_04 - これで戦いが終わる - "With this, the fighting will be over" is translated word for word - EN: This will end the fighting.
+- [x] 5103_05 - アドニス帝国との戦いも - "And our fight..., too" sounds like a second, separate war; it should complete 5103_04 - EN: Our fight with the Adonis Empire, too.
+- [x] 5017_06 - 貴様が理解できることはただ一つ - 理解できる is "can understand", not "need to"; the taunt is weakened, and it should answer 5017_05 - EN: `There is only one thing you can understand.`
+- [x] 5014_01 - にしても疑うなんてひどい - "suspecting me is mean" is stiff for an angry child - EN: `Even so, it's mean to suspect me!`
+- [x] 5018_15 - 悩め悩め - the bare "Agonize! Agonize!" is a literal echo nobody would shout - EN: `Ahahahaha! Go on, agonize over it!`
+- [x] 5025_03 - そうだろう？ - "Don't I, though?" does not fit the line before it ("All I can see is Metamor Red") - EN: `Ahahahaha! Of course I do!`
+- [x] 5028_11 - 慎重ってよりは、弱気かな - clumsy syntax blunts the self-mocking joke - EN: `More chicken than careful, I guess.`
+- [x] 5029_02 - メタモルレッドだって！？ - "you say!?" sounds like Dandy, not Natsuki - EN: `She's Metamor Red!?`
+- [x] 5038_13 - 細胞を元に全く同じ人間を複製する - "copies the very same human being" is translated-sounding, and this line explains the plot - EN: `It makes an exact human copy from a cell.`
+- [x] 5038_23 - 私と同じ人間 - "the same human as me" is literal - EN: `the same person as me...`
+- [x] 5039_13 - それは嘘だろうね - "surely" is too formal for Natsuki - EN: `That's a lie, I bet.`
+- [x] 5039_15 - おそらくそうだろう - "That is most likely" reads as an unfinished sentence - EN: `Most likely, yes.`
+- [x] 5040_06 - 落とし物多いんだから - you cannot "leave lost items"; the replacement keeps the button word "lost item" - EN: `Tomoe, it's always some lost item with you, so watch it!`
+- [x] 5040_08 - グラムスが…… - "Grams did..." has nothing to refer to; she is just murmuring his name - EN: `Grams...`
+- [x] 6047_12 - こんなこともあろうかと - this is the stock SF-inventor line, and "Expecting that this might happen" is stiff and hides the joke - EN: I had a feeling this might happen, so I developed a new weapon!
+- [x] 6037_04 - 無理な成長などして苦しむことはない - "grow up" breaks the team's word "grow", and Sakie echoes it as "Force ourselves to grow..." in 6037_05 - EN: No need to force yourselves to grow and suffer for it.
+- [x] 6026_08 - 急に娘が増えた心境だ - "it's" is the King's only contraction in the chapter - EN: Ahh, it is as if I suddenly had more daughters.
+- [x] 6022_08 - それが間違ってたからクーデターなんてあったんでしょ - clumsy syntax that blunts the comeback - EN: Didn't you have a coup because that was all wrong?
+- [x] 6022_10 - 学校にも通っていない愚民ども - "That lot are ignorant masses" is not something anyone would say aloud - EN: They are ignorant rabble who never even went to school.
+- [x] 6028_03 - ちょっとグラついたかな - "kind of a little bit" piles up hedges and slows the joke - EN: Hmm... Moeko was a teeny bit tempted.
+- [x] 6029_05 - 過酷な状況を作り、意思を無視して任命した - "created a harsh situation" is literal and vague - EN: cornered you, then appointed you to Metamor V against your will.
+- [x] 6019_07 - きれいな力よ - here きれい means clean or pure, in contrast to his violence, not "beautiful" - EN: It's a pure power!
+- [x] 6019_15 - 子供だと思えば、なんたる屁理屈 - he took them for mere children and is caught out; "Children or not" loses that - EN: I took you for mere children, and you quibble like this!
+- [x] 6047_09 - 60メートル以上の巨人の頭 - drops "over", though the Commander has just said 68 meters - EN: And it's the head of a giant over 60 meters tall.
+- [x] 6040_02 - 料理も置いてあるや - "They've" suggests several hosts, but Adonis is alone - EN: The party food's all laid out, too.
+- [x] 6041_07 - お前はただの人間になったの - "turned you into just a human" is awkward; keep "human" for his reply in 6041_10 - EN: The coup on planet Adonis made you just a regular human!
+- [x] 6006_12 - これが最後の戦いになるわ - "This is finally the last battle" is stiff; this keeps the keyword "Finally" - EN: This'll finally be the last battle.
+- [x] 8508_11 - 墓穴掘ってるよ - Most likely said to Moeko, who asked "Really?" and got hurt by the answer. "I'm digging my own grave" turns it onto Kurumi and does not follow from the teary eyes. - EN: Huh? Why the teary eyes? You're digging your own grave. Okay, next!
+- [x] 8505_08 - 視線のやり場に困る - "Where to rest my eyes" is not the idiom. It also makes a ten-year-old's embarrassment at the tights sound like lingering, just before "where are you looking?". - EN: I simply never know where to look.
+- [x] 8223_03 - シャトナーのことを今でも… (unfinished love confession) - "Shatner is still..." reads as a remark about him, so her feeling is lost and 8223_04 has less to land on. - EN: Even now, for Shatner, I... But never mind.
+- [x] 8002_08 - 麗子から一番信頼されてた - "You've trusted me the most" can mean "more than Natsuki". The sense is that, of everyone, Reiko trusted her most, which is what "It was not only I" answers. - EN: ever since I joined Metamor V, I feel like you're the one who trusted me most, Reiko.
+- [x] film_9004_18 - 憎悪の塊 - S005 5093_01 calls the same clone "a mass of hatred", and "lump" sounds comic in her last words. - EN: I am a mass of hatred...
+- [x] film_2004_01 - 無駄な抵抗は (runs into よせ！) - "Your futile resistance... / Cease it!" is word-for-word and does not join up. Change it together with the next line. - EN: This futile resistance...
+- [x] film_2004_02 - よせ！ - Second half of the same sentence. - EN: Give it up!
+- [x] film_1402_01 - グサッといくわよ - "This is gonna stab!" is not something anyone says. - EN: Here comes a stab! Medical Knife!
+- [x] 8207_03 - そんなところをじろじろ見るな、コラ - "Staring at a spot like that, you!" is stiff and the bark is lost. - EN: Hey, you! Quit staring at that part!
+- [x] 8012_03 - この星を狙う宇宙人もいない - "No alien has his eye on this planet" is awkward aloud. - EN: No. It's been a month, and no aliens are after this planet.
+- [x] 8510_05 - どうなっていたんだろう - This is a past hypothetical, so the tense is off after "I really thought we'd become". - EN: Oh, but then how would Color Genesis have worked?
+- [x] 8508_04 - 迷惑ばっかりかけて (looking back at the homework episode) - The present tense breaks the retrospective. - EN: I was always causing Takamori-san trouble.
+- [x] 8519_08 - アーノルド事件との関わり合いとか… - "Such as" does not attach to "That alone would hardly satisfy me". - EN: There are their ties to the Arnold incident, the causal link to the Gulf Breeze incident...
+- [x] 8201_02 - 尊敬する人はパパです - In a self-introduction to strangers, bare "Dad" sounds off, and the set phrase is flattened. - EN: My best subject's social studies, and my hero is my dad.
+- [x] 6059_03 - brought a demon, yet had no luck - the "even though" is lost, "too" is unclear, and it is too slangy for Blue - EN: You even brought a demon, and luck still failed you!
+- [x] 6081_12 - ピンチ乗り越えてきた - "tons of pinches" is not said in English - EN: All of us. We've gotten through tons of tight spots already.
+- [x] 6081_13 - less crises than trouble among ourselves - same word, must match 6081_12 - EN: Looking back, though, it was less about tight spots and more about trouble among ourselves.
+- [x] 6076_06 - 悪い方悪い方へと考えちゃう - "the worst, and then even worse" is clumsy - EN: Jeez, Moeko, you always jump straight to the worst thing that could happen.
+- [x] 6078_21 - これからもよろしく - "here's to us" is a toast, and Natsuki's "Likewise." does not answer it - EN: Glad to have you with me.
+- [x] 6070_10 - compared with me, how was she? - "next to me" can be taken as standing beside her - EN: How did she compare to me?
+- [x] 6085_20 - Kurumi rarely asks me for favors - said to Kurumi, but the English is in the third person - EN: But it's not often you ask me for a favor, Kurumi.
+- [x] 6085_28 - その方がくるみらしいよ - same third-person problem - EN: Now that's more like you, Kurumi!
+- [x] 6101_03 - なんか寂しいな - "It's kinda lonely" is literal; it should be her feeling, which Reiko answers in 6101_09 - EN: I feel kinda lonely.
+- [x] 6933_07 - 生きることができるのだぞ - "you know?" is too chatty for the King - EN: But were I to rule this planet, you could live your whole lives free of all hardship!
+- [x] 6077_12 - それに今だって - "And it is right now, too" is stiff - EN: And right now, too.
+- [x] 6074_01 - なんだかんだ言って - "Say what you like" sounds like an argument - EN: Me too... I mean, we really do get to do stuff other kids never do...
+- [x] 6051_05 - ジャスティスなど比べ物にならん - "any Demon Justice" suggests there are several - EN: Demon Justice cannot even compare to its power.
+- [x] 6072_19 - リーダーって大変ですね - the contraction breaks Reiko's formal voice (compare 6055_02 "is it not?") - EN: Leading is hard, is it not?
+- [x] 6083_18 - マジカル星人の時 - "With the Magicalians..." does not show that this is the past - EN: Back with the Magicalians...
+- [x] STR2000@41250_01 - with Kurumi, help with Moeko's homework - "with her homework with Kurumi" is clumsy - EN: Team up with Kurumi on Moeko's homework
+- [x] STR2000@3d12d_01 - patrol the 繁華街 with Natsuki - the voice line for the same place (3025_02) says "entertainment district" - EN: Patrol the entertainment district with Natsuki
+- [x] STR2003_27 - choose the file to save into - "a file to save" sounds as if the file itself gets saved - EN: Choose a file to save to.
+- [x] STR4150_09 - (note) her personality is being controlled, so... - reworded so the next line can read naturally; change both together - EN: (Note) Mind-controlled, so she has
+- [x] STR4150_10 - no memory of being Princess Erika - "no memory as Princess Erika" is not natural English - EN: no memory of being Princess Erika
+- [x] STR4030_10 - dream: to be a lovely bride - reads as if she wants to have a bride - EN: Dream: being a lovely bride
+- [x] STR4090_03 - motif: bunny girl - in English this suggests the nightclub costume, and the heroine is a child - EN: Motif: bunny
+- [x] STR4180_10 - hobbies: horse riding, playing with children - bare "riding" next to "playing with children" reads badly - EN: Hobby: horses, playing with kids
+- [x] STR4200_03 - Federation outer-space investigator - 外宇宙 (deep space) is lost - EN: Rank: Federation Deep Space Agent
+- [x] STR4200_04 - awarded the Federation Four-Star medal - "the Federation Four Stars" does not read as a medal - EN: Won the Federation Four-Star Medal
+- [x] STR4190_05 - 苦手な物: Shatner at month's end - the same label is "Can't handle" on the Commander's page (STR4060_05), and it suits the joke better - EN: Can't handle: Shatner at month's end
+- [x] STR4190_10 - creed: understanding and careful thought - 熟慮 is flattened to "thought" - EN: Creed: understanding and reflection
+- [x] STR3011_10 - main theme arrangement 1 - "Arrange" as a noun is Japanese-English; the same fix applies to STR3011_11, STR3011_12 and STR3012_01 to STR3012_04 - EN: Main Theme Arrangement 1
+- [x] 2039_01 - 2人だから仕掛けたのだ - "I only struck as there were two of you" is awkward: "as" first reads as "while", and the reason gets lost. - EN: `I struck because there were only two!`
+- [x] 2039_02 - 3人いては今の私に勝ち目は… - "Against three, as I am, I have no chance" is choppy, with "as I am" wedged in the middle. The reordered line keeps 今の私. - EN: `Against three, I stand no chance as I am...`
+- [x] 2042_01 - あんな性格だったら素敵 - "You wish you were..." can read as a put-down ("you wish!"), but Sakie is kindly finishing Moeko's thought. - EN: `You'd love to always be like that.`
+- [x] 2045_02 - ブルーを復帰させるしかないわね - The closing "That's all." sounds like a dismissal, not "there is no other way", which 2045_04 ("We'll have to make her") builds on. - EN: `Natsuki... Getting Blue back is the only way.`
+- [x] 1957_05 - さっきのあれ。友恵さんにはわかるの？ "that thing earlier, do you know what it is?" - "Do you get it" sounds like asking about a joke, and does not lead into her answer "they've probably come to invade Earth" - EN: That thing earlier. What is it, Tomoe-san?
+- [x] 1059_13 - これなら、心配ない "with her like this, there's nothing to worry about" - "If she's like this, no worries." is stiff for a muttered aside - EN: She'll be just fine.
+- [x] 1070_03 - ナースのコスプレだ！ "it's the cosplay nurse!" - the English is right, but the row is still labelled Kurumi. It is almost certainly Sakie recognising the nurse from 1007 (judged from context, audio not heard). Change only the speaker label - EN: It's the cosplay nurse!
+- [x] 2090_g2 - ないわけじゃないのに (doubtful audio), Sakie answering "Kurumi's had a longer career than you!" (2089_04) - changed line: "some" has nothing to refer to after "a longer career", and Gumeen's "Got no title" comes in between; "one" fits a career and the title alike - EN: I have one, too!
+- [x] 2079_17 - さっきの敵に感謝しなくちゃな - "that enemy just now" is not natural English, and "just now" seems to belong to "thank" - EN: I guess I owe that enemy my thanks.
+- [x] 2082_04 - 今と前の例え話は - "now and then" reads as "occasionally", and Sakie's own words were "between then and now" (2081_16) - EN: Well, that comparison of then and now...
+- [x] 2062_21 - そんなこと納得ずくで戦ってきたでしょ！ - "knowing full well that it's like that" is stiff at the peak of Reiko's outburst - EN: We all knew that full well, and we fought anyway, didn't we!?
+- [x] 2062_17 - 身体だけじゃなくって、心も大きくなるのがメタモルVでしょ？ - changed line: "grow" is back, but the tag "doesn't it?" comes too late and "Metamor V grows our hearts" is awkward aloud - EN: In Metamor V, our hearts grow, too, not just our bodies, right?
+- [x] 3018_03 - Two of Metamor V, huh! (Erika does the arithmetic and backs off) - changed line: "two Metamor V to one" is hard to parse at subtitle speed and muffles the punchline set up by 3018_02 - EN: That's two against one!
+- [x] 3055_04 - "Listen, okay?" - いい？ runs straight into the explanation in 3055_05, but "Got that?" points back to the line before - EN: Look.
+- [x] 3010_14 - If that gets said, the teacher will think Kurumi gave up - Sakie offered to do the asking (3010_10), so "if I asked" loses the thread - EN: Besides, if you asked that, the teacher would think Kurumi gave up.
+- [x] 3009_06 - "What's that about, Kurumi?" - Sakie is bristling at the "beautiful friendship" dig; "What is it" sounds like a polite inquiry and softens the lead-in to 3009_07 - EN: What now, Kurumi?
+- [x] 3073_06 - もえ子がイエローになったらそんなこと関係ないだろうけど - "Once you're Yellow... that wouldn't matter" mixes tenses, so the hypothetical that 3073_07 ("there'd be no point.") completes stumbles - EN: As Yellow, Moeko, none of that would matter, but...
+- [x] 3068_05 - 人と人のやりとりだ - the round 1 wording "only people against people" still sounds like nothing anyone would say, and やりとり is dealings, not a fight; same length, and it leads into 3068_06 - EN: It is people dealing with people.
+- [x] 7021_02 - うん - the speaker tag is still Sakie, but the line sits between her own question and the Commander's answer, so it is probably his grunt. This is from the text only, not from listening. The English works for either speaker, so only the tag needs checking - EN: `Right.`
+- [x] 7056_23 - 今度は左足じゃ済まなくなる (next time the damage won't stop at the left leg) - "lose more than your left leg" says he has already lost the leg. It is only wounded: 7027_07 and 7125_18 talk of treating it, and 7161_07 says it may never heal. - EN: Next time, it may not stop at your left leg!
+- [x] 7073_01 - 本部で開発された新型よ - the first reading's fix removed "HQ", but "It's headquarters' newest." now sounds cut off, as if a noun is missing. - EN: - Is that gadget reliable?\n- It's the latest from headquarters.
+- [x] 7060_02 - みっともないところを見せてしまって - "an unseemly thing for you to see" is stiff, and too prim for the Commander's gruff private voice. - EN: You shouldn't have had to see that.
+- [x] 7051_21 - 懐疑的になってどうするんですか - "turn skeptic" is not idiomatic, and it trips up the punchline of Reiko's scolding. - EN: What will become of us if YOU turn skeptical!?
+- [x] 7108_05 - タコ型宇宙人か、惜しい。グレイじゃないのね - Reiko drops her polite speech here. That slip is why Moeko stammers "R-Reiko-chan?" and Reiko covers with "it is nothing at all" (7108_06). "What a pity" is still her ladylike voice, so the reaction has no cause - EN: `Octopus aliens? Aw, so close. Not Greys, huh.`
+- [x] 4033_03 - 呼び出した後はくるみに任せて - "call her out" reads as "challenge/accuse her" in English, not "ask her to come and meet us" - EN: Once you get her to come, leave the rest to Kurumi.
+- [x] 4050_10 - ブブンガは日本より勉強が進んでるし、習い事は… - "ahead of Japan in schoolwork in Bubunga" stacks two "in" phrases and is clumsy to read at speed - EN: Schools in Bubunga are ahead of Japan's, and as for lessons... hmm, let's see.
+- [x] 7141_02 - そりゃそうよ。このタコだって、あたくしたちが成長できるなんて - "That we could grow never even / crossed..." is inverted and split across two subtitles, so it is hard to follow at reading speed; fix together with 7141_03 - EN: Well, naturally. I'm sure it never even crossed
+- [x] 7141_03 - 想像もしてなかったんだろうしね - second half of the same sentence - EN: this octopus's mind that we could grow.
+- [x] 7132_07 - 目的を聞きましょうか？ - "Shall we hear your purpose?" is stiff and not snappy Kurumi; "Which one?" / "Both of them!" still follows - EN: Okay, so what's your purpose?
+- [x] 7128_10 - でも、絶対治せるって保証はないんでしょ？ - "no guarantee he can absolutely cure it" is literal; the replacement keeps "absolutely" for the callbacks in 7128_12 and 7128_14 - EN: Hmm... But he can't absolutely guarantee he'll cure it, right?
+- [x] 7124_13 - 放浪癖のある天才外科医 - "with a wandering habit" is not natural English; the replacement still sets up "Wandering, huh..." (7128_01) - EN: I haven't decided yet. Dr. Kimble is a genius surgeon with a habit of wandering off.
+- [x] 4066_06 - おかげでわたくしたちは助かりましたわ - Here 助かる means "it was a help to us": the attack made Sakie easy to recruit. "Were saved", right after "the enemy suddenly attacked", reads as if the attack rescued them. - EN: Still, it was a great help to the rest of us.
+- [x] 4094_09 - 難しいこと言ってもダメだよ - "Hard words" means harsh words in English. Moeko means Grams's difficult talk. - EN: Big words won't work on me!
+- [x] 4151_03 - お詫びのしるしに、今日は、 - After the round 1 change to 4151_04, the pair runs on as "To show how sorry I am, tonight / everyone, please dine...", which stumbles. Move "tonight" to the next line; apply together with 4151_04. - EN: To show how sorry I am,
+- [x] 4151_04 - うちで夕飯を召し上がっていってください - Second half of the same fix. It keeps "everyone" for the Commander's joke in 4151_10. - EN: everyone, please dine at my house tonight.
+- [x] 4136_03 - カラード特性を持った人間がアドニスの娘とは - "That one with a color trait should be the daughter of Adonis" reads as "ought to be", so the irony in the next line is hard to follow. - EN: Still, to think a girl with a color trait is Adonis's daughter...
+- [x] 4104_15 - そんな… - "Oh, no..." sounds like a small mishap, but this is the moment Reiko learns she was only used. - EN: No...
+- [x] 5025_02 - メタモルレッドにしか見えない - the clone's new reply "Of course I do!" (5025_03) has no "she looks" to answer, because this line says "All I can see is..." - EN: `She looks like Metamor Red.`
+- [x] 5018_04 - だから怖いの - "But... she's scary... / That's why she's scary." goes in a circle; the point is that the likeness itself is frightening - EN: `That's what's so scary.`
+- [x] 5008_05 - だから疑ったことは謝る - he has not apologized before this line, so "I said I'm sorry" is untrue; だから here is flustered insistence - EN: `Look, I'm sorry I doubted her!`
+- [x] 5043_14 - つまり、高度な作戦は立てられない - Reiko opens with the same "In other words," as the Commander's line just before, which sounds like an echo in English - EN: `Then they cannot form advanced battle plans.`
+- [x] 5055_02 - 人の顔色ばっかりうかがってて - changed line: "frettin' what folks think" needs "over" to be grammatical, and the slip doesn't read as dialect; "worryin'" works at the same length - EN: Sittin' on the fence, always worryin' what folks think...
+- [x] 5062_03 - これで言い訳できないね - follows the changed 5062_02 ("Great! Now, you fake."), so "now" lands twice in two short lines and weakens the gotcha - EN: You're out of excuses!
+- [x] 5076_04 - 捕まった割には、縛られてもいないんだね - "For a prisoner, you're not even tied up" mixes two constructions; Sakie's suspicion should come out cleanly - EN: Some prisoner. You're not even tied up.
+- [x] 5092_03 - 望むところだ！行くぞ！ - "Just what I wanted!" sounds like thanks for a present, not the clone taking up Moeko's challenge (the same phrase was already fixed for the Commander in 5096_08) - EN: Bring it on! Here I come!
+- [x] 6023_12 - おっしゃっていることは、エリカと同じ - "What you say is the same as Erika" compares words to a person, which trips up Reiko's big line - EN: You say the same things Erika did... All of it pleasing to the ear, and all of it ignoring what people are capable of!
+- [x] 6019_04 - 5人と長官！ - without "The" it sounds like any five people, not the team, and this is the answer to "what is that power?" - EN: The five of us and the Commander!
+- [x] 6049_06 - これでジャスティスの頭も - "the head of Justice" is stiff in a spoken set-up and sounds like a title; a quicker line serves Moeko's "Cut in half!" better - EN: With this, even Justice's head will be...
+- [x] 6046_11 - 生きる兵器、 - the comma sits outside the quotation mark, against the project's American style, and the capital "The" does not match "the demon of destruction" in 6046_12 - EN: A giant humanoid, 68 meters tall: "the living weapon,"
+- [x] 6925_17 - 宇宙刑事の見習いなどと違って、待遇はよいぞ - dangling comparison: "Unlike being some trainee, the terms are..." compares a job with its terms - EN: The terms are far better than any Space Sheriff's trainee gets.
+- [x] 6094_05 - 大した余裕だな - "How very confident of you" is Reiko's pattern in the style reference ("How very..."), too dainty for the Commander facing the last boss - EN: Mighty sure of yourself!
+- [x] STR4040_05 - 嫌いなたべもの ありませんわ - "Dislikes: I have none" clashes with its own label, and Reiko's polite voice is lost - EN: Dislikes: none, I assure you
+- [x] STR3010_07 - 戸惑いの放課後 - "Bewildered After School" reads as a broken phrase, not a track title - EN: Confusion After School
+- [x] film_9005_13 - 無色の力は反省の力！それ… (cut mid-sentence, finished by film_9003_g1) - "That is... / in other words, ..." says the same thing twice and breaks the fixed chant. Ending on "remorse!" makes the two rows match the other copies word for word. Change it together with the next line. - EN: - And...\n- The colorless power is the power of remorse!
+- [x] film_9003_g1 - すなわち、あなたの良心！ - Second half of the same sentence; it needs the fixed line's capital once "That is..." is gone. - EN: In other words, your own conscience!
+- [x] met_22 - 正義に燃えるとき、身体と心、大人に変わるのね - "Body and soul" reads as part of "burn for justice"; in the Japanese it is body and soul that turn grown-up, which is the show's whole idea. - EN: When they burn for justice, we turn into grown-ups, body and soul, spread our warrior wings and soar up high
+- [x] 8517_10 - 日本の特撮モノなんて一部を除いてクズばっかり - "Effects shows" is not something anyone says, and "all trash, except a few" is stiff, so the closet-geek rant that sets up Reiko's punchline is weak. - EN: All but a few Japanese hero shows are trash!

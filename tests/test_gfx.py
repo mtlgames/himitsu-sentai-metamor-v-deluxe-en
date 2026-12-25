@@ -17,12 +17,12 @@ def test_unchanged_png_is_lossless():
 
 def test_english_lands(tmp_path, monkeypatch):
     """one picture of each kind: 8-bit block, plate, battle label, 15-bit strips, 4-bit; all others stay as they were"""
-    names = ["STR2000@3c56e", "STR102", "BD@28e00", "STR4010", "STR8000", "BG85", "STR116"]
-    (tmp_path / "gfx/en").mkdir(parents=True)
+    names = ["STR2000@3c56e", "STR102", "BD@28e00", "STR4010", "STR8000@a", "BG85", "STR116"]
+    (tmp_path / "work/gfx/en").mkdir(parents=True)
     for s in names:
         rgb = gfx.to_rgb(gfx.picture(s)).astype(np.uint8).copy()
         rgb[4:8, 10:40] = rgb[0, 0]
-        Image.fromarray(rgb).save(tmp_path / f"gfx/en/{s}.png")
+        Image.fromarray(rgb).save(tmp_path / f"work/gfx/en/{s}.png")
     files, bg, bd = gfx.original()
     monkeypatch.setattr(gfx.discdata, "ROOT", tmp_path)
     out, bg2, bd2 = gfx.english(files, bg, bd)

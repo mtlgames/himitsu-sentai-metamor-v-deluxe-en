@@ -43,7 +43,7 @@ id	start	end	who	ja	en
 6006_09	17.17	20.31	Kurumi	しかし、新条もすっかりリーダーらしくなったね。	Y'know, Shinjo, you're a real leader these days.
 6006_10	20.77	21.85	Sakie	当たり前でしょ。	Well, of course I am.
 6006_11	22.63	24.73	Sakie	さあ、決戦よ、決戦！	Okay, it's showdown time!
-6006_12	25.37	27.27	Sakie	これが最後の戦いになるわ。	This is finally the last battle.
+6006_12	25.37	27.27	Sakie	これが最後の戦いになるわ。	This'll finally be the last battle.
 6006_13	27.73	29.05	Reiko	ですけど新条さん。	However, Shinjo-san,
 6006_14	29.56	32.00	Reiko	慎重さも大切にしないといけませんわ。	we must value caution as well.
 6006_15	32.20	33.68	Sakie	わかってるよ、麗子。	I know that, Reiko.
@@ -144,10 +144,10 @@ id	start	end	who	ja	en
 6019_01	0.00	0.56	Sakie	そうかも。	Maybe so.
 6019_02	1.40	6.42	Sakie	でもね、私たちにはお前にない力があるんだよ。	But you know, we've got a power that you don't.
 6019_03	6.72	12.44	King	ほう、余にない力とな。それはなんだ！	Oho, a power that I do not have? And what is that!?
-6019_04	12.84	14.50	Sakie	5人と長官！	Five of us and the Commander!
+6019_04	12.84	14.50	Sakie	5人と長官！	The five of us and the Commander!
 6019_05	15.12	17.26	Sakie	お互いが信頼し合う力！	The power of trusting each other!
 6019_06	18.42	22.22	Sakie	お前みたいに、何でも暴力で解決する必要がない。	We don't have to solve everything with violence like you.
-6019_07	22.48	23.86	Sakie	きれいな力よ！	It's a beautiful power!
+6019_07	22.48	23.86	Sakie	きれいな力よ！	It's a pure power!
 6019_08	24.87	29.00	King	はっはっはっ！友情と信頼か。	Hahahaha! Friendship and trust, is it?
 6019_09	29.40	31.38	King	それは余も認める。	That much I shall grant you.
 6019_10	31.77	35.07	King	確かに今の余にはない力だ。	It is indeed a power I now lack.
@@ -155,7 +155,7 @@ id	start	end	who	ja	en
 6019_12	42.15	42.87	Sakie	そうだよ。	Yeah, it was.
 6019_13	43.45	47.21	Sakie	でも、守るための暴力は許されるんだから！	But violence is okay when it's to protect people!
 6019_14	47.75	49.21	King	むぅー！	Hrrrmph!
-6019_15	49.77	53.01	King	子供だと思えば、なんたる屁理屈！	Children or not, what outrageous quibbling!
+6019_15	49.77	53.01	King	子供だと思えば、なんたる屁理屈！	I took you for mere children, and you quibble like this!
 6019_16	53.57	54.69	King	親が泣くぞ！	Your parents will weep!
 6019_17	55.31	62.17	Reiko	何の抵抗もせず、あなたたちの暴力の前にわたくしたちが傷つけば、両親はもっと悲しみますわ！	If we did not resist at all and were hurt by your violence, our parents would grieve far more!
 6020_01	0.00	6.89	King	話し合いで無益な戦いが避けられるかとも思ったが、やはり無駄であったか。	I had hoped that talking might avert a pointless battle, but it was futile after all.
@@ -175,9 +175,9 @@ id	start	end	who	ja	en
 6022_05	13.36	17.60	King	むぅー！なんと口の悪い子供たちなのだ！	Hrrrmph! What foul-mouthed children!
 6022_06	18.24	21.46	King	やはりこの星の教育は間違っておる！	This planet's education is all wrong!
 6022_07	22.07	26.33	King	王立学校の高度なカリキュラムが必要だ。ははは！	You need the advanced curriculum of the Royal Academy. Hahaha!
-6022_08	28.11	31.63	Sakie	それが間違ってたからクーデターなんてあったんでしょ？	Wasn't that all wrong, and that's why you had a coup?
+6022_08	28.11	31.63	Sakie	それが間違ってたからクーデターなんてあったんでしょ？	Didn't you have a coup because that was all wrong?
 6022_09	32.15	33.05	King	違う違う。	No, no, no.
-6022_10	33.88	37.92	King	あいつらは学校にも通っていない愚民どもだ。	That lot are ignorant masses who never even went to school.
+6022_10	33.88	37.92	King	あいつらは学校にも通っていない愚民どもだ。	They are ignorant rabble who never even went to school.
 6022_11	38.42	39.02	King	いいか？	Now listen.
 6022_12	39.52	42.18	King	王立学校というものはだな……	The Royal Academy, you see, is...
 6022_13	42.20	44.76	Sakie	こいつ、私たちを説得できると思ってるみたいだね。	I think this guy actually believes he can convince us.
@@ -195,7 +195,7 @@ id	start	end	who	ja	en
 6023_09	31.60	32.76	Sakie	麗子……。	Reiko...
 6023_10	32.76	35.36	Reiko	新条さん、こんな奴を恐れることありませんわ。	Shinjo-san, there is no need to fear the likes of him.
 6023_11	35.80	40.16	King	ほう、余をこんな奴と呼ぶか。	Oho, the likes of me, you say?
-6023_12	40.78	48.78	Reiko	あなたのおっしゃっていることは、エリカと同じ……耳当たりの良さばかりで、人の可能性を無視している！	What you say is the same as Erika... All of it pleasing to the ear, and all of it ignoring what people are capable of!
+6023_12	40.78	48.78	Reiko	あなたのおっしゃっていることは、エリカと同じ……耳当たりの良さばかりで、人の可能性を無視している！	You say the same things Erika did... All of it pleasing to the ear, and all of it ignoring what people are capable of!
 6024_01	0.00	2.19	Sakie	こんなところにアドニスがいるの？	Adonis is in a place like this?
 6024_02	3.09	6.69	Moeko	招待状の場所なんだよね？／うん、そうだけど……。	- This is the place on the invitation, right?\n- Yeah, it is, but...
 6024_03	7.15	9.73	Moeko	とにかく中に入ってみようよ。	Let's just go inside.
@@ -218,7 +218,7 @@ id	start	end	who	ja	en
 6026_05	9.66	11.84	King	ほう、そうか。	Oho, is that so?
 6026_06	12.36	15.90	King	やはり余が見込んだだけのことはある。	I knew I had judged you rightly.
 6026_07	16.14	18.12	King	そうか、そうか。	I see, I see.
-6026_08	18.40	22.78	King	いやー、急に娘が増えた心境だ。	Ahh, it's as if I suddenly had more daughters.
+6026_08	18.40	22.78	King	いやー、急に娘が増えた心境だ。	Ahh, it is as if I suddenly had more daughters.
 6026_09	23.25	24.91	Sakie	ただし、条件があるわ。	But I have a condition.
 6026_10	25.07	26.73	King	待遇面だな。	Your terms of employment, yes?
 6026_11	27.75	29.67	King	何でも申してみい。	Name anything you like.
@@ -240,7 +240,7 @@ id	start	end	who	ja	en
 6027_02	8.62	9.84	King	覚えておれよ。	You will remember this!
 6028_01	0.00	1.33	Moeko	あ、消えた！	Ah, he's gone!
 6028_02	3.75	7.17	Sakie	何かと思えば、とんでもない話だったね。	So that's what he wanted. What a crazy idea.
-6028_03	7.51	12.61	Moeko	うーん……もえ子、ちょっとグラついたかな。	Hmm... Moeko was kind of a little bit tempted.
+6028_03	7.51	12.61	Moeko	うーん……もえ子、ちょっとグラついたかな。	Hmm... Moeko was a teeny bit tempted.
 6028_04	12.95	13.93	Sakie	もえ子！	Moeko!
 6028_05	14.39	17.83	Moeko	あははは、うそうそ、ごめん。	Ahahaha, just kidding, just kidding. Sorry.
 6028_06	18.51	21.01	Moeko	咲慧ちゃんってば、高杜さんみたい。	Sakie-chan, you sound just like Takamori-san.
@@ -249,7 +249,7 @@ id	start	end	who	ja	en
 6029_02	1.64	2.08	King	そうだ。	That is right.
 6029_03	3.16	5.98	King	冷静になってよく考えてみろ。	Calm yourself and think it over well.
 6029_04	6.50	8.58	King	宇宙刑事シャトナーは、	Space Sheriff Shatner
-6029_05	9.09	15.99	King	過酷な状況を作り、そなたの意思を無視してメタモルVに任命した。	created a harsh situation and appointed you to Metamor V against your will.
+6029_05	9.09	15.99	King	過酷な状況を作り、そなたの意思を無視してメタモルVに任命した。	cornered you, then appointed you to Metamor V against your will.
 6029_06	17.67	20.39	King	しかし、余は違うぞ。	But I am different.
 6029_07	20.79	25.21	King	余はそなたに選ぶ権利を認めるぞ。	I grant you the right to choose.
 6029_08	26.97	27.91	Moeko	咲慧ちゃん。	Sakie-chan...
@@ -316,7 +316,7 @@ id	start	end	who	ja	en
 6037_01	0.00	1.89	Sakie	た、確かに。	Th-That's true...
 6037_02	2.19	5.81	King	そなたたちはまだ子供ではないか。	You girls are still children, are you not?
 6037_03	6.03	9.87	King	つらい戦いなどする必要はないのだ。	You have no need to fight such painful battles.
-6037_04	10.23	13.79	King	無理な成長などして苦しむことはない。	No need to force yourselves to grow up and suffer for it.
+6037_04	10.23	13.79	King	無理な成長などして苦しむことはない。	No need to force yourselves to grow and suffer for it.
 6037_05	14.60	16.28	Sakie	無理な成長……。	Force ourselves to grow...
 6037_06	16.74	18.98	Kurumi	新条！しっかりしてよ！	Shinjo! Snap out of it!
 6037_07	19.70	23.66	King	ぬははは！思い直すのも無理はない。	Nwahaha! Small wonder that she thinks better of it.
@@ -351,7 +351,7 @@ id	start	end	who	ja	en
 6039_08	24.74	27.58	Natsuki	いなければ、館の中を捜索するんだ。	If he isn't, we search the mansion.
 6039_09	28.58	30.84	Natsuki	もちろん、罠に気をつけて。	And watch out for traps, of course.
 6040_01	0.00	1.60	Natsuki	中の手入れが行き届いている。	It's well kept inside.
-6040_02	2.12	3.98	Sakie	パーティーの料理も置いてあるや。	They've even put out the party food.
+6040_02	2.12	3.98	Sakie	パーティーの料理も置いてあるや。	The party food's all laid out, too.
 6040_03	4.82	7.02	Natsuki	アドニスがいるのは確実だね。／わーっはっはっは！	- Adonis is here, no doubt about it.\n- Wahahahaha!
 6041_01	0.00	2.14	Sakie	何なのかよくわかんないけど、いい？	I don't really get all this, but listen, okay?
 6041_02	3.04	7.58	Sakie	お前はこっちと戦争してるつもりだから、降伏なんて言えるかもしれないけど、	You think you're at war with us, so maybe you can talk about surrender.
@@ -359,7 +359,7 @@ id	start	end	who	ja	en
 6041_04	13.13	13.51	Natsuki	そう。	Right.
 6041_05	14.25	17.21	Natsuki	犯罪者が警察に取れる手段はただ3つ。	With the police, a criminal has just three options.
 6041_06	18.05	35.24	Natsuki	自首するか、抵抗するか、逃走するかだ。／余を犯罪者だと？んまああ、このような……屈辱を受けたのは初めてだ！許さん！許さんぞ！	- Turn yourself in, resist, or run away.\n- You call me a criminal!? Why, such... such an insult is the first of my life! Unforgivable! Unforgivable, I say!
-6041_07	35.54	39.72	Sakie	アドニス星のクーデターで、お前はただの人間になったの！	The coup on planet Adonis turned you into just a human!
+6041_07	35.54	39.72	Sakie	アドニス星のクーデターで、お前はただの人間になったの！	The coup on planet Adonis made you just a regular human!
 6041_08	40.33	52.92	Sakie	皇帝でも救世主でも、ましてや侵略者でもない、ただの人間に！／違う！断じて違う！余は帝王だ！アドニス・フォン・レーベンバウアーだ！	- Not an emperor, not a savior, and definitely not an invader. Just a human!\n- No! Absolutely not! I am a sovereign! I am Adonis von Lebenbauer!
 6041_09	53.30	57.24	King	その証拠に、余は炎の鎧をまとっておる！	As proof of that, I am clad in armor of flame!
 6041_10	57.42	63.12	King	ただの人間にこのようなことはできまい！ぶははははは！	No mere human could do such a thing! Bwahahahaha!
@@ -418,7 +418,7 @@ id	start	end	who	ja	en
 6046_08	17.19	17.47	Commander	ああ。	I do.
 6046_09	18.52	19.76	Commander	魔人ジャスティス。	Demon Justice.
 6046_10	20.48	27.54	Commander	アドニスが皇帝であった当時、彼の軍隊の中核を成していた人造生体型機動兵器だ。	When Adonis was emperor, it formed the core of his army: an artificial bio-type mobile weapon.
-6046_11	28.82	33.46	Commander	全長68メートルの巨大な人型であり、生きる兵器、	A giant humanoid, 68 meters tall. "The living weapon",
+6046_11	28.82	33.46	Commander	全長68メートルの巨大な人型であり、生きる兵器、	A giant humanoid, 68 meters tall: "the living weapon,"
 6046_12	34.00	37.04	Commander	破壊の魔人と、様々な異名で呼ばれていた。	"the demon of destruction"... It had many names.
 6046_13	38.33	41.19	Commander	まさかこの星に持ってきていたとはな。	To think he brought it to this planet.
 6046_14	41.95	43.75	Sakie	どんな力を持っているんですか？	What kind of power does it have?
@@ -431,10 +431,10 @@ id	start	end	who	ja	en
 6047_06	17.35	19.81	Commander	ジャスティスは破壊できる。	and Justice can be destroyed.
 6047_07	20.13	24.87	Sakie	でも、私たちの力じゃ、強力なエネルギーなんて。	But we don't have the power for a big burst of energy like that.
 6047_08	25.19	27.89	Kurumi	カラードジェネシスは精神攻撃だもんね。	Yeah, Color Genesis is a mental attack.
-6047_09	28.69	31.41	Kurumi	60メートル以上の巨人の頭でしょ。	And it's the head of a 60-meter giant.
+6047_09	28.69	31.41	Kurumi	60メートル以上の巨人の頭でしょ。	And it's the head of a giant over 60 meters tall.
 6047_10	31.87	33.93	Kurumi	注射針だって通るかしら。	Would a needle even go in?
 6047_11	34.46	35.54	Commander	安心しろ。	Rest easy.
-6047_12	36.36	40.66	Commander	こんなこともあろうかと、俺が新しい武器を開発した。	Expecting that this might happen, I have developed a new weapon!
+6047_12	36.36	40.66	Commander	こんなこともあろうかと、俺が新しい武器を開発した。	I had a feeling this might happen, so I developed a new weapon!
 6047_13	41.12	43.74	Moeko	あ、新しい武器？	A n-new weapon?
 6047_14	43.74	44.26	Commander	ついてきたまえ。	Follow me.
 6048_01	2.31	2.99	Commander	見よ。	Behold!
@@ -446,7 +446,7 @@ id	start	end	who	ja	en
 6049_03	6.48	11.18	Commander	銀河警察連邦の総力と俺の頭脳が結集して作られた、	Built with all the might of the Galactic Police Federation and all of my brains,
 6049_04	11.61	13.55	Commander	スーパーロボットだ。	it is a super robot!
 6049_05	14.25	18.45	Commander	必殺技はメタモル剣五重崩し。	Its finishing move is the Metamor Sword Fivefold Crash.
-6049_06	19.35	21.91	Commander	これでジャスティスの頭も、	With this, even the head of Justice will be...
+6049_06	19.35	21.91	Commander	これでジャスティスの頭も、	With this, even Justice's head will be...
 6049_07	22.09	22.65	Moeko	真っ二つ！	Cut in half!
 6049_08	22.93	23.87	Commander	その通り！	Exactly!
 6049_09	24.37	27.69	Sakie	みんな、これがあれば怖いものなんてないわ！	Everybody, with this we've got nothing to be scared of!
@@ -468,7 +468,7 @@ id	start	end	who	ja	en
 6051_02	3.24	5.92	Commander	3年をかけてコツコツと作ったのだ。	I built it bit by bit, over three long years.
 6051_03	7.64	11.26	Sakie	長官、このロボットはどのくらい強いんですか？	Commander, how strong is this robot?
 6051_04	11.58	11.78	Commander	うむ。	Well now.
-6051_05	12.36	15.48	Commander	魔人ジャスティスなど比べ物にならんパワーだ。	Its power is far beyond any Demon Justice.
+6051_05	12.36	15.48	Commander	魔人ジャスティスなど比べ物にならんパワーだ。	Demon Justice cannot even compare to its power.
 6051_06	16.26	22.06	Commander	そして必殺技のメタモル剣五重崩しは、あらゆる物体をも切り裂く。	And its finishing move, the Metamor Sword Fivefold Crash, can slice through any object.
 6051_07	22.84	25.22	Sakie	それでジャスティスの頭を壊せばいいんですね。	So we smash the head of Justice with that.
 6051_08	25.74	26.02	Commander	そうだ。	Correct.
@@ -504,7 +504,7 @@ id	start	end	who	ja	en
 6058_01	0.00	1.91	Sakie	メタモルロボ、ゴー！	Metamor Robo, go!
 6059_01	0.22	2.18	King	な、なんだこのロボットは！	Wh-What is this robot!?
 6059_02	2.82	6.18	Sakie	私たちの最終兵器、メタモルロボよ！	Our ultimate weapon, Metamor Robo!
-6059_03	6.72	9.87	Natsuki	魔人を連れてきたのに、運がなかったわね！	You went and brought a demon, too. Tough luck!
+6059_03	6.72	9.87	Natsuki	魔人を連れてきたのに、運がなかったわね！	You even brought a demon, and luck still failed you!
 6059_04	10.73	17.39	King	むぅー！そんなガラクタごときに後れを取るジャスティスではないぞ！	Hrrrmph! Justice shall never be outdone by such a piece of junk!
 6059_05	17.91	18.71	King	やれ！	Attack!
 6059_06	19.64	22.92	Commander	戦いを長引かせてはいかん！メタモル剣だ！	Don't let this fight drag on! Use the Metamor Sword!
@@ -568,7 +568,7 @@ id	start	end	who	ja	en
 6070_07	25.93	27.39	Sakie	ねえ、麗子。	Hey, Reiko.
 6070_08	27.89	28.29	Reiko	はい？	Yes?
 6070_09	29.07	32.11	Sakie	最初のリーダー、まなみって…	Your first leader, Manami...
-6070_10	32.61	34.11	Sakie	私と比べてどうだった？	How was she, next to me?
+6070_10	32.61	34.11	Sakie	私と比べてどうだった？	How did she compare to me?
 6070_11	34.51	38.89	Reiko	まなみはまなみ。新条さんは新条さんですわ。	Manami is Manami, and Shinjo-san is Shinjo-san.
 6070_12	39.47	40.83	Reiko	それぞれ違いますし。	You are each different.
 6070_13	42.22	44.32	Sakie	だから、どっちがいいリーダー？	So which one's the better leader?
@@ -617,7 +617,7 @@ id	start	end	who	ja	en
 6072_16	36.58	38.40	Reiko	昔からたくさんお話しして…	We have always talked, ever so much...
 6072_17	39.35	40.55	Reiko	だからでしょうか。	Perhaps that is why.
 6072_18	41.75	44.23	Sakie	私もそんな友達欲しいなぁ。	I wish I had a friend like that.
-6072_19	44.57	46.19	Reiko	リーダーって大変ですね。	Being the leader is hard, isn't it?
+6072_19	44.57	46.19	Reiko	リーダーって大変ですね。	Leading is hard, is it not?
 6072_20	47.12	50.20	Reiko	誰かと仲が良すぎても、ひいきに見られますし。	Get too close to someone, and it looks like favoritism.
 6072_21	50.28	51.58	Sakie	そこなんだよねー。	Yeah, that's just it.
 6072_22	52.48	56.16	Reiko	でも、みんな新条さんのこと信頼していますわ。	But everyone trusts you, Shinjo-san.
@@ -633,7 +633,7 @@ id	start	end	who	ja	en
 6073_06	11.08	16.36	Moeko	咲慧ちゃん…アドニスを倒せば、戦いは終わるんだよね。	Sakie-chan... if we beat Adonis, the fighting's over, right?
 6073_07	17.44	20.02	Sakie	そうだろうけど…どうして？	I guess so, yeah... Why?
 6073_08	20.62	26.50	Moeko	しばらく、メタモルイエローになれないのかって思うと、なんか寂しくって。	It's just, when I think that I can't be Metamor Yellow for a while, I feel kinda lonely.
-6074_01	0.00	5.64	Sakie	あたしも…なんだかんだ言って、他の子ができない体験してるもんな…。	Me too... Say what you like, we get to do stuff other kids never do...
+6074_01	0.00	5.64	Sakie	あたしも…なんだかんだ言って、他の子ができない体験してるもんな…。	Me too... I mean, we really do get to do stuff other kids never do...
 6074_02	6.54	7.14	Moeko	あのさ！	Um, you know!
 6074_03	7.95	12.99	Moeko	メタモルVに成長しなくても、わたしたちみんな友達だよね。	Even if we don't grow into Metamor V, we're all still friends, right?
 6074_04	13.77	14.13	Sakie	うん、	Yeah.
@@ -644,7 +644,7 @@ id	start	end	who	ja	en
 6074_09	26.21	29.21	Sakie	もっと気の合う友達ができるかもしれないし。	and maybe we'll make friends we get along with better.
 6074_10	29.99	32.07	Moeko	そんなこと言わないでよ。	Don't say things like that!
 6074_11	32.53	33.23	Sakie	…もえ子。	...Moeko.
-6074_12	33.98	38.22	Moeko	もえ子にとって、咲慧ちゃんは初めての友達だもん。	To Moeko, Sakie-chan is her very first friend.
+6074_12	33.98	38.22	Moeko	もえ子にとって、咲慧ちゃんは初めての友達だもん。	Sakie-chan, you're the very first friend Moeko ever had.
 6074_13	38.60	40.14	Moeko	これからもずっとだよ。	And that's how it'll always be.
 6074_14	41.40	42.06	Sakie	ごめん。	I'm sorry.
 6074_15	43.04	45.60	Sakie	戦いの前でピリピリしてたみたい、私。	Guess I'm on edge because of the battle.
@@ -667,12 +667,12 @@ id	start	end	who	ja	en
 6075_11	35.27	41.02	Sakie	よくわかんないね。あはっ、あははははっ！	I don't really get it. Aha, ahahahaha!
 6075_12	43.16	49.34	Sakie	お互い、メタモルVになるのは最後になるかもしれないけど、	This might be the last time we both become Metamor V, but...
 6075_13	49.34	50.74	Moeko	最後まで頑張ろう！	Let's do our best till the end!
-6076_01	0.00	1.52	Sakie	たまになっちゃえばいいじゃん。	Just change once in a while.
+6076_01	0.00	1.52	Sakie	たまになっちゃえばいいじゃん。	So just be Yellow sometimes.
 6076_02	1.74	5.24	Moeko	でも、長官にバレたら怒られちゃう。	But if the Commander finds out, he'll be mad.
 6076_03	5.44	7.58	Sakie	パトロールとかなんとか言っちゃえば？	Say you're on patrol or something.
 6076_04	7.94	8.34	Moeko	けど、	But...
 6076_05	9.04	10.64	Moeko	やっぱりマズいよ。	I still think it's bad.
-6076_06	11.30	16.92	Sakie	んもー、もえ子はすぐそうやって、悪い方悪い方へと考えちゃうんだから。	Jeez, Moeko, you always go straight to thinking of the worst, and then even worse.
+6076_06	11.30	16.92	Sakie	んもー、もえ子はすぐそうやって、悪い方悪い方へと考えちゃうんだから。	Jeez, Moeko, you always jump straight to the worst thing that could happen.
 6076_07	17.58	19.58	Moeko	うーん、そっかなぁ…。	Hmm, do I really...?
 6076_08	20.54	26.08	Sakie	よく考えてるからなんだろうけど、そんなんじゃ損するばっかりだよ。	I guess it's because you think things through, but you only lose out that way.
 6076_09	26.85	31.31	Sakie	たまには、気楽に勢いで考えるのも大切なんだから。	Sometimes it's important to take it easy and just go with the flow.
@@ -699,7 +699,7 @@ id	start	end	who	ja	en
 6077_09	21.48	24.50	Sakie	今、私すっごくドキドキしてるの。	My heart's pounding like crazy right now.
 6077_10	25.31	28.91	Sakie	…捺紀も、前の決戦の時、そうだった？	...Was it like that for you too, Natsuki, before the last big battle?
 6077_11	29.25	30.07	Natsuki	もちろん。	Of course.
-6077_12	31.13	32.33	Natsuki	それに今だって。	And it is right now, too.
+6077_12	31.13	32.33	Natsuki	それに今だって。	And right now, too.
 6077_13	34.55	38.67	Natsuki	これで戦いが終わるかと思うと、やっぱり緊張するよ。	When I think that this could end the fighting, I do get nervous.
 6078_01	0.00	0.68	Sakie	そうだよね。	Yeah, I bet.
 6078_02	1.38	2.84	Sakie	よかった。	That's a relief.
@@ -721,7 +721,7 @@ id	start	end	who	ja	en
 6078_18	62.86	63.94	Natsuki	ああ、そうだね。	Yeah, you're right.
 6078_19	64.80	65.72	Natsuki	確かにそうだ。	You certainly are.
 6078_20	66.86	70.40	Sakie	私、みんなのこと、まだ全然知らないもん。	I still hardly know anything about any of you.
-6078_21	71.30	72.46	Sakie	これからもよろしく。	So here's to us, from now on.
+6078_21	71.30	72.46	Sakie	これからもよろしく。	Glad to have you with me.
 6078_22	73.28	74.08	Natsuki	こちらこそ。	Likewise.
 6079_01	0.00	2.26	Natsuki	さて、別の部屋に行ってみよう。	Now then, let's go try another room.
 6080_01	0.00	0.44	Sakie	そうか。	I see.
@@ -755,14 +755,14 @@ id	start	end	who	ja	en
 6081_03	6.23	6.91	Sakie	ごめん。	Sorry.
 6081_04	7.71	9.13	Sakie	ちょっと弱気になってるや。	I'm kind of losing my nerve.
 6081_05	10.67	16.05	Natsuki	何があっても、今回の決戦で、咲慧くんに怪我はさせない。	Whatever happens, I won't let you get hurt in this battle, Sakie-kun.
-6081_06	17.44	18.88	Natsuki	まなみの二の舞は嫌だ。	I don't want another Manami.
+6081_06	17.44	18.88	Natsuki	まなみの二の舞は嫌だ。	Not like Manami. Never again.
 6081_07	19.90	22.02	Sakie	ごめん、思い出しちゃった？	Sorry, did I bring it all back?
 6081_08	22.90	24.10	Natsuki	忘れたことはないさ。	I've never forgotten it.
 6081_09	24.99	26.33	Natsuki	謝る必要なんてない。	You don't need to apologize.
 6081_10	26.89	27.33	Sakie	うん…。	Okay...
 6081_11	28.33	30.39	Sakie	平気だよね、	We'll be okay, won't we?
-6081_12	31.15	35.16	Sakie	私たち。これまでもいっぱいピンチ乗り越えてきたんだし。	All of us. We've made it through tons of pinches already.
-6081_13	36.04	42.14	Natsuki	振り返ってみると、ピンチというよりは仲間内のトラブルばっかりだったような気もするけどね。	Looking back, it feels like it was less pinches and more trouble among ourselves, though.
+6081_12	31.15	35.16	Sakie	私たち。これまでもいっぱいピンチ乗り越えてきたんだし。	All of us. We've gotten through tons of tight spots already.
+6081_13	36.04	42.14	Natsuki	振り返ってみると、ピンチというよりは仲間内のトラブルばっかりだったような気もするけどね。	Looking back, though, it was less about tight spots and more about trouble among ourselves.
 6081_14	42.68	44.12	Sakie	捺紀も含めてね。	That includes you, Natsuki.
 6081_15	44.66	45.60	Natsuki	違いない。ふふふ…。	No doubt about it. Heh heh...
 6081_16	49.00	49.62	Sakie	捺紀。	Natsuki.
@@ -795,10 +795,10 @@ id	start	end	who	ja	en
 6083_12	25.49	27.13	Sakie	歌に自信がないんでしょ？	You're not sure about your singing.
 6083_13	27.27	28.69	Kurumi	自信はあるわよ。	Oh, I'm sure, all right.
 6083_14	28.85	30.11	Sakie	だったらどうして？	Then how come?
-6083_15	31.71	32.57	Kurumi	新条には…	Shinjo, I want you...
-6083_16	33.73	36.53	Kurumi	自分のお小遣いで発売日に買ってほしいの。	to buy it with your own allowance, the day it's out.
+6083_15	31.71	32.57	Kurumi	新条には…	With you, Shinjo...
+6083_16	33.73	36.53	Kurumi	自分のお小遣いで発売日に買ってほしいの。	I want you to buy it with your allowance the day it's out.
 6083_17	37.17	37.49	Sakie	え？	Huh?
-6083_18	39.21	40.59	Kurumi	マジカル星人の時…	With the Magicalians...
+6083_18	39.21	40.59	Kurumi	マジカル星人の時…	Back with the Magicalians...
 6083_19	41.07	45.95	Kurumi	決戦のすぐ後が、くるみが初主演した映画の封切り日だったの。	Right after the final battle was opening day for the first movie Kurumi ever starred in.
 6083_20	47.19	47.79	Kurumi	まなみ、	Manami...
 6083_21	48.71	50.57	Kurumi	絶対行くって約束してたの。	promised she'd be there no matter what.
@@ -859,7 +859,7 @@ id	start	end	who	ja	en
 6085_17	45.74	46.42	Kurumi	新条！	Shinjo!
 6085_18	47.26	49.22	Sakie	アドニスの力がわからないから、	We don't know how strong Adonis is,
 6085_19	49.99	51.97	Sakie	あんまり守れる自信ないけど。	so I'm not all that sure I can keep it.
-6085_20	53.33	55.77	Sakie	珍しくくるみが私にお願いしてるんだもんね。	But it's not often Kurumi asks me for a favor.
+6085_20	53.33	55.77	Sakie	珍しくくるみが私にお願いしてるんだもんね。	But it's not often you ask me for a favor, Kurumi.
 6085_21	56.55	57.19	Sakie	頑張るよ。	I'll do my best.
 6085_22	59.07	59.39	Kurumi	ありがとう。	Thank you.
 6085_23	60.77	65.81	Sakie	でも…CD屋さんに行ったら、別の人の買っちゃうかもな。	But... once I'm at the CD store, I might end up buying someone else's.
@@ -867,7 +867,7 @@ id	start	end	who	ja	en
 6085_25	67.01	68.05	Kurumi	なんですって？／あはは。	- What did you say!?\n- Ahaha.
 6085_26	69.01	71.73	Kurumi	あんた何考えてんのよ。	What are you even thinking?
 6085_27	71.87	76.27	Kurumi	くるみの歌は世界一。どんなヤツでも痺れちゃうんだからね！	Kurumi's singing is the best in the world. It'll leave anybody numb, got it!?
-6085_28	77.95	79.81	Sakie	その方がくるみらしいよ！	Now that's more like Kurumi!
+6085_28	77.95	79.81	Sakie	その方がくるみらしいよ！	Now that's more like you, Kurumi!
 6085_29	80.87	81.23	Kurumi	もう！	Oh, you!
 6085_30	82.59	84.95	Sakie	さ、別の部屋を探そう！	Come on, let's search another room!
 6086_01	0.00	1.44	Sakie	なに、この部屋？	What is this room?
@@ -893,7 +893,7 @@ id	start	end	who	ja	en
 6094_02	1.84	5.56	King	光による目くらましなど余には効かん！	A blinding light will have no effect on me!
 6094_03	6.34	8.74	King	作戦を立てるのであろう？	You mean to form a battle plan, yes?
 6094_04	9.24	10.54	King	邪魔はせんぞ！	I shall not interfere!
-6094_05	11.19	12.55	Commander	大した余裕だな。	How very confident of you.
+6094_05	11.19	12.55	Commander	大した余裕だな。	Mighty sure of yourself!
 6094_06	12.99	13.69	Commander	よし、	All right.
 6094_07	14.53	15.83	Commander	メタモルVよ、	Metamor V!
 6094_08	16.41	17.91	Commander	作戦を立てるのだ！	Form your battle plan!
@@ -947,7 +947,7 @@ id	start	end	who	ja	en
 6100_11	31.35	32.29	Crowd	了解！	Roger!
 6101_01	0.00	1.16	Sakie	戦いも終わりか…。	So the fighting's over...
 6101_02	3.44	5.98	Sakie	もうメタモルレッドになることもないんだね。	I won't be turning into Metamor Red anymore, huh?
-6101_03	7.52	8.76	Sakie	なんか寂しいな。	It's kinda lonely.
+6101_03	7.52	8.76	Sakie	なんか寂しいな。	I feel kinda lonely.
 6101_04	10.50	13.12	Natsuki	その方が平和ってことだもの。	It just means that we have peace.
 6101_05	14.30	15.48	Natsuki	私は嬉しいわ。	I'm glad of it.
 6101_06	16.42	17.06	Sakie	ブルー…。	Blue...
@@ -974,14 +974,14 @@ id	start	end	who	ja	en
 6925_14	51.74	55.22	King	新条咲慧、友恵もえ子よ。	Sakie Shinjo and Moeko Tomoe.
 6925_15	56.04	58.54	King	今日招いたのは他でもない。	I invited you today for one reason.
 6925_16	59.05	63.73	King	余はそなたたちを部下として招き入れたいのだ。	I wish to welcome the two of you into my service.
-6925_17	64.31	69.55	King	宇宙刑事の見習いなどと違って、待遇はよいぞ。	Unlike being some Space Sheriff's trainee, the terms are excellent.
+6925_17	64.31	69.55	King	宇宙刑事の見習いなどと違って、待遇はよいぞ。	The terms are far better than any Space Sheriff's trainee gets.
 6933_01	0.00	0.62	Kurumi	アドニス！	Adonis!
 6933_02	0.92	8.98	King	いかにも、銀河で最も偉大な王、アドニス・フォン・レーベンバウアーだ！	Indeed, the greatest king in the galaxy, Adonis von Lebenbauer!
 6933_03	10.10	14.06	King	今日は余のクリスマスパーティーによく来てくれた。	How good of you to come to my Christmas party today.
 6933_04	14.70	16.88	Sakie	なにがクリスマスパーティーよ。	Christmas party, my foot!
 6933_05	17.70	21.88	Sakie	私たち、お前のせいで夏休みもろくに遊べなかったのよ。	Thanks to you, we hardly even got to play over summer vacation.
 6933_06	22.20	26.26	King	ふっふっふ、そりゃ気の毒なことをした！	Heh heh heh, my, what a pity that was!
-6933_07	26.92	35.32	King	しかし、余がこの星を統治すれば、お前たちは一生苦労せずに生きることができるのだぞ？	But if I were to rule this planet, you could live your whole lives without any hardship, you know?
+6933_07	26.92	35.32	King	しかし、余がこの星を統治すれば、お前たちは一生苦労せずに生きることができるのだぞ？	But were I to rule this planet, you could live your whole lives free of all hardship!
 6933_08	35.56	39.56	King	ずっと夏休みのようなものだ。	It would be like an endless summer vacation.
 6933_09	40.30	42.14	Kurumi	それは魅力的な話ね。	Now that does sound tempting.
 6933_10	42.84	47.74	Kurumi	けど、くるみは自分の力で好きなだけ休みを取れる方が性に合ってんの。	But Kurumi would rather earn her own time off, and take as much as she likes.
@@ -990,7 +990,7 @@ id	start	end	who	ja	en
 6933_13	54.47	57.13	King	しかし、よく考えてみろ！	But think it over carefully!
 6933_14	57.96	65.60	King	そなたたちは、メタモルVになったからこそ、余と戦わなければならんのだ。	It is precisely because you became Metamor V that you must fight me.
 6933_15	66.20	73.62	King	ペットというなら、今のそなたたちは銀河警察連邦の犬ではないのか？	Speaking of pets, are you not the lapdogs of the Galactic Police Federation right now?
-6940_01	0.00	3.51	King	なんだ、五人全員で来なかったのか。	What is this? All five of you did not come?
+6940_01	0.00	3.51	King	なんだ、五人全員で来なかったのか。	What is this? Not all five of you came?
 6940_02	5.13	8.95	Natsuki	ああ、他の三人はちょっと用事ができてね。	Yeah, something came up for the other three.
 6940_03	9.99	13.83	Natsuki	もっとも、お前を逮捕するぐらい、ボクたち二人で十分だ。	Then again, the two of us are plenty to arrest you.
 6940_04	14.49	17.73	King	余を逮捕するだと？バカめ！	Arrest me, you say? Fool!

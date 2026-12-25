@@ -37,7 +37,7 @@ id	start	end	who	ja	en
 1007_04	7.38	10.62	Sakie	転校生は最初が大切だってパパが言ってたから。	Dad says the first day matters most for a new kid.
 1007_05	11.12	11.60	Kurumi	遅刻！？	Late!?
 1007_06	12.00	12.68	Sakie	そうだよ！	Yeah, late!
-1007_07	12.98	17.50	Sakie	そっちは学校行ってないんだろうけど、わたしは転校初日なんですからね！	You may be skipping school, but it's my very first day at a new one!
+1007_07	12.98	17.50	Sakie	そっちは学校行ってないんだろうけど、わたしは転校初日なんですからね！	Maybe you don't go to school, but it's my very first day at a new one!
 1007_08	18.32	20.28	Kurumi	少しはビビったらどうなの！？	Could you at least be a little scared!?
 1007_09	20.83	22.85	Kurumi	こんなおっきな注射器背負ってんのよ？	See this huge syringe on my back?
 1007_10	23.03	26.85	Kurumi	刺さったら体ごと貫かれて、めちゃくちゃ痛いのよ？	It'd pierce right through you, and it'd hurt like crazy!
@@ -72,7 +72,7 @@ id	start	end	who	ja	en
 1011_03	5.39	8.19	Sakie	こちらこそ。わたし、新条咲慧。	You too. I'm Sakie Shinjo.
 1011_04	8.49	10.59	Sakie	今日からこの学校に通うんだ。	I'm starting at this school today.
 1011_05	11.11	12.63	Moeko	うん、よろしく。	Mm-hm. Nice to meet you.
-1011_06	14.51	16.93	Reiko	もえ子さんに対して冷静な対処。	So calm in her handling of Moeko-san.
+1011_06	14.51	16.93	Reiko	もえ子さんに対して冷静な対処。	How calmly she dealt with Moeko-san.
 1011_07	17.66	19.06	Reiko	期待できますわね。	I dare say she shows promise.
 1011_08	20.56	23.60	Reiko	わたくしたち、あなたと同じクラスなんですの。	We happen to be in the same class as you.
 1011_09	24.26	25.62	Reiko	教室でお会いしましょう。	We shall meet in class.
@@ -101,7 +101,7 @@ id	start	end	who	ja	en
 1014_02	6.38	7.88	Sakie	教科書もおんなじだし…。	Even the textbooks are the same...
 1014_03	8.60	10.34	Sakie	うん、大丈夫だね。	Yep, I'll be fine.
 1015_01	0.00	0.57	Reiko	新条さん。	Shinjo-san.
-1015_02	0.99	2.81	Sakie	あ、さっきの子。	Oh, you're from before.
+1015_02	0.99	2.81	Sakie	あ、さっきの子。	Oh, the girl from before.
 1015_03	3.37	6.11	Reiko	わたくし、南百合麗子と申します。	My name is Reiko Minamiyuri.
 1016_01	0.00	0.25	Moeko	あ、	Oh...
 1016_02	0.79	3.37	Moeko	あたし…。	I'm...
@@ -189,7 +189,7 @@ id	start	end	who	ja	en
 1025_09	15.64	16.30	Sakie	ううん。	Nuh-uh.
 1025_10	17.05	18.33	Sakie	かっこいいと思うよ。	I think it's cool.
 1025_11	19.53	21.91	Natsuki	かっこ…いいか。	Cool... huh.
-1025_12	24.31	26.67	Sakie	どういうのだろうね、あれって。	What do you even call that?
+1025_12	24.31	26.67	Sakie	どういうのだろうね、あれって。	What was that all about?
 1026_01	0.00	2.80	Reiko	新条さん、次は保健室に参りましょう。	Shinjo-san, let us visit the infirmary next.
 1027_01	0.00	4.91	Sakie	あのさ、悩みがあるんだったら、一人であんまりくよくよしない方がいいよ。	Listen, if something's bothering you, you shouldn't just mope about it alone.
 1027_02	7.01	9.23	Natsuki	転入生の君に何がわかる？	You just got here. What do you know?
@@ -200,7 +200,7 @@ id	start	end	who	ja	en
 1027_07	26.21	27.67	Natsuki	それがボクには一番いいんだ。	That's what's best for me.
 1027_08	30.55	31.47	Sakie	なんだかなー。	Oh, brother.
 1027_09	32.89	34.77	Sakie	カッコつけすぎだよ、あいつ。	That one's trying way too hard to be cool.
-1028_01	0.00	5.80	Sakie	うーん…一緒に悩んで解決できればいいけど、無理だよね…。	Hmm... I wish we could worry it out together, but I guess we can't...
+1028_01	0.00	5.80	Sakie	うーん…一緒に悩んで解決できればいいけど、無理だよね…。	Hmm... I wish we could work it out together, but I guess we can't...
 1028_02	6.50	6.86	Natsuki	え？	Huh?
 1028_03	7.50	10.32	Sakie	君の悩み、なんか深そうだもん。	Your worries look pretty deep.
 1028_04	10.90	13.00	Natsuki	ああ、そうなんだ。	Oh. Is that so.
@@ -250,12 +250,12 @@ id	start	end	who	ja	en
 1032_05	19.21	20.83	Sakie	疲れる先生だな。	This doctor wears me out.
 1032_06	21.77	23.21	Commander	元気がないようだな。んー？	You seem low on energy. Hmm?
 1032_07	23.93	31.21	Commander	私のパワーの秘訣は、毎朝必ずやる大紋寺体操にある！	The secret of my power is Daimonji Calisthenics, which I do without fail every morning!
-1032_08	32.05	33.99	Commander	君にマニュアルを進呈しよう。	Allow me to present you the manual.
+1032_08	32.05	33.99	Commander	君にマニュアルを進呈しよう。	Allow me to give you the manual.
 1032_09	34.81	37.17	Commander	明日から早速やるんだ。	Start first thing tomorrow.
 1032_10	38.25	40.19	Commander	一日目から効果が出るぞ。	You'll see results from day one.
 1033_01	0.00	2.50	Moeko	ここは…体育館なの。	This is... um, the gym.
 1033_02	2.54	3.76	Sakie	へー。	Huh.
-1033_03	4.16	6.56	Moeko	新条さんは、その…。	Shinjo-san, um, are you...
+1033_03	4.16	6.56	Moeko	新条さんは、その…。	Um, Shinjo-san, are you good...
 1033_04	7.50	8.62	Moeko	運動って…。	...at sports...
 1033_05	8.62	10.78	Sakie	得意な方だと思うよ。	I think I'm pretty good at them.
 1033_06	11.64	13.52	Moeko	あたしはダメなんだよな。	I'm just hopeless at them.
@@ -284,7 +284,7 @@ id	start	end	who	ja	en
 1035_07	14.03	17.40	Sakie	あははは、こんなので怒るなんて。	Ahahaha, getting mad over a thing like that!
 1035_08	17.64	21.12	Sakie	高杜さんも修行が足りないなぁ！	You need more training, Takamori-san!
 1035_09	22.16	24.04	Kurumi	強気に出てみて、人怒らせて！	Acting tough, making people mad!
-1035_10	24.68	25.26	Kurumi	嫌な子！	What a horrid girl!
+1035_10	24.68	25.26	Kurumi	嫌な子！	What a brat!
 1036_01	0.00	0.96	Moeko	新条さん？	Shinjo-san?
 1036_02	1.20	2.24	Sakie	いいのいいの。	It's fine, it's fine.
 1036_03	2.54	5.54	Sakie	どうせみんなからも、なんとなく嫌われてんでしょ？	I bet nobody else really likes her either, right?
@@ -297,8 +297,8 @@ id	start	end	who	ja	en
 1037_03	5.86	8.16	Kurumi	そうよ、わかってるじゃない。	That's right. So you do understand.
 1037_04	8.82	10.38	Sakie	学校もよく休むの？	Do you miss school a lot?
 1037_05	10.70	15.34	Kurumi	早退はたまにするけど、一応くるみ、学業優先だから。	I leave early now and then, but Kurumi does put her schoolwork first.
-1037_06	16.00	18.42	Sakie	偉いなー、すごいなー。	That's so good of you! Amazing!
-1037_07	19.33	23.57	Kurumi	ふーん、転入生の割によくわかってるじゃない。	Hmph. For a new girl, you sure know what's what.
+1037_06	16.00	18.42	Sakie	偉いなー、すごいなー。	Wow, good for you! Amazing!
+1037_07	19.33	23.57	Kurumi	ふーん、転入生の割によくわかってるじゃない。	Well, well. For a new girl, you sure know what's what.
 1037_08	24.29	28.39	Sakie	ありがとう、褒めてくれて。ふふふふふ。	Thanks for the compliment. Heh heh heh.
 1038_01	0.00	2.14	Moeko	新条さんってすごいね。	Shinjo-san, you're amazing.
 1038_02	2.84	6.02	Moeko	高杜さんといきなり仲良しになるなんて。	Making friends with Takamori-san right away...
@@ -374,26 +374,26 @@ id	start	end	who	ja	en
 1042_17	41.45	41.85	Sakie	うん。	Yeah.
 1043_01	1.36	8.20	Commander	冷静な判断力、物怖じしない度胸…ますます気に入ったぞ。	Cool judgment, nerves that never flinch... I like her more and more!
 1044_01	0.18	4.44	Sakie	私、小学校に入ってから一度も大きな病気をしたことがないんです。	I haven't been seriously ill even once since I started school.
-1044_02	4.60	7.02	Commander	そうか。そりゃ頼もしいぞ。	Is that so? How very reassuring!
+1044_02	4.60	7.02	Commander	そうか。そりゃ頼もしいぞ。	Is that so? Now that's reassuring!
 1044_03	7.86	9.10	Commander	健康でなければ…	If you weren't healthy...
 1044_04	9.68	11.94	Commander	成長にも耐えられんからな。	...you could never withstand the growth.
 1044_05	12.36	13.78	Sakie	やだな、先生。	Oh, come on, Doctor.
 1044_06	14.18	18.30	Sakie	成長は耐えるものじゃなくて、勝手にするものですよ。	You don't withstand growth. It just happens by itself.
 1044_07	18.63	22.51	Commander	そ、そうだったな。あは、あははははは！	Y-Yes, so it does! Aha, ahahahaha!
 1044_08	22.97	25.53	Sakie	変な先生！	What a weird doctor!
-1044_09	25.53	27.52	Commander	そうか、あははははは！	So it does! Ahahahaha!
+1044_09	25.53	27.52	Commander	そうか、あははははは！	Am I, now? Ahahahaha!
 1044_10	29.42	31.20	Sakie	なーんかおかしいな。	Something's funny here.
 1044_11	32.22	33.60	Sakie	隠し事してるみたい。	It's like he's hiding something.
 1045_01	3.71	6.27	Sakie	今日の授業も終わりっと。	And that's it for today's classes.
 1045_02	7.09	8.07	Reiko	新条さん。	Shinjo-san.
 1045_03	8.47	10.51	Sakie	あ、えーと…	Oh, um...
 1045_04	10.81	11.85	Sakie	南百合…	Minamiyuri...
-1045_05	11.85	12.07	Reiko	麗子よ。	Call me Reiko.
+1045_05	11.85	12.07	Reiko	麗子よ。	It is Reiko.
 1045_06	12.85	14.19	Reiko	一緒に帰りませんこと？	Shall we walk home together?
 1045_07	14.73	16.19	Reiko	二丁目にお住まいなんでしょう？	You live in Block 2, do you not?
 1045_08	17.13	18.77	Sakie	うん、いいけど。	Yeah, sure, okay.
 1045_09	21.56	30.28	Moeko	あ、あのー、転入生って、やっぱり興味があるから。だから、一緒に…	Oh, u-um, well... I can't help being curious about a new student. So, um, maybe together...
-1046_01	0.00	1.08	Sakie	別にいいけど。はぁ…	I don't mind, I guess. Sigh...
+1046_01	0.00	1.08	Sakie	別にいいけど。はぁ…	I don't mind, I guess. Haah...
 1046_02	3.16	6.84	Sakie	なーんかこう、もやもやしてんのよね。	Something's just been bugging me, you know?
 1046_03	7.26	9.04	Sakie	キミたちも、保健の先生も。	You two, and that school doctor too.
 1046_04	10.28	13.36	Sakie	私、バリア張っちゃうかなー。	Maybe I'll just put up a barrier.
@@ -497,7 +497,7 @@ id	start	end	who	ja	en
 1059_10	19.37	22.41	Sakie	でも、宇宙人が実在したって驚きの方が大きいわ！	But I'm way more amazed that aliens actually exist!
 1059_11	23.81	25.77	Sakie	でも、悪い宇宙人なんだよね。	They're bad aliens, though, right?
 1059_12	26.31	28.39	Sakie	やっぱり、怖いかな。	Okay, maybe I am scared.
-1059_13	29.83	31.87	Moeko	これなら、心配ない。	If she's like this, no worries.
+1059_13	29.83	31.87	Moeko	これなら、心配ない。	She'll be just fine.
 1059_14	32.17	32.49	Sakie	え？	Huh?
 1059_15	32.99	34.27	Moeko	ううん、独り言。	Oh, just talking to myself.
 1059_16	34.77	36.13	Moeko	校庭に逃げよ。	Let's run to the schoolyard.
@@ -540,7 +540,7 @@ id	start	end	who	ja	en
 1065_06	19.85	24.73	Commander	前科も合わせれば、よくて80年の重労働だな。	Add your prior offenses, and you'll get eighty years' hard labor at best.
 1065_07	27.03	28.15	Commander	何がおかしい。	What's so funny?
 1065_08	28.83	34.35	Dandy	ゾルバ四号星での戦いで、貴様は変身能力を失ったそうではないか。	I hear you lost your power to transform in the battle on Zorba IV.
-1065_09	34.61	39.03	Dandy	生身で私を逮捕するだと？笑止！	And you would arrest me in the flesh? Preposterous!
+1065_09	34.61	39.03	Dandy	生身で私を逮捕するだと？笑止！	And mere flesh would arrest me? Preposterous!
 1065_10	39.03	41.43	Commander	現地防衛条例第326条。	Local Defense Act, Article 326.
 1065_11	41.94	49.84	Commander	赴任刑事が戦闘力を失った場合、その代行権を現地人に委任することができる。	Should the resident sheriff lose his power to fight, he may delegate his authority to the locals.
 1065_12	50.58	51.82	Dandy	委任だと？	Delegate, you say?
@@ -559,7 +559,7 @@ id	start	end	who	ja	en
 1069_01	0.00	1.96	Kurumi	成長！パープルメタモル！	Grow! Purple Metamor!
 1070_01	0.00	1.40	Kurumi	やっぱ真打ちがいないとね。	You need a headliner, right?
 1070_02	1.78	3.64	Kurumi	さあ、ずぶっといくわよ！	Here we go! This is gonna sting!
-1070_03	4.50	5.82	Kurumi	ナースのコスプレだ！(?)	It's the nurse cosplay!
+1070_03	4.50	5.82	Kurumi	ナースのコスプレだ！(?)	It's the cosplay nurse!
 1071_01	4.79	9.07	Dandy	おのれ、現地のわらべを代理刑事にするとは。	Curse you! Making deputy sheriffs of the local urchins!
 1071_02	10.02	13.70	Moeko	残念、おじさま。代理刑事なんかじゃないわ。(?)	Too bad, mister. We're not deputy sheriffs.
 1071_03	14.12	15.84	Moeko	あたしたちは	We are...
@@ -642,7 +642,7 @@ id	start	end	who	ja	en
 1081_01	0.00	0.78	Sakie	大丈夫だよね。	We'll be okay, right?
 1081_02	1.58	3.24	Sakie	こっちは4人もいるんだし…	I mean, there's four of us...
 1081_03	3.80	4.62	Sakie	行くぞ！	Let's go!
-1081_04	5.56	8.02	Dandy	生まれの違いを思い知るがいい！	Now learn how far apart our births have set us!
+1081_04	5.56	8.02	Dandy	生まれの違いを思い知るがいい！	Now learn the gulf between your birth and mine!
 1082_01	1.19	3.51	Dandy	ま、負けた…	I... I have lost...
 1082_02	3.75	5.95	Dandy	なんということだ…	How can this be...
 1082_03	8.75	9.83	Sakie	勝ったのよね…	We won, didn't we...?
@@ -663,7 +663,7 @@ id	start	end	who	ja	en
 1083_03	6.12	8.66	Moeko	面白くなりそうじゃん。	This is gonna be fun!
 1083_04	8.72	12.28	Kurumi	そうね、マジカル星人よりは治療のし甲斐がありそうね。	Yeah, they look more worth treating than the Magicalians.
 1083_05	13.07	15.55	Reiko	残酷ハートがドキドキしますわ。	My cruel heart is all aflutter.
-1083_06	15.81	17.15	Commander	メタモルVよ。	Hear me, Metamor V.
+1083_06	15.81	17.15	Commander	メタモルVよ。	Metamor V!
 1083_07	18.21	19.99	Commander	戦いは始まったばかりだ。	The battle has only just begun.
 1083_08	20.73	21.09	Crowd	はい！	Yes, sir!
 1084_01	0.00	5.29	Commander	今回の戦いは大成功に終わったが、油断をするんじゃないぞ！	This battle was a great success, but don't let your guard down!
@@ -689,7 +689,7 @@ id	start	end	who	ja	en
 1901_02	7.50	10.84	Commander	王は以前から地球の存在を知っていた。	The king has long known of Earth's existence.
 1901_03	11.84	15.36	Commander	それも軍事制圧を目的にだ。	And with military conquest in mind, no less.
 1901_g1	16.89	19.30	Moeko	つ、つ、つ、つまり…。	Th-Th-Then, um... that means...
-1901_04	20.00	21.64	Commander	メタモルVよ。	Hear me, Metamor V.
+1901_04	20.00	21.64	Commander	メタモルVよ。	Metamor V!
 1901_05	22.68	28.98	Commander	今回の使命は、アドニスと地球民衆との接触を防ぐことにある。	Your mission this time is to keep Adonis from making contact with the people of Earth.
 1901_06	29.90	37.40	Commander	この地球には、そして日本には、民衆を束ねる王権が存在しない。	On this Earth, and here in Japan, there exists no royal power to unite the people.
 1901_07	38.54	42.44	Commander	きゃつの野望を未然に防ぐのだ。	We must stop the fiend's ambition before it starts.
@@ -698,7 +698,7 @@ id	start	end	who	ja	en
 1901_10	51.42	53.28	Kurumi	私たち三人だもんね。	And there's only three of us.
 1901_11	53.95	56.49	Reiko	捺紀はきっと戻ってきますわ。	I am certain Natsuki will come back.
 1901_12	56.61	59.45	Commander	俺も、佐山くんの復帰は信じている。	I, too, believe Sayama-kun will return.
-1901_13	59.71	61.23	Kurumi	まなみの穴よね。	It's the hole Manami left, huh.
+1901_13	59.71	61.23	Kurumi	まなみの穴よね。	Manami left a real hole, huh.
 1901_14	61.97	66.13	Kurumi	なんなら、くるみがリーダーになろうか？／俺に考えがある。	- Want Kurumi to be the leader, then?\n- I have an idea.
 1901_15	66.35	66.75	Moeko	え？	Huh?
 1901_16	67.73	70.51	Commander	塩城まなみの資質を超える少女。(?)	A girl with more potential than Manami Shioki.
@@ -709,14 +709,14 @@ id	start	end	who	ja	en
 1957_02	1.14	1.98	Sakie	友恵さん。	Tomoe-san.
 1957_03	2.18	2.94	Moeko	は、はい。	Y-Yes?
 1957_04	3.44	5.60	Moeko	あたし、何も言ってませんよ。	I didn't say anything.
-1957_05	6.56	9.19	Sakie	さっきのあれ。友恵さんにはわかるの？	That thing earlier. Do you get it, Tomoe-san?
+1957_05	6.56	9.19	Sakie	さっきのあれ。友恵さんにはわかるの？	That thing earlier. What is it, Tomoe-san?
 1957_06	9.33	17.49	Moeko	え？あ、そ、その…うん。たぶん、地球を侵略しに来たんだと思う。	Huh? Oh, w-well... yeah. I think they've probably come to invade Earth.
 1957_07	18.55	21.19	Sakie	そんなこと、よく平気で言えるわね。	How can you say that so calmly?
 1957_08	21.55	23.47	Moeko	え？	Huh?
 1957_09	23.47	27.52	Sakie	あなたが冗談や嘘をつく子だって、そうは思えないけど。	You don't seem like the type to joke around or tell lies, though.
 1957_10	28.66	29.88	Moeko	新条さんにも…	Shinjo-san, you'll...
 1957_11	31.24	34.96	Moeko	新条さんにも、今にわかるよ！だって！	Shinjo-san, you'll understand soon too! Because...!
-1957_12	36.20	38.20	Sakie	ここでうだうだしててもしゃーないか。	No use standing around here moping.
+1957_12	36.20	38.20	Sakie	ここでうだうだしててもしゃーないか。	No use dithering around here.
 1957_13	38.98	40.84	Sakie	わわっ、校庭に出よっ。	Whoa! Let's get to the schoolyard!
 1957_14	41.42	41.78	Moeko	うん。	Okay.
 1965_01	0.00	1.54	Commander	メカ貴族ダンディ男爵。	Mecha Noble Baron Dandy.

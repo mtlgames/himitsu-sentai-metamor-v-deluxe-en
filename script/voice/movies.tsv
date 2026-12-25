@@ -34,7 +34,7 @@ film_1303_02	2.53	4.33	Reiko	デビルズワールド！	Devil's World!
 film_1304_01	0.00	1.06	Kurumi	ズブッといくわよ！	This is gonna sting!
 film_1305_01	0.00	1.04	Kurumi	ズブッといくわよ！	This is gonna sting!
 film_1401_01	0.00	3.11	Kurumi	さあ、特性注射、ズブッといくわよ！	Okay, Special Injection! This is gonna sting!
-film_1402_01	0.00	2.54	Kurumi	グサッといくわよ！メディカルナイフ！	This is gonna stab! Medical Knife!
+film_1402_01	0.00	2.54	Kurumi	グサッといくわよ！メディカルナイフ！	Here comes a stab! Medical Knife!
 film_1402d2_01	0.00	3.86	Kurumi	これでも食らえ！細胞破壊薬、発射！	Take this! Cell Destroyer, fire!
 film_1403_01	0.00	1.02	Kurumi	虫歯はあるかなっと！	Let's see, any cavities?
 film_1404_01	0.00	3.84	Kurumi	さあ、これでとどめだよ！しびれろっ、ドン！(?)	Okay, this'll finish you off! Go numb! Bam!
@@ -108,8 +108,8 @@ film_2002_01	0.00	2.93	Sakie	カラードジェネシスっていうのをやろ
 film_2002_02	3.15	6.73	Natsuki	カラードは相手が肉体的に弱っていないと効果が薄いの！	It barely works unless the enemy's body has been weakened!
 film_2002_03	7.23	7.51	Moeko	そうそう、	Yeah, yeah!
 film_2002_04	8.25	10.91	Moeko	まずは普通にやるっきゃないの！／わかったわ！	- First we just gotta fight the normal way!\n- Got it!
-film_2004_01	0.00	1.45	Alien	無駄な抵抗は、	Your futile resistance...
-film_2004_02	2.49	3.05	Alien	よせ！	Cease it!
+film_2004_01	0.00	1.45	Alien	無駄な抵抗は、	This futile resistance...
+film_2004_02	2.49	3.05	Alien	よせ！	Give it up!
 film_2202_01	0.00	3.78	Alien	ぐわああっ！	Gwaaah!
 film_2203_01	0.00	3.44	Alien	ぎゃああっ！	Gyaaah!
 film_2204_01	0.00	1.43	-	-	
@@ -188,7 +188,7 @@ film_9002_32	129.34	131.98	Alien	この色は、なんだ？	This color, what is
 film_9002_33	132.88	134.76	Alien	この星の色か？	Is it the color of this planet?
 film_9002_34	136.10	137.42	Alien	理解不能…	Cannot comprehend...
 film_9002_35	138.06	139.86	Alien	理解不能…	Cannot comprehend...
-film_9003_g1	0.00	2.36	Crowd	すなわち、あなたの良心！	in other words, your own conscience!
+film_9003_g1	0.00	2.36	Crowd	すなわち、あなたの良心！	In other words, your own conscience!
 film_9003_01	2.64	5.50	Sakie	カラードジェネシス！	Color Genesis!
 film_9003_02	5.70	11.36	King	な、なんだ、この色は！？	Wh-What is this color!?
 film_9003_03	12.29	15.57	King	温かく、優しい色…	A warm, gentle color...
@@ -210,7 +210,7 @@ film_9004_14	43.58	51.64	Commander	そして、／無色の力は反省の力！
 film_9004_15	52.39	54.77	Sakie	カラードジェネシス！	Color Genesis!
 film_9004_16	58.25	59.69	Moeko	この色は…	This color...
 film_9004_17	60.24	61.18	Moeko	正しき色…	A righteous color...
-film_9004_18	62.14	64.50	Moeko	私は憎悪の塊…	I am a lump of hatred...
+film_9004_18	62.14	64.50	Moeko	私は憎悪の塊…	I am a mass of hatred...
 film_9004_19	66.50	68.88	Moeko	この色は…私を…	This color... makes me...
 film_9005_01	0.00	2.76	Commander	今だレッド！カラードジェネシスだ！	Now, Red! Color Genesis!
 film_9005_02	3.74	4.38	Commander	グー！	Good!
@@ -224,7 +224,7 @@ film_9005_09	21.67	23.51	Reiko	黒き力は破壊の力！	Black is the power of
 film_9005_10	24.08	25.42	Reiko	ブラックパワー！	Black power!
 film_9005_11	26.48	30.00	Kurumi	紫の力は癒しの力！パープルパワー！	Purple is the power of healing! Purple power!
 film_9005_12	38.59	42.75	Sakie	赤き力は希望の力！レッドパワー！	Red is the power of hope! Red power!
-film_9005_13	43.59	49.28	Commander	そして、／無色の力は反省の力！それ…	- And...\n- The colorless power is the power of remorse! That is...
+film_9005_13	43.59	49.28	Commander	そして、／無色の力は反省の力！それ…	- And...\n- The colorless power is the power of remorse!
 film_9007_01	0.00	0.77	-	-	
 met_01	6.43	7.97	-	-	
 met_02	9.41	18.23	-	-	
@@ -247,7 +247,7 @@ met_18	143.36	147.94	Song	クールで、ユニークで、オドオドしてた
 met_19	151.83	159.03	Song	そうよ、いつでも会えそうな五人の女の子だけど	Yes, five girls you could meet any day, it seems, and yet
 met_20	159.60	165.20	Song	本当は秘密、秘密のヒロイン	The truth is a secret, secret heroines
 met_21	167.14	169.36	Song	赤いハート	Hearts of red
-met_22	169.47	181.21	Song	正義に燃えるとき、身体と心、大人に変わるのね、戦士の羽を広げて舞い上がる	When they burn for justice, body and soul, we turn into grown-ups, spread our warrior wings and soar up high
+met_22	169.47	181.21	Song	正義に燃えるとき、身体と心、大人に変わるのね、戦士の羽を広げて舞い上がる	When they burn for justice, we turn into grown-ups, body and soul, spread our warrior wings and soar up high
 met_23	183.95	193.41	Song	レッド、ブルー、イエロー、ブラック、パープル、メタモルファイブ！	Red, Blue, Yellow, Black, Purple, Metamor V!
 met_24	195.95	196.83	Song	メタモルファイブ	Metamor V
 met_25	202.59	205.71	Song	それは秘密の戦隊なの	We're a secret team of heroes

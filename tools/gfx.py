@@ -5,8 +5,8 @@ A source is the part of a script/graphics id before its line number: STR2000@3c0
 Layouts: docs/re/graphics.md.
 
     python -X utf8 tools/gfx.py [OUT]     the Japanese pictures as OUT/SOURCE.png (work/gfx/ja)
-The build puts every gfx/en/SOURCE.png in place of its picture (english()): same size, any colours, each changed pixel
-gets the nearest colour the picture has.
+The build puts every work/gfx/en/SOURCE.png (tools/letter.py draws them) in place of its picture (english()): same size, any
+colours, each changed pixel gets the nearest colour the picture has.
 """
 import hashlib
 import os
@@ -38,17 +38,19 @@ BD_LABELS = 176  # B.D blocks: 256 a row, then attack names 176 wide from byte 9
 PREVIEWS = {f"STR{n}" for n in (213, 315, 416, 515, 722)}  # the same picture as STR116, which has the row
 
 
-# STR3001 is one block of several pictures, read off video memory: name: [(first byte, width, rows), side by side ..]
-SHEETS = {"a": [(0, 180, 256)], "b": [(59904, 70, 240)], "c": [(76704, 256, 256)], "d": [(142240, 256, 256)],
-          "e": [(207776, 256, 256)], "f": [(273312, 256, 256)],
-          "g": [(338848, 60, 240), (353248, 60, 240), (367648, 60, 240), (382048, 70, 240)], "h": [(398848, 256, 256)],
-          "i": [(464384, 152, 112)]}
+# files of several pictures, 3001 read off video memory: {file: (depth, {name: [(first byte, width, rows), side by side ..]})}
+SHEETS = {3001: (8, {"a": [(0, 180, 256)], "b": [(59904, 70, 240)], "c": [(76704, 256, 256)], "d": [(142240, 256, 256)],
+                     "e": [(207776, 256, 256)], "f": [(273312, 256, 256)],
+                     "g": [(338848, 60, 240), (353248, 60, 240), (367648, 60, 240), (382048, 70, 240)],
+                     "h": [(398848, 256, 256)], "i": [(464384, 152, 112)]}),
+          8000: (4, {"a": [(32, 256, 256)], "b": [(32800, 208, 96)]}),
+          9999: (15, {"a": [(0, 64, 24)], "b": [(7168, 64, 40)]})}
 
 
 def pictures():
     """sources() as the names of PNGs"""
-    return sorted({n for s in sources() for n in ([f"STR3001@{k}" for k in SHEETS] if s == "STR3001" else [s])}
-                  - PREVIEWS - {"MET"})
+    names = {s: [f"{s}@{k}" for k in SHEETS[fid_of(s)][1]] if s[:3] == "STR" and fid_of(s) in SHEETS else [s] for s in sources() if s != "MET"}
+    return sorted({n for v in names.values() for n in v} - PREVIEWS | {"BD@600t"})  # t: the numbers and 信頼 before the plates
 
 
 def sources():
@@ -163,28 +165,29 @@ def pieces(source, files, bd):
             return 8, [Piece("BG", None, (n - 1) * SLOT, 256, 256)]
         n -= (n - 85) % 3
         if n in (106, 109):
-            return 8, [Piece("BG", None, (n - 1) * SLOT, 256, 240)]
+            return 8, [Piece("BG", None, (n - 1) * SLOT, 256, 240), Piece("BG", None, n * SLOT, 64, 240, 256)]
         # the last slot holds rows of 64 pixels, or the left half of rows of 128
         half = any(original()[1][(n + 1) * SLOT + 0x7800:(n + 2) * SLOT])
         return 15, [Piece("BG", None, (n - 1 + i) * SLOT, 128, 240) for i in (0, 1)] + [
             Piece("BG", None, (n + 1) * SLOT, 64, 240, 128 if half else 0)]
     if name == "BD":
-        p = int(at, 16)
+        p = int(at.rstrip("t"), 16)
+        if at.endswith("t"):
+            return 8, [Piece("BD", p, 0, 170, 134)]
         start, rows = (22816, 266) if p == 0x600 else (90112, 120)
         return 8, [Piece("BD", p, start, BD_LABELS, rows)]
-    if name == "STR3001":
-        return 8, [Piece(3001, 0, start, w, rows) for start, w, rows in SHEETS[at]]
     fid = fid_of(source)
     b = files[fid]
+    if fid in SHEETS:
+        depth, sheets = SHEETS[fid]
+        return depth, [Piece(fid, 0 if b[:3] == b"FEY" else None, start, w, rows) for start, w, rows in sheets[at]]
     if 4000 <= fid < 5000 or fid == 5001:
         return 15, [Piece(fid + i, None, 0, w, 240) for i, w in enumerate((128, 128, 64))]
     if fid == 5004:
         rows = min(len(files[fid + i]) // 2 // w for i, w in enumerate((128, 104)))
         return 15, [Piece(fid + i, None, 0, w, rows) for i, w in enumerate((128, 104))]
-    if fid == 8000:
-        return 4, [Piece(fid, None, 32, 256, (len(b) - 32) // 128)]
-    if fid == 6001:
-        return 8, [Piece(fid, None, 0, 256, 300)]
+    if 6001 <= fid <= 6036:
+        return 8, [Piece(fid, None, 0, 256, 240), Piece(fid, None, 256 * 240, 64, 240)]
     if not at and fid < 1000:
         for p, d in gfxdump.blocks(b):
             if len(d) == 264 * 50 * 2:
@@ -217,10 +220,13 @@ def palette(source, files, bd):
         b, fid = files[fid_of(source)], fid_of(source)
         off = next(q for q in sorted((q for q, _ in gfxdump.blocks(b) if q <= int(at, 16)), reverse=True)
                    if gfxdump.looks_like_palette(b[max(0, q - 512):q])) - 512
-    elif source == "STR6001":
-        fid, off = 6000, 0
-    elif source != "STR9999":
-        off = {"STR6999": 512, "STR2002": 0x2200, "STR2003": 0x2400, "STR2005": 0x2400}.get(name, 0)
+    elif re.match(r"STR60\d\d$", source):          # the guests' stills 6034-6036 come after the cast's, before the staff's
+        n = fid_of(source)
+        fid, off = 6000, (n - 6001 if n < 6011 else n - 6024 if n > 6033 else n - 5998) * 512
+    elif name == "STR6999":      # after those of 6001-6036
+        fid, off = 6000, (36 + [p for p, _ in gfxdump.blocks(files[6999])].index(int(at, 16))) * 512
+    else:
+        off = {"STR2002": 0x2200, "STR2003": 0x2400, "STR2005": 0x2400}.get(name, 0)
         if name == "STR2000" and at != "e100":
             off = 0x2600 if at == "4193d" else 0x1E00
     return None if off is None else files[fid][off:off + 512]
@@ -246,7 +252,8 @@ def pixels(piece, depth, files, bg, bd):
     if depth == 4:
         v = np.frombuffer(data, np.uint8, piece.rows * piece.width // 2, piece.start)
         return np.stack([v & 15, v >> 4], 1).reshape(piece.rows, piece.width)
-    return np.frombuffer(data, np.uint8, piece.rows * piece.width, piece.start).reshape(piece.rows, piece.width)
+    stride = piece.stride or piece.width
+    return np.frombuffer(data, np.uint8, piece.rows * stride, piece.start).reshape(piece.rows, stride)[:, :piece.width]
 
 
 @lru_cache(1)
@@ -283,7 +290,8 @@ def from_rgb(pic, rgb):
     want = rgb[changed].astype(int)
     if pic.depth == 15:
         r, g, b = ((want + 4) * 31 // 255).clip(0, 31).T
-        new[changed] = (r | g << 5 | b << 10) | 0x8000 & int(np.median(pic.img)) | (r | g | b == 0) * 0x8000
+        black = 0 if (pic.img == 0).sum() > (pic.img == 0x8000).sum() else 0x8000  # 0 is see-through
+        new[changed] = (r | g << 5 | b << 10) | 0x8000 & int(np.median(pic.img)) | (r | g | b == 0) * black
         return new
     pal = (gfxdump.GREY if pic.pal is None else pic.pal).astype(int)
     used = np.unique(pic.img)                    # only indexes the picture uses already: others may be animated or unset
@@ -295,9 +303,9 @@ def from_rgb(pic, rgb):
 
 
 def english(files, bg, bd):
-    """({changed file id: bytes}, BG.D, B.D) with every picture of gfx/en/ in place of the Japanese one"""
+    """({changed file id: bytes}, BG.D, B.D) with every picture of work/gfx/en/ in place of the Japanese one"""
     out, bg = {}, bytearray(bg)
-    for path in sorted((discdata.ROOT / "gfx/en").glob("*.png")):
+    for path in sorted((discdata.ROOT / "work/gfx/en").glob("*.png")):
         pic = picture(path.stem)
         new = from_rgb(pic, np.asarray(Image.open(path).convert("RGB")))
         targets = [pic.pieces]
@@ -312,9 +320,10 @@ def english(files, bg, bd):
                     v = v[:, 0] | v[:, 1] << 4
                 raw = v.astype("<u2" if pic.depth == 15 else np.uint8).tobytes()
                 if p.stride:
+                    n = len(raw) // p.rows           # bytes a row
                     for y in range(p.rows):
-                        o = p.start + y * p.stride * 2
-                        bg[o:o + p.width * 2] = raw[y * p.width * 2:(y + 1) * p.width * 2]
+                        o = p.start + y * p.stride * n // p.width
+                        bg[o:o + n] = raw[y * n:(y + 1) * n]
                     continue
                 if p.file == "BG":
                     bg[p.start:p.start + len(raw)] = raw

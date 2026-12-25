@@ -8,7 +8,7 @@ STR4010_06	好きな科目 社会科	Best subject: social studies
 STR4010_07	苦手な科目 図工	Worst subject: arts and crafts
 STR4010_08	尊敬する人 パパ	Looks up to: Dad
 STR4010_09	趣味 昔のドラマを見ること	Hobby: watching old TV dramas
-STR4010_10	将来のゆめ 新聞記者	Dream: newspaper reporter
+STR4010_10	将来のゆめ 新聞記者	Dream: journalist
 STR4020_01	佐山捺紀	Natsuki Sayama
 STR4020_02	10才	Age 10
 STR4020_03	4月27日生まれ おうし座 A型	Born April 27, Taurus, type A
@@ -28,12 +28,12 @@ STR4030_06	好きな科目 国語	Best subject: Japanese
 STR4030_07	苦手な科目 いっぱい…	Worst subject: lots of them...
 STR4030_08	尊敬する人 高杜くるみさん…	Looks up to: Kurumi Takamori-san...
 STR4030_09	趣味 おひる寝	Hobby: naps
-STR4030_10	将来のゆめ 素敵なおよめさん	Dream: a lovely bride
+STR4030_10	将来のゆめ 素敵なおよめさん	Dream: being a lovely bride
 STR4040_01	南百合麗子	Reiko Minamiyuri
 STR4040_02	10才	Age 10
 STR4040_03	12月31日生まれ 山羊座 AB型	Born December 31, Capricorn, type AB
 STR4040_04	好きなたべもの アップルパイ	Likes: apple pie
-STR4040_05	嫌いなたべもの ありませんわ	Dislikes: I have none
+STR4040_05	嫌いなたべもの ありませんわ	Dislikes: none, I assure you
 STR4040_06	好きな科目 理科、家庭科	Best: science, home economics
 STR4040_07	苦手な科目 体育	Worst subject: P.E.
 STR4040_08	尊敬する人 キューリー婦人	Looks up to: Madame Curie
@@ -77,7 +77,7 @@ STR4080_07	ブリザードショット	Blizzard Shot
 STR4080_08	武器 サーベルガン	Weapon: Saber Gun
 STR4090_01	メタモルイエロー	Metamor Yellow
 STR4090_02	18才	Age 18
-STR4090_03	モチーフ バニーガール	Motif: bunny girl
+STR4090_03	モチーフ バニーガール	Motif: bunny
 STR4090_04	初戦の敵 魔法少女ミミ	First foe: Magical Girl Mimi
 STR4090_05	必殺技 ハイヒールキック	Moves: High Heel Kick
 STR4090_06	ハーフムーン	Half Moon
@@ -137,8 +137,8 @@ STR4150_05	好きな科目 理科	Best subject: science
 STR4150_06	苦手な科目 図工	Worst subject: arts and crafts
 STR4150_07	特技 魔法少女の物まね	Skill: magical girl impressions
 STR4150_08	趣味 マイナーゲーム収集	Hobby: collecting obscure games
-STR4150_09	（注）人格は操作されているため	(Note) Her mind is controlled, so
-STR4150_10	エリカ姫としての記憶は無い	she has no memory as Princess Erika
+STR4150_09	（注）人格は操作されているため	(Note) Mind-controlled, so she has
+STR4150_10	エリカ姫としての記憶は無い	no memory of being Princess Erika
 STR4160_01	エリカ姫	Princess Erika
 STR4160_02	18才	Age 18
 STR4160_03	エリカ・フォン・レーベンバウアー	Erika von Lebenbauer
@@ -168,21 +168,21 @@ STR4180_06	在位 42年7カ月16日	Reign: 42 years, 7 months, 16 days
 STR4180_07	好きな食べ物 アドニス焼き	Likes: Adonis-yaki
 STR4180_08	嫌いな食べ物 革命どんぶり	Dislikes: Revolution Rice Bowl
 STR4180_09	特技 料理	Skill: cooking
-STR4180_10	趣味 乗馬、子供と遊ぶ	Hobby: riding, playing with children
+STR4180_10	趣味 乗馬、子供と遊ぶ	Hobby: horses, playing with kids
 STR4190_01	シャロン	Sharon
 STR4190_02	28才	Age 28
 STR4190_03	誕生日 10月29日 蠍座	Born October 29, Scorpio
 STR4190_04	好きな物 柿の種（地球産）	Likes: rice crackers (from Earth)
-STR4190_05	苦手な物 月末のシャトナー	Dislikes: Shatner at month's end
+STR4190_05	苦手な物 月末のシャトナー	Can't handle: Shatner at month's end
 STR4190_06	特技 料理、科学捜査	Skill: cooking, forensic science
 STR4190_07	趣味 推理小説執筆	Hobby: writing mystery novels,
 STR4190_08	ショッピング	shopping
 STR4190_09	交友関係 極めて広い	Social circle: extremely wide
-STR4190_10	信条 理解と熟慮	Creed: understanding and thought
+STR4190_10	信条 理解と熟慮	Creed: understanding and reflection
 STR4200_01	シャロン（戦闘服）	Sharon (Battle Suit)
 STR4200_02	28才	Age 28
-STR4200_03	階級 連邦外宇宙捜査官	Rank: Federation Space Agent
-STR4200_04	連邦四星勲章受賞	Awarded the Federation Four Stars
+STR4200_03	階級 連邦外宇宙捜査官	Rank: Federation Deep Space Agent
+STR4200_04	連邦四星勲章受賞	Won the Federation Four-Star Medal
 STR4200_05	部下 8名	Staff: 8
 STR4200_06	星印の意味 イチコロよ	The stars mean: one hit, you're out
 STR4200_07	カラード特性 ライトパープル	Color trait: light purple

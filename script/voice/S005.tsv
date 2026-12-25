@@ -74,7 +74,7 @@ id	start	end	who	ja	en
 5008_02	7.90	9.82	Commander	そ、そこまで言ってないぞ！	I-I didn't go that far!
 5008_03	10.04	12.28	Reiko	まあまあ、かわいそうに。	There, there. You poor thing.
 5008_04	12.86	16.62	Reiko	長官！新条さんがそんなことするわけありませんわ！	Commander! Shinjo-san would never do such a thing!
-5008_05	17.06	19.22	Commander	だから疑ったことは謝る！	I said I'm sorry I doubted her!
+5008_05	17.06	19.22	Commander	だから疑ったことは謝る！	Look, I'm sorry I doubted her!
 5008_06	19.80	22.34	Commander	俺はただ、刑事としての職務をな……。	I was merely doing my duty as an officer of the law...
 5008_07	25.92	28.02	Commander	でな、とにかくだ。	Now then, in any case...
 5008_08	28.46	33.04	Commander	レッド特性の残留反応があったのは事実だ。	It is a fact that there were residual traces of the Red trait.
@@ -126,7 +126,7 @@ id	start	end	who	ja	en
 5013_08	17.10	19.02	Natsuki	理解に苦しむ事態だな。	It's a hard one to make sense of.
 5013_09	19.60	20.46	Moeko	そうだよね。	Y-Yeah, it is.
 5013_10	21.28	25.04	Moeko	レッド特性を持った人が、他にいるなんて。	I mean... somebody else out there has the Red trait...
-5014_01	0.00	1.71	Sakie	にしても疑うなんてひどい！	Even so, suspecting me is mean!
+5014_01	0.00	1.71	Sakie	にしても疑うなんてひどい！	Even so, it's mean to suspect me!
 5014_02	1.71	2.61	Commander	まあ、待て。	Now, wait.
 5014_03	3.39	8.61	Commander	俺も宇宙刑事という職務上、ありうる可能性は全て調査せねばならんのだ。	As a Space Sheriff, it's my duty to investigate every possibility there is.
 5014_04	8.61	10.27	Sakie	私が放火するわけないでしょ！	Like I'd ever commit arson!
@@ -152,14 +152,14 @@ id	start	end	who	ja	en
 5017_02	3.13	3.85	Sakie	あ、あれって……。	I-Is that...?
 5017_03	5.67	7.37	Sakie	私はメタモルレッド！	I am Metamor Red!
 5017_04	8.22	11.44	Sakie	貴様たちは赤い悪魔と呼んでるらしいな。	I hear you people call me the Red Devil.
-5017_05	12.08	16.04	Sakie	何がなんだか……わからない！わかってたまるかよ！	What's going on...? I don't get it! How could I get it!?
-5017_06	16.98	19.56	Sakie	貴様が理解できることはただ一つ。	There is only one thing you need to understand.
+5017_05	12.08	16.04	Sakie	何がなんだか……わからない！わかってたまるかよ！	- What's going on...? I don't get it!\n- As if you could!
+5017_06	16.98	19.56	Sakie	貴様が理解できることはただ一つ。	There is only one thing you can understand.
 5017_07	20.24	23.08	Sakie	この私に倒されるということだけだ！	That you are about to be struck down by me!
 5017_08	23.92	25.86	Sakie	メタモルレッドは二人もいらん！	There's no need for two Metamor Reds!
 5018_01	0.00	0.46	Sakie	なんなの？	What is she?
 5018_02	1.40	2.96	Sakie	見た目はあたしにそっくり……。	She looks exactly like me...
 5018_03	3.40	6.20	Sakie	けど……怖い……。	But... she's scary...
-5018_04	6.98	7.94	Sakie	だから怖いの。	That's why she's scary.
+5018_04	6.98	7.94	Sakie	だから怖いの。	That's what's so scary.
 5018_05	8.53	10.03	Sakie	怯えているのか？ははははは！	Are you frightened? Hahahahaha!
 5018_06	11.85	13.67	Sakie	そりゃそうだろうね。	Well, of course you are.
 5018_07	14.51	16.59	Sakie	でも私は貴様の本性。	But I am your true self.
@@ -170,7 +170,7 @@ id	start	end	who	ja	en
 5018_12	26.68	29.72	Kurumi	あいつ、動揺させるのが作戦だよ。	She's trying to rattle you. That's her plan.
 5018_13	30.10	31.28	Sakie	あたしの本性……？	My true self...?
 5018_14	32.02	33.50	Sakie	あいつは、私……？	She's... me...?
-5018_15	34.35	37.38	Sakie	あははははは！悩め悩め！	Ahahahaha! Agonize! Agonize!
+5018_15	34.35	37.38	Sakie	あははははは！悩め悩め！	Ahahahaha! Go on, agonize over it!
 5018_16	38.22	41.84	Sakie	でもねえ、私の目的はただ一つ。	But you see, I have only one goal.
 5018_17	42.76	45.10	Sakie	邪魔な貴様を消すことだ！	To erase you, you nuisance!
 5018_18	45.82	48.52	Sakie	なんで私が、二人いるの？	Why are there two of me?
@@ -188,8 +188,8 @@ id	start	end	who	ja	en
 5024_04	7.93	9.41	Reiko	長官に調べてもらいましょう。	Let us have the Commander examine it.
 5024_05	9.71	10.07	Sakie	うん。	Yeah.
 5025_01	0.00	2.18	Sakie	ほんとに、私にそっくりだ。	She really does look just like me.
-5025_02	3.18	4.90	Sakie	メタモルレッドにしか見えない。	All I can see is Metamor Red.
-5025_03	6.18	8.75	Sakie	あっはっはっはっ！そうだろう？	Ahahahaha! Don't I, though?
+5025_02	3.18	4.90	Sakie	メタモルレッドにしか見えない。	She looks like Metamor Red.
+5025_03	6.18	8.75	Sakie	あっはっはっはっ！そうだろう？	Ahahahaha! Of course I do!
 5025_04	9.21	10.83	Sakie	しかし、そっくりなのではない！	But I do not just look like you!
 5025_05	12.21	14.59	Sakie	私はお前そのものなのだ！	I am you, through and through!
 5025_06	15.27	16.19	Sakie	声も一緒だ！	Even the voice is the same!
@@ -233,7 +233,7 @@ id	start	end	who	ja	en
 5028_08	23.90	27.12	Moeko	だけど、普通気づくよね。	But, um, you'd notice, normally.
 5028_09	28.04	30.54	Sakie	アドニスの仕業だったら、	If it's Adonis's doing,
 5028_10	31.12	32.20	Sakie	なんとも言えないな。	there's no telling.
-5028_11	33.58	36.64	Sakie	慎重ってよりは、弱気かな。	I'm not being careful so much as chicken, huh?
+5028_11	33.58	36.64	Sakie	慎重ってよりは、弱気かな。	More chicken than careful, I guess.
 5028_12	37.88	38.24	Natsuki	まあ……。	Well...
 5028_13	38.62	41.58	Natsuki	なんにしても、今は予測しかできないな。	Either way, all we can do now is guess.
 5028_14	42.74	45.76	Sakie	私、今日からママと一緒に寝ようかな。	Maybe I'll sleep with Mom from now on.
@@ -242,7 +242,7 @@ id	start	end	who	ja	en
 5028_17	55.17	56.13	Natsuki	ああ、	Ah...
 5028_18	56.13	56.69	Natsuki	ごめんごめん。	Sorry, sorry.
 5029_01	0.00	4.20	Sakie	なっ……なっ……私はメタモルレッド！	- Wha... Wha...?\n- I am Metamor Red!
-5029_02	4.72	5.90	Natsuki	メタモルレッドだって！？	Metamor Red, you say!?
+5029_02	4.72	5.90	Natsuki	メタモルレッドだって！？	She's Metamor Red!?
 5029_03	6.62	6.90	Sakie	そうだ！	That's right!
 5029_04	7.88	12.16	Sakie	新条咲慧よ！私は貴様の本性！	Sakie Shinjo! I am your true self!
 5029_05	12.80	16.12	Sakie	私の偽物？違う！	- You're a fake me?\n- Wrong!
@@ -316,7 +316,7 @@ id	start	end	who	ja	en
 5038_10	29.90	34.46	Commander	細胞複製剤とは、クローン人間を作り出すための薬品だ。	A cell replicator is a chemical used to create human clones.
 5038_11	34.76	36.20	Natsuki	クローン人間？	Human clones?
 5038_12	36.32	36.70	Commander	そうだ。	That's right.
-5038_13	37.22	40.58	Commander	細胞を元に全く同じ人間を複製する。	From a cell, it copies the very same human being.
+5038_13	37.22	40.58	Commander	細胞を元に全く同じ人間を複製する。	It makes an exact human copy from a cell.
 5038_14	41.80	44.46	Commander	この地球でも成功しつつある技術だが……。	Even here on Earth, the technology is close to success...
 5038_15	45.26	47.14	Commander	銀河連邦では禁止されている。	but the Galactic Federation forbids it.
 5038_16	47.70	48.78	Moeko	ど、どうしてですか？	Wh-Why is that?
@@ -326,7 +326,7 @@ id	start	end	who	ja	en
 5038_20	54.72	57.08	Commander	とにかく、君たちが遭遇したのは……。	In any case, what you encountered was...
 5038_21	57.50	58.70	Sakie	私のコピー……。	A copy of me...
 5038_22	59.34	60.06	Sakie	つまり、	So, she's...
-5038_23	61.00	62.58	Sakie	私と同じ人間……。	the same human as me...
+5038_23	61.00	62.58	Sakie	私と同じ人間……。	the same person as me...
 5038_24	63.24	64.14	Kurumi	不気味ねぇ。	That's so creepy.
 5038_25	65.28	69.78	Kurumi	大紋寺長官、禁止されてるんでしたら、一体誰が……。	Commander Daimonji, if it's forbidden, then who on earth...?
 5038_26	70.13	72.85	Commander	おそらく、グラムス王子だろう。	Most likely, Prince Grams.
@@ -345,9 +345,9 @@ id	start	end	who	ja	en
 5039_10	24.26	25.86	Kurumi	そういえばそうね……。	Now that you mention it...
 5039_11	27.30	30.46	Kurumi	あのニセレッド、どうして放火なんてしたのかしら？	That fake Red, why'd she go and commit arson, anyway?
 5039_12	31.00	33.98	Sakie	私の本性なんて……言ってたけど。	She said... she was my true self.
-5039_13	34.46	35.60	Natsuki	それは嘘だろうね。	That's surely a lie.
+5039_13	34.46	35.60	Natsuki	それは嘘だろうね。	That's a lie, I bet.
 5039_14	36.60	40.58	Natsuki	たぶん、ニセレッドはグラムスに操られていたんじゃないのかな？	I'd guess Grams was controlling the fake Red.
-5039_15	41.33	42.53	Commander	おそらくそうだろう。	That is most likely.
+5039_15	41.33	42.53	Commander	おそらくそうだろう。	Most likely, yes.
 5039_16	43.45	46.07	Commander	培養直後のクローンは意思を持っていない。	A freshly grown clone has no will of its own.
 5039_17	46.83	49.17	Commander	敵のマインドコントロールを受けたはずだ。	The enemy must have used mind control on her.
 5039_18	49.50	50.30	Sakie	やだなぁ。	I don't like it.
@@ -359,9 +359,9 @@ id	start	end	who	ja	en
 5040_03	6.65	9.05	Commander	そうなると、何かと厄介だからな。	That would be troublesome in many ways.
 5040_04	9.84	11.88	Commander	くれぐれも行動には注意するように。	So be very careful how you act.
 5040_05	12.20	12.60	Crowd	はい。	Yes, sir.
-5040_06	13.64	17.58	Kurumi	友恵、あんた落とし物多いんだから注意するんだよ！	Tomoe, you leave lost items all over the place, so watch it!
+5040_06	13.64	17.58	Kurumi	友恵、あんた落とし物多いんだから注意するんだよ！	Tomoe, it's always some lost item with you, so watch it!
 5040_07	17.96	19.40	Kurumi	クローンされちゃうよ？	You'll get yourself cloned!
-5040_08	20.12	21.16	Moeko	グラムスが……。	Grams did...
+5040_08	20.12	21.16	Moeko	グラムスが……。	Grams...
 5040_09	21.76	22.12	Kurumi	え？	Huh?
 5040_10	23.38	26.20	Kurumi	友恵、あんたくるみの話聞いてんの？	Tomoe, are you even listening to Kurumi?
 5040_11	26.83	27.85	Moeko	え、あ、うん！	Huh? Oh, yeah!
@@ -397,7 +397,7 @@ id	start	end	who	ja	en
 5043_11	28.28	30.56	Commander	クローンといっても肉体的な部分だけだ。	A clone copies only the physical part.
 5043_12	31.18	33.68	Commander	精神的には白紙の状態と言える。	Mentally, it's a blank slate.
 5043_13	33.74	39.60	Commander	つまり、喋り方や仕草、態度や性格まではコピーできんのだ。	In other words, speech, gestures, attitude and personality cannot be copied.
-5043_14	39.82	43.78	Reiko	つまり、高度な作戦は立てられないってことですね。	In other words, they cannot form advanced battle plans.
+5043_14	39.82	43.78	Reiko	つまり、高度な作戦は立てられないってことですね。	Then they cannot form advanced battle plans.
 5043_15	44.04	44.70	Commander	その通りだ。	Exactly.
 5044_01	0.00	1.37	Sakie	敵も大変なんだね。	The enemy's got it rough, too.
 5044_02	1.83	2.45	Reiko	どうして？	Why do you say that?
@@ -458,7 +458,7 @@ id	start	end	who	ja	en
 5049_12	30.23	32.19	Kurumi	ご、ごめん。	S-Sorry.
 5049_13	33.29	36.13	Sakie	もえ子…何があったの？	Moeko... what happened to you?
 5049_14	36.65	42.15	Sakie	まさかクローンに…それとも…変なテレビでも見たの？	Don't tell me you're a clone... Or... did you watch something weird on TV?
-5050_01	0.00	2.06	Sakie	もえ子、君らしくないよ。	Moeko, this isn't like you.
+5050_01	0.00	2.06	Sakie	もえ子、君らしくないよ。	Moeko-kun, this isn't like you.
 5050_02	3.06	5.06	Sakie	昨日、変なテレビでも見たの？	Watch something weird on TV yesterday?
 5050_03	5.56	10.52	Reiko	あ、そういえば、昨日は「ドミノ倒し」っていう不良ドラマをやってましたわね。	Oh, that reminds me. That delinquent drama "Falling Dominoes" was on yesterday.
 5050_04	10.64	14.04	Kurumi	ああ、それなら第3話に、くるみもゲスト出演したよ。	Oh, that one! Kurumi was a guest star in episode 3.
@@ -498,15 +498,15 @@ id	start	end	who	ja	en
 5054_02	3.87	5.65	Moeko	そうかい？ありがとな。	Yeah? Thanks.
 5054_03	6.03	9.23	Sakie	なんかこう、テレビに出てくる不良少女みたいだね。	You're kind of like one of those bad girls on TV.
 5054_04	9.91	12.11	Moeko	こんなもえ子は嫌いかい？	Don'tcha like Moeko this way?
-5054_05	12.53	14.55	Sakie	ううん、かっこいいじゃん。	No, I think it's cool.
+5054_05	12.53	14.55	Sakie	ううん、かっこいいじゃん。	Sure I do. I think it's cool.
 5054_06	14.99	18.45	Sakie	でも、私は昨日までのもえ子も好きだな。	But I like the Moeko from before, too.
 5055_01	0.04	4.12	Moeko	あたしゃ嫌いだよ。あんないじけて、めそめそした女は。	Well, I hate her. That sulky, sniveling little wimp.
-5055_02	5.14	8.76	Moeko	日和見主義で、人の顔色ばっかりうかがってて…。	Sittin' on the fence, always checkin' everyone's faces...
+5055_02	5.14	8.76	Moeko	日和見主義で、人の顔色ばっかりうかがってて…。	Sittin' on the fence, always worryin' what folks think...
 5055_03	9.66	12.66	Moeko	言いたいことも言えずに、ウジウジとしたダメ人間。	Never sayin' what she wants. A mopey, hopeless case.
 5055_04	12.88	14.56	Kurumi	よくわかってんじゃん。	You know yourself pretty well.
 5055_05	15.48	17.50	Moeko	だから、もえ子は生まれ変わったのさ。	That's why Moeko's been reborn, see.
 5055_06	18.33	20.39	Moeko	今までのあたしは海に捨ててきた。	I dumped the old me in the sea.
-5055_07	20.97	23.53	Moeko	今日から、ニューもえ子様の誕生さ。	From today, it's the birth of the great New Moeko!
+5055_07	20.97	23.53	Moeko	今日から、ニューもえ子様の誕生さ。	Startin' today, the great New Moeko is born!
 5055_08	24.20	27.15	Sakie	はははは、ニューもえ子だって。	Hahahaha! "The New Moeko," she says.
 5055_09	27.83	29.13	Sakie	旅館の名前みたい。	Sounds like a motel.
 5055_10	29.41	31.05	Kurumi	それも一昔前のね。	Yeah, a run-down old one.
@@ -575,8 +575,8 @@ id	start	end	who	ja	en
 5061_27	68.45	71.07	Moeko	貴様たちが知っているダメ人間とは違う！	I'm not the hopeless case you all know!
 5061_28	71.67	72.03	Moeko	違う！	I'm not!
 5062_01	1.24	4.78	Reiko	新条さん、もえ子さんを救出しましたわ！	Shinjo-san, we have rescued Moeko-san!
-5062_02	5.92	7.24	Sakie	そう！さあ、偽物。	Great! All right, faker.
-5062_03	8.00	9.66	Sakie	これで言い訳できないね！	No more excuses now!
+5062_02	5.92	7.24	Sakie	そう！さあ、偽物。	Great! Now, you fake.
+5062_03	8.00	9.66	Sakie	これで言い訳できないね！	You're out of excuses!
 5062_04	10.18	10.88	Moeko	くそっ！	Dammit!
 5063_01	0.00	2.44	Moeko	成長！イエローメタモル！	Grow! Yellow Metamor!
 5064_01	0.00	1.54	Moeko	はっはっはっはっはっ！	Hahahahaha!
@@ -633,7 +633,7 @@ id	start	end	who	ja	en
 5070_12	32.19	35.03	Moeko	ど、どうしてクローンをあんな性格にしたの？	Wh-Why did you give the clone that personality?
 5070_13	35.33	36.79	Moeko	すぐにバレちゃうよ。	They'll find out right away.
 5070_14	37.77	39.59	Grams	私を心配しているのか？	Are you worried about me?
-5070_15	40.13	41.63	Moeko	そんなつもりはないよ。	I-I don't mean it like that.
+5070_15	40.13	41.63	Moeko	そんなつもりはないよ。	N-No, it's nothing like that.
 5070_16	43.23	50.41	Grams	クローンの戦闘力を高めるには、細胞の強化だけではなく、人格も凶暴でなくてはいかん。	To raise a clone's fighting power, enhancing the cells is not enough. The personality must be ferocious, too.
 5070_17	51.46	54.98	Grams	要はお前のクローンがメタモルVたちに勝てばよいのだ。	All that matters is that your clone defeats Metamor V.
 5070_18	55.76	58.12	Grams	学校に通わせたのは余興に過ぎん。	Sending her to school was a mere diversion.
@@ -673,7 +673,7 @@ id	start	end	who	ja	en
 5076_01	0.00	1.36	Sakie	グラムスと何をしてたの？	What were you doing with Grams?
 5076_02	2.22	4.62	Moeko	昨日、捕まったんだ。	He, um, caught me yesterday.
 5076_03	5.54	7.92	Moeko	あいつはもえ子のクローンを作って…。	He made a clone of Moeko, and...
-5076_04	8.36	11.22	Sakie	捕まった割には、縛られてもいないんだね。	For a prisoner, you're not even tied up.
+5076_04	8.36	11.22	Sakie	捕まった割には、縛られてもいないんだね。	Some prisoner. You're not even tied up.
 5076_05	11.48	14.46	Moeko	あいつ、逃げるんなら好きにしろって。	He said I could run away if I wanted.
 5076_06	15.23	22.53	Moeko	だけど、だったら長官にこの場所知らせた方がいいと思って、サテライトサーチャーにコールを送ってたの。	But then I thought I should tell the Commander about this place, so I was sending calls to the Satellite Searcher.
 5076_07	23.74	25.70	Sakie	なんか納得いかないな。	Something doesn't add up.
@@ -742,9 +742,9 @@ id	start	end	who	ja	en
 5091_01	0.00	1.79	Commander	さあ、メタモルVよ。	Now, Metamor V!
 5091_02	2.35	3.93	Commander	作戦を立てるのだ。	Form your battle plan!
 5091_03	4.39	4.69	Crowd	はい！	Yes, sir!
-5092_01	1.07	3.13	Moeko	最強のウサギはどっちか、(?)	So, who's the strongest bunny?
-5092_02	3.47	5.59	Moeko	白黒はっきりつけましょうか！	Let's settle it in black and white!
-5092_03	6.17	8.51	Moeko	望むところだ！行くぞ！	Just what I wanted! Here I come!
+5092_01	1.07	3.13	Moeko	最強のウサギはどっちか、(?)	So, which bunny is stronger?
+5092_02	3.47	5.59	Moeko	白黒はっきりつけましょうか！	Let's settle this once and for all!
+5092_03	6.17	8.51	Moeko	望むところだ！行くぞ！	Bring it on! Here I come!
 5093_01	0.00	2.07	Commander	クローンは憎悪の塊だった。	The clone was a mass of hatred.
 5093_02	3.17	7.27	Commander	カラードジェネシスを喰らえば、消滅してしまうのも当然。	Hit by Color Genesis, it could only vanish.
 5093_03	8.07	12.29	Commander	さあ、グラムスよ、お前に手駒はないぞ。	Now, Grams, you have no pawns left.
@@ -767,7 +767,7 @@ id	start	end	who	ja	en
 5096_05	16.15	17.19	King	バカめ！	Fool!
 5096_06	18.25	24.01	King	このアドニス皇帝が、下賤の者に両手を預けるわけがなかろう。	As if I, Emperor Adonis, would hold out my wrists to lowborn scum!
 5096_07	24.89	29.25	King	次は、余が直々に相手をしてやる。	Next time, I shall face you in person.
-5096_08	29.53	30.83	Commander	望むところだ。	Just what I wanted.
+5096_08	29.53	30.83	Commander	望むところだ。	I welcome the challenge!
 5097_01	0.00	2.04	Sakie	今度はアドニスが相手。	So Adonis is next.
 5098_01	0.00	3.31	Commander	さて諸君、今回の戦いも大成功だった。	Well, everyone, this battle was another great success.
 5098_02	3.95	6.39	Commander	次はいよいよアドニスとの決戦だ。	Next, at last, is the final battle with Adonis.
@@ -802,8 +802,8 @@ id	start	end	who	ja	en
 5103_01	0.01	2.91	Sakie	さあ、残る敵はあと一人！	All right, just one enemy left!
 5103_02	3.81	6.57	Sakie	最後まで力を合わせて頑張ろう！	Let's all do our best together to the end!
 5103_03	6.99	7.31	Crowd	はい！	Yeah!
-5103_04	8.91	10.57	Sakie	これで戦いが終わる。	With this, the fighting will be over.
-5103_05	12.05	13.99	Sakie	アドニス帝国との戦いも。	And our fight with the Adonis Empire, too.
+5103_04	8.91	10.57	Sakie	これで戦いが終わる。	This will end the fighting.
+5103_05	12.05	13.99	Sakie	アドニス帝国との戦いも。	Our fight with the Adonis Empire, too.
 5500_01	0.00	0.90	Sakie	ジングルベール！	Jingle bells!
 5500_02	0.92	1.82	Sakie	ジングルベール！	Jingle bells!
 5500_03	2.00	2.76	Sakie	しまったじゃ(?)	Bells ringing!

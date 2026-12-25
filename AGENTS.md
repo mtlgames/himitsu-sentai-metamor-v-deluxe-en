@@ -11,7 +11,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - States:   `python -X utf8 tools/debug/regen.py [--resume]` (all scenes of both discs + edited saves, ~6 min; states in `work/states/d1|d2`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
-- Fresh clone: `git config core.hooksPath tools/hooks`; then `fetch_emu.py` (skill `scripts/`) for `pcsx`, `psx-bios`, `mkpsxiso`, `xdelta3`, `armips`; copy `tools/emu-config/pcsx.json` into `tools/pcsx/`.
+- Fresh clone: `git config core.hooksPath tools/hooks`; then `fetch_emu.py` (skill `scripts/`) for `pcsx`, `psx-bios`, `mkpsxiso`, `xdelta3`, `armips`; copy `tools/emu-config/pcsx.json` into `tools/pcsx/`; unzip jPSXdec 2.0 (https://github.com/m35/jpsxdec/releases, needs Java) so that `tools/jpsxdec/jpsxdec_v2.0/jpsxdec.jar` exists.
 
 ## Paths
 - Original discs: `rom/Himitsu Sentai Metamor V Deluxe (Japan) (Disc 1|2).bin/.cue` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked files: `work/disc1/tree`, `work/disc2/tree` (made by the build; keep pristine).

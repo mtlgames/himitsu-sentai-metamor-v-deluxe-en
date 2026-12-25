@@ -25,13 +25,13 @@ STR2002_17	セーブ	Save
 STR2002_18	演奏中♪	Playing ♪
 STR2002_19	準備中	Loading
 STR2002_20	停止中	Stopped
-STR2002_21	ﾍﾟｰｼﾞ	
-STR2003_01	第一二三四五六話	Episode 123456
+STR2002_21	ﾍﾟｰｼﾞ	Page
+STR2003_01	第一二三四五六話	Ep. 123456
 STR2003_02	特別篇	Special
 STR2003_03	未使用	Unused
-STR2003_04	ｼｰﾝ	
-STR2003_05	ｾｰﾌﾞ	
-STR2003_06	ﾍﾟｰｼﾞ	
+STR2003_04	ｼｰﾝ	Scene
+STR2003_05	ｾｰﾌﾞ	Saves
+STR2003_06	ﾍﾟｰｼﾞ	Page
 STR2003_07	はい	Yes
 STR2003_08	いいえ	No
 STR2003_09	データが正しくありません	The data is not valid
@@ -52,7 +52,7 @@ STR2003_23	ロードしました。	Loaded.
 STR2003_24	セーブしますか？	Save?
 STR2003_25	上書きしますか？	Overwrite?
 STR2003_26	ロードするファイルを選んで下さい。	Choose a file to load.
-STR2003_27	セーブするファイルを選んで下さい。	Choose a file to save.
+STR2003_27	セーブするファイルを選んで下さい。	Choose a file to save to.
 STR2003_28	セーブ中	Saving
 STR2005_01	メモリーカードが	The memory card
 STR2005_02	初期化されていません。	is not formatted.
@@ -67,7 +67,7 @@ STR3010_03	転校生	Transfer Student
 STR3010_04	緊張	Tension
 STR3010_05	トラブルメーカー	Troublemaker
 STR3010_06	保健室 ★	Infirmary *
-STR3010_07	戸惑いの放課後	Bewildered After School
+STR3010_07	戸惑いの放課後	Confusion After School
 STR3010_08	黒の令嬢	The Lady in Black
 STR3010_09	不審 1	Suspicion 1
 STR3010_10	不審 2	Suspicion 2
@@ -82,13 +82,13 @@ STR3011_06	ナイスな作戦たてちゃお！★	Let's Make a Nice Plan! *
 STR3011_07	対峙 ★	Face to Face *
 STR3011_08	アドニス皇帝	Emperor Adonis
 STR3011_09	二代目メタモルレッド	The Second Metamor Red
-STR3011_10	主題歌アレンジ 1	Main Theme Arrange 1
-STR3011_11	主題歌アレンジ1-S ★	Main Theme Arrange 1-S *
-STR3011_12	主題歌アレンジ 2	Main Theme Arrange 2
-STR3012_01	主題歌アレンジ 3	Main Theme Arrange 3
-STR3012_02	主題歌アレンジ ED用 ★	Main Theme Arrange (Ending) *
-STR3012_03	副主題歌アレンジ	Second Theme Arrange
-STR3012_04	副主題歌アレンジ ED用 ★	Second Theme Arrange (Ending) *
+STR3011_10	主題歌アレンジ 1	Main Theme Arrangement 1
+STR3011_11	主題歌アレンジ1-S ★	Main Theme Arrangement 1-S *
+STR3011_12	主題歌アレンジ 2	Main Theme Arrangement 2
+STR3012_01	主題歌アレンジ 3	Main Theme Arrangement 3
+STR3012_02	主題歌アレンジ ED用 ★	Main Theme Arrangement (Ending) *
+STR3012_03	副主題歌アレンジ	Second Theme Arrangement
+STR3012_04	副主題歌アレンジ ED用 ★	Second Theme Arrangement (Ending) *
 STR3012_05	転校生 ED用 ★	Transfer Student (Ending) *
 STR3012_06	終りよければすべてよし★	All's Well That Ends Well *
 STR3012_07	メタモルVの使命	The Duty of Metamor V
@@ -139,5 +139,11 @@ STR8000_16	正しいメモリーカードを	Please insert a working memory card
 STR8000_17	ﾒﾓﾘｰｶｰﾄﾞ差込口1にさしてください。	in MEMORY CARD slot 1.
 STR8000_18	メモリーカードチェック中	Checking memory card
 STR8000_19	クリアーデータセーブ中	Saving clear data
+STR8000_20	メモリーカード初期化中	Formatting memory card
+STR8000_21	メモリーカードを初期化しました。	The memory card has been formatted.
+STR8000_22	初期化に失敗しました。	Formatting failed.
+STR8000_23	クリアーデータをセーブしますか？	Save the clear data?
+STR8000_24	はい	Yes
+STR8000_25	いいえ	No
 STR9999_01	メモリーカードチェック中	Checking memory card
 STR9999_02	ロード中	Loading

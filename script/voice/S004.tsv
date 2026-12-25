@@ -55,7 +55,7 @@ id	start	end	who	ja	en
 4006_13	34.45	34.85	Erika	ええ。	Same here.
 4007_01	0.40	1.56	Commander	高杜くん。	Takamori-kun.
 4007_02	1.56	3.96	Kurumi	あ、大紋寺長…先生。	Oh, Comman... Doctor Daimonji.
-4007_03	4.60	4.98	-	うん。(?)	Yeah.
+4007_03	4.60	4.98	-	うん。(?)	Mm.
 4007_04	5.46	8.36	Commander	みんなを保健室まで連れてきてくれないか。	Would you bring everyone to the infirmary?
 4007_05	8.86	10.18	Kurumi	はい、わかりました。	Yes, sir. Right away.
 4008_01	0.00	0.91	Sakie	ボンバイエ…	Bombaye...
@@ -92,8 +92,8 @@ id	start	end	who	ja	en
 4011_12	32.15	33.45	Commander	その逆だ。	Quite the opposite.
 4011_13	33.79	34.19	-	え？	Huh?
 4012_01	0.00	3.71	Commander	カラード特性とは、人それぞれで必ず持っている特性だ。	Every person, without exception, is born with a color trait.
-4012_02	4.57	7.09	Commander	しかし、その中でも限られた色でなければ、	But all save a limited few colors
-4012_03	7.49	10.81	Commander	メタモルVとしての成長作用に耐えきれん。	cannot withstand the growth process of Metamor V.
+4012_02	4.57	7.09	Commander	しかし、その中でも限られた色でなければ、	But only a limited few colors
+4012_03	7.49	10.81	Commander	メタモルVとしての成長作用に耐えきれん。	can withstand the growth process of Metamor V.
 4012_04	11.07	11.91	Kurumi	そうでしたね。	Oh, right.
 4012_05	12.73	15.75	Natsuki	前の戦いでも無理な増員をかけようとして…	In the last war, we tried to force in an extra member...
 4012_06	17.01	20.55	Moeko	た、たかしくん、おじいちゃんになっちゃったもんね。	T-Takashi-kun turned into an old man, didn't he?
@@ -133,7 +133,7 @@ id	start	end	who	ja	en
 4016_08	17.40	20.38	Commander	君と南百合くんと、あと一人、	You, Minamiyuri-kun, and one more.
 4016_09	21.04	25.32	Commander	誰か適当なメンバーの三人で作戦行動をとってくれたまえ。	Pick a suitable member and carry out the operation as a team of three.
 4016_10	25.52	25.88	Sakie	はい。	Yes, sir.
-4017_01	0.00	4.08	Sakie	もえ子、放課後になったら、麗子と三人でやろ？	Moeko, after school, let's do it together, you, me and Reiko.
+4017_01	0.00	4.08	Sakie	もえ子、放課後になったら、麗子と三人でやろ？	Moeko, let's ask her after school. You, me and Reiko.
 4017_02	4.70	5.00	Moeko	うん！	Okay!
 4018_01	0.00	1.12	Sakie	くるみ、手伝って。	Kurumi, help me out.
 4018_02	1.64	3.70	Sakie	放課後に作戦開始よ。	The operation starts after school.
@@ -277,8 +277,8 @@ id	start	end	who	ja	en
 4031_06	19.34	20.08	Sakie	もえ子。	Moeko!
 4031_07	21.18	22.10	Moeko	ごめん。	Sorry.
 4031_08	23.16	26.10	Erika	まあいいや、あたしだったらそうだなー。	Oh, why not. If it were me, let's see...
-4031_09	27.56	31.00	Erika	悪い方の女幹部がいいな。かっこいいし。	I'd be the evil side's lady commander. They're cool.
-4031_10	31.63	32.93	Moeko	女幹部…	Lady commander...
+4031_09	27.56	31.00	Erika	悪い方の女幹部がいいな。かっこいいし。	I'd be the evil side's lady general. They're cool.
+4031_10	31.63	32.93	Moeko	女幹部…	Lady general...
 4031_11	33.19	33.67	Erika	うん。	Yep.
 4031_12	34.33	38.37	Erika	あ、あたしここから近道だから。じゃあね、明日学校でー。	Oh, this way's a shortcut for me. Bye, see you at school tomorrow!
 4031_13	38.83	39.69	Moeko	バイバイ。	Bye-bye.
@@ -287,7 +287,7 @@ id	start	end	who	ja	en
 4032_03	7.09	7.83	Sakie	麗子？	Reiko?
 4033_01	4.07	6.03	Sakie	くるみ、どうする？	Kurumi, what do we do?
 4033_02	6.61	9.81	Kurumi	いいアイディアがあるわ。新条、南百合。	I've got a good idea. Shinjo, Minamiyuri.
-4033_03	10.30	12.28	Kurumi	呼び出した後はくるみに任せて。	Once you call her out, leave the rest to Kurumi.
+4033_03	10.30	12.28	Kurumi	呼び出した後はくるみに任せて。	Once you get her to come, leave the rest to Kurumi.
 4033_04	13.24	14.02	Reiko	うん、わかりましたわ。	Yes, very well.
 4034_01	0.00	2.48	Kurumi	ねえボンバイエ。／なぁに、くるみちゃん？	- Hey, Bombaye.\n- What is it, Kurumi-chan?
 4034_02	3.04	5.24	Kurumi	くるみ、あんたが気に入ったの。	Kurumi has taken a liking to you.
@@ -303,10 +303,10 @@ id	start	end	who	ja	en
 4034_12	32.12	34.94	Kurumi	それでもくるみ、ボンバイエが気に入ったの。	Kurumi still likes you, Bombaye.
 4034_13	35.00	37.26	Kurumi	お友達になりましょう。	Let's be friends.
 4034_14	37.82	39.24	Kurumi	けど条件があるわ。	But on one condition.
-4034_15	39.68	42.58	Kurumi	くるみはあんたの、ボンバイエは私の、	Kurumi for you, and Bombaye for me:
-4034_16	42.62	45.86	Kurumi	お互いの望みを一つずつ言って、それに従うの。	we each name one wish, and the other has to do what it says.
+4034_15	39.68	42.58	Kurumi	くるみはあんたの、ボンバイエは私の、	Kurumi does yours, Bombaye does mine:
+4034_16	42.62	45.86	Kurumi	お互いの望みを一つずつ言って、それに従うの。	we each name one wish, and the other has to grant it.
 4035_01	0.00	2.40	Sakie	いいアイディアって、	So her good idea...
-4035_02	2.40	4.10	Reiko	こういうことだったんですね…	was this sort of thing, I see...
+4035_02	2.40	4.10	Reiko	こういうことだったんですね…	was something of this sort...
 4036_01	0.00	2.44	Kurumi	どう、ボンバイエ。いい条件でしょ？	Well, Bombaye? Not a bad deal, is it?
 4036_02	2.90	5.88	Kurumi	国民的女優が何でも言うこと聞くのよ。	The nation's favorite actress will do anything you say.
 4036_03	6.48	8.08	Kurumi	ただし、一つだけ。	But only one thing.
@@ -335,7 +335,7 @@ id	start	end	who	ja	en
 4039_03	3.47	6.95	Erika	咲慧ちゃんや麗子さんとなら友達になれそうだね。	I think I could be friends with you and Reiko-san, Sakie-chan.
 4039_04	7.27	7.67	Sakie	うん。	Yeah.
 4039_05	8.58	10.62	Erika	で、あたしに何か用があるんでしょ？	So, you want something from me, right?
-4039_06	10.92	13.94	Erika	友達とかじゃなくって、はっきり言ってよ！	And it's not being friends. Just say it!
+4039_06	10.92	13.94	Erika	友達とかじゃなくって、はっきり言ってよ！	Never mind the friends stuff. Just say it!
 4039_07	14.08	15.44	Erika	じゃないと気持ち悪いわ。	Otherwise it feels creepy.
 4040_01	0.00	0.88	Sakie	エリカちゃん…	Erika-chan...
 4040_02	2.16	6.52	Erika	あはははははは！おかしいの！	Ahahahaha! That's so funny!
@@ -433,7 +433,7 @@ id	start	end	who	ja	en
 4050_07	16.17	18.71	Erika	いないよ。あたし、一人っ子だよ。	Nope. I'm an only child.
 4050_08	19.37	22.29	Natsuki	日本で塾とか、習い事はやるつもり？	Will you go to cram school or take lessons in Japan?
 4050_09	22.47	23.11	Erika	ううん。	Uh-uh.
-4050_10	24.02	30.66	Erika	ブブンガは日本より勉強が進んでるし、習い事は…うーん、そうだな。	We're ahead of Japan in schoolwork in Bubunga, and as for lessons... hmm, let's see.
+4050_10	24.02	30.66	Erika	ブブンガは日本より勉強が進んでるし、習い事は…うーん、そうだな。	Schools in Bubunga are ahead of Japan's, and as for lessons... hmm, let's see.
 4050_11	31.50	34.84	Erika	やるかもしれないし、やらないかもしれないし。	Maybe I will, maybe I won't.
 4050_12	35.50	36.02	Natsuki	なるほど…	I see...
 4050_13	36.92	37.44	Natsuki	うん。	Right.
@@ -501,7 +501,7 @@ id	start	end	who	ja	en
 4056_17	45.09	48.91	Natsuki	普通だったら怒るか笑い飛ばすか、だな。	Normally, a person would get angry or laugh it off.
 4056_18	49.13	50.09	Erika	どっちがいい？	Which do you want?
 4056_19	50.57	50.91	Sakie	え？	Huh?
-4057_01	0.00	2.81	Erika	その通りよ！信じるわけないでしょ！	That's exactly right! Of course I don't believe it!
+4057_01	0.00	2.81	Erika	その通りよ！信じるわけないでしょ！	You got that right! No way I'd believe that!
 4057_02	3.93	5.21	Sakie	やっぱそうだよね。	Yeah, I figured.
 4057_03	6.17	8.73	Sakie	本物の宇宙人を見たら信じてくれる？	Would you believe us if you saw a real alien?
 4057_04	10.15	16.85	Erika	咲慧ちゃんとは友達になりたいけど、あたし、結構用心深いよ。	I'd like to be friends with you, Sakie-chan, but I'm a pretty cautious person.
@@ -563,7 +563,7 @@ id	start	end	who	ja	en
 4062_11	34.87	37.99	Reiko	わたくしって、いつも便利に使われるんですの。	People always find me so convenient to use.
 4062_12	38.61	41.55	Reiko	めんどくさいこととか、手間のかかることとか。	For the bothersome things, and the things that take effort.
 4062_13	42.85	46.51	Reiko	新条さんがリーダーになってからは、だいぶ楽してますけど。	It has been much easier since you became leader, Shinjo-san.
-4062_14	47.39	50.33	Sakie	くるみなんて、勝手ばっかり言ってるもんね。	Kurumi, for one, only ever says what suits her.
+4062_14	47.39	50.33	Sakie	くるみなんて、勝手ばっかり言ってるもんね。	Kurumi's always saying whatever she likes.
 4062_15	51.36	54.54	Reiko	でも、高杜さんの意見も正しい時がありますわ。	But there are times when Takamori-san is right.
 4062_16	54.96	56.86	Reiko	みんなが言いづらいことを言ったり…。	She says what the rest of us find hard to say...
 4062_17	58.12	59.08	Reiko	でも、そうですね。	But yes, I suppose...
@@ -578,7 +578,7 @@ id	start	end	who	ja	en
 4063_07	20.39	24.81	Reiko	悪い意味じゃなくって、ストレスを外に出すのがうまいなって思いますわ。	I do not mean it badly. I think you are good at letting your stress out.
 4063_08	25.19	26.99	Sakie	時々熱くなっちゃうもんね。	Well, I do get hot-headed sometimes.
 4063_09	27.86	30.28	Sakie	リーダーらしくないって反省してんだけど。	Not very leader-like, I know. I do feel bad about it.
-4063_10	30.46	31.78	Reiko	だからもつんですわ。	That is why you hold up.
+4063_10	30.46	31.78	Reiko	だからもつんですわ。	That is how you bear up.
 4063_11	32.44	37.02	Reiko	地球を守るリーダーなんて、普通でしたらすごいプレッシャーですもの。	Being the leader who protects Earth would normally be a tremendous pressure.
 4063_12	37.81	38.67	Sakie	ありがとう、麗子…って、	Thanks, Reiko... wait,
 4063_13	39.59	41.73	Sakie	ダメダメ。	no, no, no!
@@ -610,23 +610,23 @@ id	start	end	who	ja	en
 4066_03	7.95	11.47	Reiko	新条さんの時は、敵がいきなり襲ってきましたものね。	In your case, Shinjo-san, the enemy suddenly attacked.
 4066_04	11.89	13.85	Sakie	長官が呼び出したんでしょ？	The Commander called them here, right?
 4066_05	14.47	16.27	Sakie	ひどいことするよねー。	What a rotten thing to do!
-4066_06	17.43	20.65	Reiko	でも、おかげでわたくしたちは助かりましたわ。	But thanks to that, the rest of us were saved.
+4066_06	17.43	20.65	Reiko	でも、おかげでわたくしたちは助かりましたわ。	Still, it was a great help to the rest of us.
 4066_07	23.04	25.04	Sakie	みんなと相談してみるか。	Let's talk it over with everyone.
 4067_01	0.00	1.64	Sakie	麗子の気持ち、わかるな。	I know how you feel, Reiko.
 4067_02	2.72	7.10	Sakie	けど、麗子には麗子にしかできない仕事があるものね。	But there are jobs that only you can do, Reiko.
-4067_03	7.86	8.92	Reiko	そうなんですよね。	Yes, that is so.
+4067_03	7.86	8.92	Reiko	そうなんですよね。	Yes, I suppose there are.
 4067_04	9.82	15.50	Sakie	くるみや捺紀だって、自分に割り振られた仕事に満足してるとは限らないもん。	Kurumi and Natsuki aren't always happy with the jobs they're given either.
 4067_05	15.97	17.65	Sakie	麗子も我慢しないと。	You have to put up with it too, Reiko.
 4067_06	18.27	20.35	Reiko	健全とは言えませんけどね。	I would not call that healthy.
 4067_07	21.01	21.67	Sakie	そうだよね。	Yeah, you're right.
 4067_08	22.51	23.21	Reiko	でも…。	But...
-4067_09	23.90	24.90	Reiko	そうですわよね。	I suppose it is so.
+4067_09	23.90	24.90	Reiko	そうですわよね。	I suppose you are right.
 4067_10	25.76	30.94	Reiko	新条さんも、リーダーの重責を文句一つ言わずにこなしているんですものね。	You too bear the heavy duty of leader without a single complaint, Shinjo-san.
 4067_11	32.22	33.64	Reiko	わたくしも頑張らないと。	I must do my best as well.
 4067_12	34.12	38.00	Sakie	私はそこまで立派じゃないよ。文句もよく言うし。	I'm not that great. I complain plenty.
 4067_13	38.88	39.24	Sakie	けど、	It's just,
 4067_14	40.29	44.21	Sakie	誰かがやらなきゃ大変だからやってるだけだもん。	if nobody did it, we'd be in trouble. That's all.
-4067_15	44.21	47.57	Reiko	そう考えるとちょっと悲しいですわね。	It is a little sad when you think of it so.
+4067_15	44.21	47.57	Reiko	そう考えるとちょっと悲しいですわね。	It is a little sad, put that way.
 4067_16	47.57	47.75	Sakie	だよね。	Yeah, it is.
 4068_01	0.00	2.32	Reiko	エリカさんは仲間になってくれるでしょうか？	Will Erika-san become one of us, do you think?
 4068_02	3.10	3.88	Sakie	わかんない。	I don't know.
@@ -665,7 +665,7 @@ id	start	end	who	ja	en
 4073_01	0.00	1.44	Natsuki	な、なんなんだ？	Wh-What was that?
 4073_02	2.92	4.54	Sakie	麗子の作戦？	Is that Reiko's plan?
 4074_01	0.00	6.62	Sakie	えっと…昨日の状況をまとめると、結局エリカちゃんの勧誘は失敗。	Um... so to sum up yesterday, our recruiting of Erika-chan ended in failure.
-4074_02	7.00	9.62	Kurumi	大紋寺長官に何とかしてもらうしかないんじゃない？	Can't we just leave it to Commander Daimonji?
+4074_02	7.00	9.62	Kurumi	大紋寺長官に何とかしてもらうしかないんじゃない？	Guess it's up to Commander Daimonji now, huh?
 4074_03	10.12	13.84	Natsuki	うーん、でも長官のやり方は強引だからな…。	Hmm, but the Commander's methods are so heavy-handed...
 4074_04	14.12	15.12	Sakie	言えてる。	You can say that again.
 4074_05	16.50	18.64	Sakie	それで、失敗した後に、	So then, after we failed,
@@ -706,14 +706,14 @@ id	start	end	who	ja	en
 4076_09	30.09	35.89	Reiko	だからといって、向いていない人を無理やり仲間にするなんて、そんなこと反対ですわ。	But even so, I am against forcing someone unsuited to it to join us.
 4076_10	36.19	36.87	Sakie	麗子。	Reiko.
 4076_11	37.27	39.13	Reiko	今までずっと我慢していましたけど。	I have put up with it all this time, but...
-4076_12	39.90	42.08	Reiko	メタモルのことでわたくしを呼び出すの、	Calling me out on Metamor business...
+4076_12	39.90	42.08	Reiko	メタモルのことでわたくしを呼び出すの、	Summoning me on Metamor business...
 4076_13	42.44	43.86	Reiko	しばらくやめてちょうだい！	Kindly stop it for a while!
 4076_14	44.30	46.34	Sakie	どうしたのよ急に、麗子！	What's gotten into you, Reiko!?
 4076_15	47.30	48.80	Sakie	昨日なんかあったの？	Did something happen yesterday?
 4076_16	50.56	52.14	Reiko	ごめんなさい、わたくし…。	I am sorry, I...
 4076_17	53.62	55.64	Reiko	今日はお先に失礼しますね。	Please excuse me. I shall go home early today.
 4077_01	0.00	0.85	Sakie	おかしいなあ…。	That's strange...
-4077_02	2.03	4.73	Kurumi	まあ、ああいう南百合は嫌いじゃないけど。	Well, I don't dislike Minamiyuri like that.
+4077_02	2.03	4.73	Kurumi	まあ、ああいう南百合は嫌いじゃないけど。	Well, I don't mind that side of Minamiyuri.
 4077_03	5.33	8.09	Kurumi	新条、あんたちょっと焦りすぎたね。	Shinjo, you were a bit too pushy.
 4077_04	8.93	9.85	Sakie	うーん…。	Mmm...
 4077_05	10.39	12.55	Kurumi	まあいいわ。みんな、帰ろ。	Oh, never mind. Let's go home, everyone.
@@ -789,15 +789,15 @@ id	start	end	who	ja	en
 4085_05	6.66	10.76	Kurumi	佐山、あんたと南百合は特に仲が良かったもんね。	Sayama, you and Minamiyuri were especially close, weren't you?
 4085_06	11.32	13.12	Kurumi	心中穏やかじゃないんじゃない？	You can't be feeling too calm about this.
 4085_07	13.80	15.18	Natsuki	ご名答だ、くるみ君。	Right you are, Kurumi-kun.
-4085_08	16.10	19.56	Natsuki	でもね、そんな時ボクはより冷静になれるんだよ。	But you see, it's at times like this that I get even cooler.
-4085_09	19.82	24.20	Kurumi	ふーん。ってことは、南百合の代わりを、あんたなりに…。	Hmm. So in Minamiyuri's place, you've been, in your own way...
+4085_08	16.10	19.56	Natsuki	でもね、そんな時ボクはより冷静になれるんだよ。	But you see, at times like this I keep a cooler head.
+4085_09	19.82	24.20	Kurumi	ふーん。ってことは、南百合の代わりを、あんたなりに…。	Hmm. So you've taken the change in Minamiyuri and...
 4085_10	24.36	26.44	Natsuki	ああ、分析してるさ。	Yeah. Analyzing it.
 4085_11	27.62	28.62	Natsuki	あれは異常だ。	That isn't normal.
 4086_01	0.00	2.89	Erika	今日はレイちゃんちに行けるんだよねー？	I get to go to your house today, right, Rei-chan?
 4086_02	3.17	5.75	Reiko	ええ、うちにも面白いゲームがたくさんあるのよ。	Yes, we have lots of fun games too.
 4086_03	5.91	6.99	Erika	楽しみだなー。	I can't wait!
 4086_04	7.88	10.16	Erika	あ、そうだ。みんなも誘ったら？	Oh, I know! Why not invite everybody?
-4086_05	10.56	13.22	Reiko	そうね、それがいいわ。名案ね。	Yes, let's do that. What a splendid idea.
+4086_05	10.56	13.22	Reiko	そうね、それがいいわ。名案ね。	Yes, let's do that. What a great idea!
 4086_06	13.40	18.76	Erika	咲慧ちゃん、みんなー。今日レイちゃんちに遊びに行くんだけど、みんなも来ない？	Sakie-chan, everybody! We're going to play at Rei-chan's house today. Want to come too?
 4087_01	0.00	0.34	Sakie	捺紀…。	Natsuki...
 4087_02	0.94	6.88	Natsuki	ああ、麗子とエリカくん、こうすることを昨日の段階で決めていたな。	Yeah. Reiko and Erika-kun had this all arranged by yesterday.
@@ -812,12 +812,12 @@ id	start	end	who	ja	en
 4087_11	34.15	37.45	Moeko	高杜さんはなんで最初から外で待機してるの？	Why are you standing by outside from the start, Takamori-san?
 4087_12	37.79	40.03	Kurumi	真打ちの出番は最後だもん。	The headliner always goes on last.
 4087_13	40.21	42.49	Kurumi	ピンチになったら颯爽と登場するから。	If you're in a pinch, I'll make a dashing entrance.
-4089_01	0.00	2.54	Sakie	麗子、もえ子と二人で行くから。	Reiko, Moeko and I are both coming.
+4089_01	0.00	2.54	Sakie	麗子、もえ子と二人で行くから。	Reiko, it'll be just Moeko and me.
 4089_02	2.94	4.86	Kurumi	くるみ、今日はお仕事なんだ。	Kurumi has work today.
 4089_03	5.56	6.28	Reiko	捺紀は？	And Natsuki?
 4089_04	6.96	8.96	Natsuki	ごめん、うちの用事があるんだ。	Sorry, I've got family business.
 4089_05	9.18	9.70	Reiko	あ、そう。	Oh, I see.
-4090_01	0.00	2.49	Sakie	麗子、捺紀と二人で行くから。	Reiko, Natsuki and I are both coming.
+4090_01	0.00	2.49	Sakie	麗子、捺紀と二人で行くから。	Reiko, it'll be just Natsuki and me.
 4090_02	2.77	5.17	Kurumi	くるみはパスね。お仕事があるんだ。	Kurumi will pass. I've got work.
 4090_03	5.85	6.67	Reiko	もえ子さんは？	And Moeko-san?
 4090_04	7.15	8.87	Moeko	い、行きたいんだけど…。	I-I'd like to come, but...
@@ -832,12 +832,12 @@ id	start	end	who	ja	en
 4093_01	0.06	1.36	Moeko	あ、あいつは…。	Th-That's him...
 4093_02	2.32	3.86	Grams	平和な街並み。	A peaceful townscape.
 4093_03	4.74	9.66	Grams	しかし危うい政治基盤は、いつ民衆を混沌の濁流に巻き込むかわからない。	Yet with its precarious politics, who knows when the people will be swept into a torrent of chaos.
-4093_04	11.13	14.69	Grams	民衆のために尊い血を流すことを厭わない、	Those who would gladly shed noble blood for the people,
-4093_05	14.93	19.19	Grams	すなわち、貴族が政を司る王政こそ、	in other words, a monarchy where nobles govern:
-4093_06	19.55	22.05	Grams	国家を揺るぎない安定へと導くのだ。	that alone leads a nation to unshakable stability.
+4093_04	11.13	14.69	Grams	民衆のために尊い血を流すことを厭わない、	Rule by those ready to shed noble blood for the people,
+4093_05	14.93	19.19	Grams	すなわち、貴族が政を司る王政こそ、	in other words, a monarchy governed by nobles,
+4093_06	19.55	22.05	Grams	国家を揺るぎない安定へと導くのだ。	alone gives a nation unshakable stability.
 4093_07	23.25	24.63	Moeko	何やってるんだろう。	What's he doing?
 4093_08	26.09	26.43	Moeko	うん？	Hm?
-4093_09	27.53	30.21	Grams	この草は複製細胞安定剤に使えるな。	This herb can be used for clone-cell stabilizer.
+4093_09	27.53	30.21	Grams	この草は複製細胞安定剤に使えるな。	This herb will do for replicated-cell stabilizer.
 4093_10	31.33	32.41	Grams	許せよ、命。	Forgive me, little life.
 4093_11	33.23	37.73	Grams	もし輪廻があるのなら、抵抗する力あるものに生まれ変われ。	If there is rebirth, be born again as something with the strength to resist.
 4094_01	1.96	4.80	Grams	お前は、メタモルVの一人か！？	Are you one of Metamor V!?
@@ -848,7 +848,7 @@ id	start	end	who	ja	en
 4094_06	16.62	17.98	Grams	今は戦いたくない。	I do not wish to fight now.
 4094_07	19.48	24.80	Grams	この国、この星に真の王政を築く戦い。それから逃げるつもりはない。	The battle to build a true monarchy in this land, on this planet: I do not mean to flee from it.
 4094_08	25.64	28.26	Grams	しかし、戦には然るべき機というものがある。	However, in war there is a proper time for all things.
-4094_09	28.74	31.16	Moeko	難しいこと言ってもダメだよ！	Hard words won't work on me!
+4094_09	28.74	31.16	Moeko	難しいこと言ってもダメだよ！	Big words won't work on me!
 4094_10	31.70	34.18	Moeko	悪い宇宙人を地球から追い出すんだ！	We're going to drive the bad aliens off Earth!
 4095_01	2.09	4.75	Grams	銀河警察連邦も考えたものだな。	How clever of the Galactic Police Federation.
 4095_02	5.51	9.59	Grams	善悪の判断もつかぬ子供を代理刑事に任命するとは。	To appoint as deputy sheriffs children who cannot tell good from evil.
@@ -879,7 +879,7 @@ id	start	end	who	ja	en
 4098_01	0.00	2.28	Reiko	いらっしゃい、新条さん。／はーい。	- Welcome, Shinjo-san.\n- Hiii!
 4098_02	3.20	5.42	Moeko	エリカちゃん、先に来てたんだ。	Erika-chan, you got here first.
 4098_03	5.92	8.10	Reiko	ね、今日はいっぱい遊びましょ？	Now, let us play lots and lots today!
-4098_04	8.67	11.33	Reiko	友恵さんも、宿題大丈夫なんでしょ？	Tomoe-san, your homework is no trouble, is it?
+4098_04	8.67	11.33	Reiko	友恵さんも、宿題大丈夫なんでしょ？	Tomoe-san, your homework can wait, can it not?
 4098_05	12.15	13.73	Reiko	よかった。	I am so glad.
 4098_06	14.33	16.67	Reiko	ばあやにお夕飯も作らせてあるの。	I have had Nanny make us supper too.
 4098_07	17.16	20.06	Sakie	麗子、昨日のことだけど…。	Reiko, about yesterday...
@@ -930,12 +930,12 @@ id	start	end	who	ja	en
 4104_07	30.31	35.13	Reiko	エリカ、話が違いますわ！	Erika, this is not what you promised!
 4104_08	35.61	39.43	Reiko	成長さえできなくすれば助けてくれるって！	You said you'd spare them if they just couldn't grow!
 4104_09	39.43	39.83	Erika	麗子？	Reiko?
-4104_10	40.72	43.88	Erika	お前、どこまでお人好しなんだ。	Just how good-natured can you be?
+4104_10	40.72	43.88	Erika	お前、どこまでお人好しなんだ。	Just how gullible can you be?
 4104_11	44.76	45.66	Reiko	エリカ…。	Erika...
 4104_12	46.68	50.14	Erika	お前に語った善悪論はあたしの真意だが、	What I told you of good and evil is what I truly believe,
-4104_13	50.64	53.10	Erika	取引条件は便宜でしかない。	but the terms of our deal were a mere convenience.
+4104_13	50.64	53.10	Erika	取引条件は便宜でしかない。	but our deal was only ever a means to an end.
 4104_14	54.56	58.42	Erika	そもそも、あたしはお前を利用しただけだ。	I was only using you from the very beginning.
-4104_15	60.05	60.91	Reiko	そんな…。	Oh, no...
+4104_15	60.05	60.91	Reiko	そんな…。	No...
 4104_16	60.91	66.93	Erika	友と思っていた人間に裏切られる気持ちはどうだ？	How does it feel to be betrayed by someone you thought was your friend?
 4104_17	67.86	69.84	Erika	さぞかしつらかろう。	It must be so very painful.
 4104_18	70.48	73.46	Erika	でも、あたしの気分は最高さ！	But I have never felt better!
@@ -951,7 +951,7 @@ id	start	end	who	ja	en
 4109_01	0.00	0.64	Erika	出てきたな。	So you've shown yourselves.
 4109_02	1.42	4.26	Erika	しかしたった二人でどうするつもりだ？	But what can just the two of you do?
 4110_01	0.00	1.85	Kurumi	パープルメディカルフラッシュ！	Purple Medical Flash!
-4111_01	2.04	6.66	Kurumi	一度受けた毒なんて、このメタモルパープルがいれば、いくらでも解毒できるのよ！	Any poison I've had once before, Metamor Purple here can cure as many times as you like!
+4111_01	2.04	6.66	Kurumi	一度受けた毒なんて、このメタモルパープルがいれば、いくらでも解毒できるのよ！	If I've had a poison once, Metamor Purple can cure it as many times as you like!
 4111_02	9.64	10.16	Kurumi	待て！	Hold it!
 4111_03	10.62	12.06	Sakie	くるみ！ちょっと待って！	Kurumi! Wait a second!
 4111_04	12.38	14.90	Kurumi	今の私はメタモルパープル！って、なによ！	Right now I'm Metamor Purple! I mean, what!?
@@ -1023,7 +1023,7 @@ id	start	end	who	ja	en
 4117_08	35.97	38.73	Reiko	わたくし、今までにない感銘を受けましたの。	I was moved as I have never been before.
 4117_09	39.77	40.75	Reiko	それだけじゃない。	And that's not all.
 4117_10	41.51	44.58	Reiko	エリカは…わたくしにとって親友…。	To me, Erika is... my best friend...
-4117_11	45.58	47.64	Reiko	そう思えた初めての子なの！	She's the first girl I've ever felt that way about!
+4117_11	45.58	47.64	Reiko	そう思えた初めての子なの！	The first girl I could ever truly call that!
 4117_12	48.80	49.86	Natsuki	そんなにボクたち…、	Did we really...
 4117_13	50.69	52.25	Natsuki	君をないがしろにしてたかい？	treat you as badly as that?
 4117_14	53.09	53.71	Reiko	ううん。	No.
@@ -1100,14 +1100,14 @@ id	start	end	who	ja	en
 4125_09	24.25	24.93	Sakie	麗子。	Reiko.
 4125_10	27.09	29.31	Reiko	わたくし、エリカと出会って気づきましたの。	Meeting Erika made me realize something.
 4125_11	30.23	32.97	Reiko	本来の自分、なりたかった自分に。	My true self, the self I have wanted to be.
-4125_12	34.53	39.93	Reiko	願望としてのメタモルブラックじゃなく、南百合麗子としての真実に。	Not the Metamor Black I wished to be, but the truth of who I am as Reiko Minamiyuri.
+4125_12	34.53	39.93	Reiko	願望としてのメタモルブラックじゃなく、南百合麗子としての真実に。	Not Metamor Black, who was only a wish, but the real me, Reiko Minamiyuri.
 4125_13	40.33	40.95	Sakie	でも…、	But...
 4125_14	41.59	44.01	Sakie	そういうのって思い込みの場合があるよ。	Sometimes you just talk yourself into that.
-4125_15	44.47	46.87	Sakie	結局、誘惑に負けただけとかさ。	Maybe you simply gave in to temptation.
+4125_15	44.47	46.87	Sakie	結局、誘惑に負けただけとかさ。	Maybe you just gave in to temptation.
 4125_16	47.05	48.01	Reiko	それでもいいんです。	Even so, I do not mind.
 4125_17	48.69	51.65	Reiko	わたくし、今の自分に満足してますから。	I am satisfied with myself as I am now.
 4126_01	0.00	7.86	Sakie	私は…私だって好きでメタモルレッドになったわけじゃないけど、仲間ができてよかったって思ってるもん。	I didn't... I didn't become Metamor Red because I wanted to either, but I'm glad I made friends like you!
-4126_02	8.82	12.48	Sakie	新条咲慧じゃできない体験だって思ってるもん。	Sakie Shinjo could never have done those things on her own!
+4126_02	8.82	12.48	Sakie	新条咲慧じゃできない体験だって思ってるもん。	Plain old Sakie Shinjo could never have done all this!
 4126_03	13.62	14.60	Reiko	わたくしは…、	As for me...
 4126_04	16.06	17.36	Reiko	もう疲れましたわ。	I am tired now.
 4126_05	17.82	19.56	Sakie	だから仲間がいるんでしょ？	Isn't that what your teammates are for?
@@ -1190,7 +1190,7 @@ id	start	end	who	ja	en
 4132_03	8.11	15.07	Sakie	今まで私、地球を守るって任務のために敵と戦ってきたけど、今回は違う！	Up to now, I've fought the enemy because it was our mission to protect Earth. But this time is different!
 4132_04	15.71	16.15	Reiko	そうね。	Yes, it is.
 4132_05	17.13	19.75	Sakie	麗子を利用して裏切ったエリカを許せない。	I can't forgive Erika for using you and betraying you, Reiko.
-4132_06	20.73	22.23	Sakie	今回は怒りで戦う。	This time I'll fight in anger.
+4132_06	20.73	22.23	Sakie	今回は怒りで戦う。	This time, I'm fighting mad!
 4132_07	22.57	23.11	Reiko	でも…、	Still...
 4132_08	24.03	24.59	Reiko	わたくしは…。	I just...
 4132_09	24.59	25.71	Sakie	悔しくないの？	Doesn't it make you mad?
@@ -1222,7 +1222,7 @@ id	start	end	who	ja	en
 4135_02	2.69	3.51	Commander	とりゃあー！	Hiyaaah!
 4136_01	1.01	2.43	Erika	宇宙刑事シャトナー！	Space Sheriff Shatner!
 4136_02	2.51	3.27	Commander	いかにも。	Indeed.
-4136_03	4.07	7.67	Commander	しかしカラード特性を持った人間がアドニスの娘とは、	Still, that one with a color trait should be the daughter of Adonis...
+4136_03	4.07	7.67	Commander	しかしカラード特性を持った人間がアドニスの娘とは、	Still, to think a girl with a color trait is Adonis's daughter...
 4136_04	8.48	9.72	Commander	皮肉なものだ。	How ironic.
 4136_05	11.28	13.50	Commander	今からでも遅くはないぞ。	It is not too late, even now.
 4136_06	14.08	14.50	Commander	どうだ？	What do you say?
@@ -1289,8 +1289,8 @@ id	start	end	who	ja	en
 4150_07	17.07	18.15	Sakie	はい、長官。	Yes, Commander.
 4151_01	0.00	3.32	Reiko	あの、やっぱり気が収まりませんわ。	Um, I still do not feel right about this.
 4151_02	3.72	4.48	Sakie	麗子…。	Reiko...
-4151_03	5.40	7.54	Reiko	お詫びのしるしに、今日は、	To show how sorry I am, tonight
-4151_04	8.09	10.33	Reiko	うちで夕飯を召し上がっていってください。	please stay for dinner at my house.
+4151_03	5.40	7.54	Reiko	お詫びのしるしに、今日は、	To show how sorry I am,
+4151_04	8.09	10.33	Reiko	うちで夕飯を召し上がっていってください。	everyone, please dine at my house tonight.
 4151_05	11.09	11.51	Moeko	本当？	Really?
 4151_06	12.11	12.49	Reiko	ええ。ふふっ。	Yes. Hehe.
 4151_07	14.13	16.83	Sakie	そういうことならオッケーだよ。	If that's how it is, then OK!

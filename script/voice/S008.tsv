@@ -9,7 +9,7 @@ id	start	end	who	ja	en
 8002_05	16.31	17.91	Sakie	麗子と捺紀は、特に仲いいもんね。	You're extra close to Natsuki, Reiko.
 8002_06	18.11	20.39	Reiko	特にだなんて、そんな……	Extra close? Why, I would not say that...
 8002_07	22.45	22.89	Sakie	でも、	But you know,
-8002_08	24.19	29.85	Sakie	メタモルVになって、麗子から一番信頼されてた気がする。	ever since I joined Metamor V, I feel like you've trusted me the most, Reiko.
+8002_08	24.19	29.85	Sakie	メタモルVになって、麗子から一番信頼されてた気がする。	ever since I joined Metamor V, I feel like you're the one who trusted me most, Reiko.
 8002_09	30.57	32.03	Reiko	わたくしだけじゃなくって、	It was not only I.
 8002_10	32.54	36.10	Reiko	みんなも新条さんのこと、ちゃんと頼りにしていましたわ。	Everyone truly relied on you, Shinjo-san.
 8002_11	37.24	37.56	Sakie	ありがとう。	Thank you.
@@ -122,7 +122,7 @@ id	start	end	who	ja	en
 8011_03	5.71	7.13	Commander	まあ、かけたまえ。	Well, do have a seat.
 8012_01	0.00	1.43	Sakie	今日は何の話でしょうか？	What did you want to talk about?
 8012_02	2.03	3.81	Sakie	まさか、また？	Don't tell me, again?
-8012_03	4.19	8.43	Commander	いや、あれから1ヶ月、この星を狙う宇宙人もいない。	No. It's been a month, and no alien has his eye on this planet.
+8012_03	4.19	8.43	Commander	いや、あれから1ヶ月、この星を狙う宇宙人もいない。	No. It's been a month, and no aliens are after this planet.
 8012_04	9.43	9.81	Commander	なに、	It's just that
 8012_05	10.81	15.55	Commander	アドニスたちの裁判が、昨日、全員終了したんだ。	the trials of Adonis and the others all ended yesterday.
 8012_06	16.03	18.11	Sakie	宇宙人も裁判を受けるんですか？	Aliens get trials too?
@@ -189,7 +189,7 @@ id	start	end	who	ja	en
 8016_05	6.82	7.98	Sakie	よーし。	Okaaay.
 8016_06	8.44	8.76	Kurumi	じゃん、	Rock...
 8016_07	8.76	10.20	Sakie	けん！	Paper...!
-8016_08	12.48	13.34	Sakie	UFO？	
+8016_08	12.48	13.34	Sakie	UFO？	A UFO?
 8016_09	14.32	15.14	Commander	諸君！／長官！	- Attention, all!\n- Commander!
 8016_10	17.04	19.92	Commander	昨夜、銀河警察連邦から緊急通信があった。	Last night the Galactic Police Federation sent an urgent message.
 8016_11	20.18	26.98	Commander	宇宙のならず者集団、ガンマ星人が護送宇宙船を強奪し、この地球に向かったのだ。	A gang of space thugs, the Gammans, have hijacked a prison ship and are heading for Earth.
@@ -215,7 +215,7 @@ id	start	end	who	ja	en
 8109_01	0.00	7.76	-	-	
 8110_01	0.00	5.27	-	ひみつ戦隊メタモルV！	Himitsu Sentai Metamor V!
 8201_01	0.00	3.95	Sakie	わたし、新条咲慧。かもめ第三小学校の4年3組。	I'm Sakie Shinjo. Kamome Third Elementary, Class 4-3.
-8201_02	4.11	7.75	Sakie	得意な科目は社会科で、尊敬する人はパパです。	My best subject's social studies, and I look up to Dad.
+8201_02	4.11	7.75	Sakie	得意な科目は社会科で、尊敬する人はパパです。	My best subject's social studies, and my hero is my dad.
 8201_03	8.11	10.83	Sakie	えーと、とにかく頑張ります。	Um, anyway, I'll do my best.
 8202_01	0.00	1.38	Natsuki	ボクは佐山捺紀。	I'm Natsuki Sayama.
 8202_02	2.24	4.50	Natsuki	よく男の子みたいだって言われるんだ。	I'm often told I'm like a boy.
@@ -235,7 +235,7 @@ id	start	end	who	ja	en
 8206_03	9.30	12.78	Commander	地球の平和は俺が守る！	The peace of Earth is mine to protect!
 8207_01	0.00	2.24	Commander	これが俺のバトルユニフォームだ！	This is my battle uniform!
 8207_02	2.52	5.98	Commander	いろいろ気になる部分もあるだろうが、一言だけ言っとく！	Some parts of it may bother you, but I'll say just one thing!
-8207_03	6.76	9.08	Commander	そんなところをじろじろ見るな、コラ！	Don't go staring at a spot like that, you!
+8207_03	6.76	9.08	Commander	そんなところをじろじろ見るな、コラ！	Hey, you! Quit staring at that part!
 8208_01	0.00	1.65	Erika	あたし、エリカ・ボンバイエ。	I'm Erika Bombaye.
 8208_02	2.33	4.33	Erika	ブブンガ共和国からやってきたんだ。	I came from the Republic of Bubunga.
 8208_03	5.27	7.37	Erika	日本人のみなさん、よろしくね。	Nice to meet you, people of Japan.
@@ -268,7 +268,7 @@ id	start	end	who	ja	en
 8219_05	17.61	27.77	King	悪の帝王の姿になる地獄の炎に身を包まれてしまうのだ！ふはははははは！	cloaked in the hellfire that turns me into the emperor of evil! Bwahahahaha!
 8223_01	0.00	1.58	Sharon	私は宇宙刑事シャロン。	I am Space Sheriff Sharon.
 8223_02	2.60	5.30	Sharon	かつてシャトナーのパートナーだった女刑事。	The woman sheriff who was once Shatner's partner.
-8223_03	6.90	10.32	Sharon	シャトナーのことを今でも……でもいいの。	Even now, Shatner is still... But never mind.
+8223_03	6.90	10.32	Sharon	シャトナーのことを今でも……でもいいの。	Even now, for Shatner, I... But never mind.
 8223_04	11.52	13.02	Sharon	彼は任務が恋人だから。	His true love is his duty.
 8224_01	0.00	1.42	Sharon	これが私のバトルスタイル。	This is my battle style.
 8224_02	2.12	3.58	Sharon	本部でもこの格好なのよ。	I dress like this at headquarters too.
@@ -284,7 +284,7 @@ id	start	end	who	ja	en
 8403_01	0.00	2.00	Moeko	い、イエローメタモル！	Y-Yellow Metamor!
 8404_01	0.00	1.12	Natsuki	ブルーメタモル！	Blue Metamor!
 8405_01	0.00	1.42	Sakie	レッドメタモル！	Red Metamor!
-8501_01	0.00	4.40	Sakie	このコーナーでは、わたしたちがこれまでのドラマを振り返ります。	In this corner, we'll be looking back at the story so far.
+8501_01	0.00	4.40	Sakie	このコーナーでは、わたしたちがこれまでのドラマを振り返ります。	In this segment, we'll be looking back at the story so far.
 8501_02	4.86	7.66	Reiko	楽しかったことも、つらかったことも、	The happy times and the hard ones,
 8501_03	8.12	10.36	Natsuki	今となっては、すべて思い出……	they're all just memories now...
 8501_04	10.92	12.14	Sakie	楽しんでください！	Please enjoy!
@@ -321,7 +321,7 @@ id	start	end	who	ja	en
 8505_05	16.69	20.05	Kurumi	くるみは尊敬してるよ。だって偉いじゃない。	Kurumi respects him. I mean, he's amazing.
 8505_06	20.51	25.21	Kurumi	たった一人で地球に来て、平和を守るために戦ってるなんて。	He came to Earth all alone, and he fights to protect the peace.
 8505_07	26.47	30.67	Sakie	けど、あのタイツ姿だけはなんとかしてほしいよねー。	Yeah, but I really wish he'd do something about those tights.
-8505_08	32.79	36.49	Reiko	視線のやり場に困ってしまいますわ、わたくし。	I simply do not know where to rest my eyes.
+8505_08	32.79	36.49	Reiko	視線のやり場に困ってしまいますわ、わたくし。	I simply never know where to look.
 8505_09	36.85	38.09	Sakie	麗子、どこ見てんの？	Reiko, where are you looking?
 8506_01	0.00	2.42	Sakie	さあ、初めての成長だよ。	Okay, here's the first time I grow.
 8506_02	3.20	7.36	Natsuki	メタモルレッドは、天使とバレリーナが願望の表れなんだよね。	Metamor Red's angel and ballerina show what you wish for, right?
@@ -344,14 +344,14 @@ id	start	end	who	ja	en
 8508_01	0.00	1.74	Kurumi	宿題採点事件ね、これは。	The Homework Grading Incident, huh.
 8508_02	2.28	6.80	Sakie	んー……ねえ、名前をつけるとさ、すっかり昔のことみたいだね。	Hmm... You know, give it a name and it feels like ages ago.
 8508_03	7.52	8.30	Moeko	私……	I...
-8508_04	8.87	11.45	Moeko	高杜さんに迷惑ばっかりかけて。	I'm always causing Takamori-san trouble.
+8508_04	8.87	11.45	Moeko	高杜さんに迷惑ばっかりかけて。	I was always causing Takamori-san trouble.
 8508_05	11.59	14.39	Kurumi	ほらほら、暗くなるんじゃないの。	Come on, don't get all gloomy.
 8508_06	14.97	16.21	Moeko	高杜さん……	Takamori-san...
 8508_07	16.51	21.55	Kurumi	ま、友恵の存在も、今にして思えば結構役に立ったんじゃないのかな？	Looking back now, maybe having you around was pretty useful, Tomoe.
 8508_08	22.09	23.27	Moeko	ほんと？	Really?
 8508_09	23.75	28.01	Kurumi	ええ。だって、落ちこぼれ役をやるときのいい参考になったもの。	Yep. You were great research for when I play a failure.
 8508_10	28.93	30.67	Moeko	落ちこぼれ……あぅぅ……	A failure... Uuugh...
-8508_11	32.71	37.13	Kurumi	あれ？なんで涙ぐんでんの？墓穴掘ってるよ。さ、次行こ。	Huh? Why the teary eyes? I'm digging my own grave here. Okay, next!
+8508_11	32.71	37.13	Kurumi	あれ？なんで涙ぐんでんの？墓穴掘ってるよ。さ、次行こ。	Huh? Why the teary eyes? You're digging your own grave. Okay, next!
 8509_01	0.29	4.07	Kurumi	あー、これは高杜くるみ、一生の不覚だったわー。	Ahh, this was the blunder of Kurumi Takamori's life.
 8509_02	4.73	7.67	Moeko	相手がグラムスだもん、しょうがないよ。	You were up against Grams. It couldn't be helped.
 8509_03	8.44	12.06	Natsuki	それにしても、敵の作戦はどれも間抜けだったな。	Still, every one of the enemy's plans was pretty dumb.
@@ -364,7 +364,7 @@ id	start	end	who	ja	en
 8510_02	1.29	3.01	Sakie	カラード特性オレンジ。	Color trait: orange.
 8510_03	4.37	8.77	Sakie	あたしさ、ほんとにメタモルシックスになると思ってたよ。	You know, I really thought we'd become Metamor VI.
 8510_04	9.11	12.03	Moeko	うんうん、わたしも。	Yeah, yeah, me too.
-8510_05	12.35	14.69	Natsuki	あ、でもそうしたら、カラードジェネシスはどうなっていたんだろう？	Oh, but then how would Color Genesis work?
+8510_05	12.35	14.69	Natsuki	あ、でもそうしたら、カラードジェネシスはどうなっていたんだろう？	Oh, but then how would Color Genesis have worked?
 8510_06	14.75	17.15	Kurumi	やっぱ7つの力になってたんじゃないの？	It'd be seven powers, wouldn't it?
 8510_07	17.83	20.37	Reiko	エリカとはまた会えるかしら？	Will we ever see Erika again?
 8510_08	20.89	22.15	Sakie	うん、たぶんね。	Yeah, probably.
@@ -431,7 +431,7 @@ id	start	end	who	ja	en
 8517_07	19.77	20.21	Sakie	あれ？	Huh?
 8517_08	20.67	26.23	Sakie	くるみってもしかして、ロボットオタクなわけ？	Kurumi, are you maybe... a robot geek?
 8517_09	26.49	27.97	Kurumi	ち、違うよ！	N-No, I'm not!
-8517_10	28.56	32.34	Kurumi	日本の特撮モノなんて一部を除いてクズばっかりだもん！	Japanese effects shows are all trash, except a few!
+8517_10	28.56	32.34	Kurumi	日本の特撮モノなんて一部を除いてクズばっかりだもん！	All but a few Japanese hero shows are trash!
 8517_11	32.62	35.14	Reiko	その言い方がすでにマニアですわね。	Putting it that way already makes you a fanatic.
 8517_12	35.92	37.68	Kurumi	あーもう、もう！次々次！	Oh, come on, come on! Next, next, next!
 8518_01	0.34	1.80	Kurumi	あれ？これで終わり？	Huh? Is that it?
@@ -448,6 +448,6 @@ id	start	end	who	ja	en
 8519_05	15.05	21.39	Reiko	はぁ、でもわたくし、できることならガンマ星人のこと、もっと詳しく知りたかったわ。	Haah, but if only I could, I would have liked to learn more about the Gammans.
 8519_06	22.00	24.44	Moeko	牛の他に何を食べるとか？	Like what they eat besides cows?
 8519_07	24.76	26.74	Reiko	それだけじゃ物足りませんわ。	That alone would hardly satisfy me.
-8519_08	26.98	31.68	Reiko	アーノルド事件との関わり合いとか、ガルフブリーズ事件との因果関係とか、	Such as their ties to the Arnold incident, or the causal link to the Gulf Breeze incident...
+8519_08	26.98	31.68	Reiko	アーノルド事件との関わり合いとか、ガルフブリーズ事件との因果関係とか、	There are their ties to the Arnold incident, the causal link to the Gulf Breeze incident...
 8519_09	31.78	32.88	Sakie	うわー、始まっちゃったよー。	Uh-oh, there she goes.
 8519_10	33.74	34.68	Kurumi	はいはい、次々。	Yeah, yeah, next, next.

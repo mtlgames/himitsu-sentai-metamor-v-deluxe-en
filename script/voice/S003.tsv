@@ -5,7 +5,7 @@ id	start	end	who	ja	en
 3002_03	7.42	9.08	Sakie	あ、捺紀。	Oh, Natsuki.
 3003_01	0.00	3.84	Natsuki	咲慧くんも転校してだいぶ経つけど、授業とかはどうなんだい？	You've been here a while now, Sakie-kun. How are you finding classes?
 3003_02	4.42	5.50	Sakie	うん、平気だよ。	Yeah, I'm fine.
-3003_03	6.08	8.08	Sakie	思ったより勉強も進んでないし。	You're not as far ahead as I expected.
+3003_03	6.08	8.08	Sakie	思ったより勉強も進んでないし。	Class isn't as far along as I expected.
 3003_04	8.90	10.44	Sakie	宿題もバッチリだよ。	And I'm on top of my homework.
 3003_05	11.38	14.00	Natsuki	宿題を忘れるといろいろ面倒だもんな。	Forgetting your homework is nothing but trouble.
 3003_06	15.04	16.26	Reiko	居残り勉強でしょ？	It means detention, no?
@@ -25,7 +25,7 @@ id	start	end	who	ja	en
 3004_09	31.54	32.46	Moeko	高杜さん。	Takamori-san.
 3004_10	32.68	34.40	Kurumi	な、なによ。	Wh-What?
 3004_11	35.38	36.18	Moeko	できたよ。	I'm finished.
-3004_12	37.03	38.67	Moeko	あ、ああ、ええ。	Oh, um... yes.
+3004_12	37.03	38.67	Moeko	あ、ああ、ええ。	Oh. Uh, right.
 3004_13	39.59	40.55	Kurumi	ちょっと待ってよ。	Hold on a sec.
 3004_14	40.83	43.31	Kurumi	採点して先生に見せないと帰れないんだから。	We can't go home till I mark it and show the teacher.
 3005_01	0.00	2.78	Moeko	が、頑張ったつもりだけど…	I-I did try my best, but...
@@ -39,7 +39,7 @@ id	start	end	who	ja	en
 3005_09	19.95	21.27	Kurumi	いい！くるみが全部やるから！	Fine! Kurumi will do it all!
 3005_10	21.95	24.79	Moeko	それじゃあ、居残り勉強の意味が…	But then, what's the point of detention...
 3005_11	25.01	25.61	Kurumi	意味！？	The point!?
-3005_12	26.32	28.08	Kurumi	いくらやっても無意味よ！	It's pointless however much you do!
+3005_12	26.32	28.08	Kurumi	いくらやっても無意味よ！	However much you do, it's pointless!
 3005_13	28.36	30.82	Kurumi	あんたのそれは死ななきゃ治んないわ！	Your kind of stupid only dies with you!
 3005_14	31.42	33.34	Moeko	ひどいよ！ひっく…	That's so mean! *sniff*
 3005_15	37.68	40.78	Natsuki	くるみくん、ちょっとひどすぎやしないか？	Kurumi-kun, isn't that a bit too harsh?
@@ -74,7 +74,7 @@ id	start	end	who	ja	en
 3009_03	5.93	6.51	Sakie	いいのいいの。	It's fine.
 3009_04	7.05	8.45	Sakie	私たち仲間でしょ？	We're teammates, right?
 3009_05	9.40	12.52	Kurumi	ほう、麗しい友情ですこと。	Well, well, what a beautiful friendship.
-3009_06	13.04	14.08	Sakie	なによ、くるみ。	What is it, Kurumi?
+3009_06	13.04	14.08	Sakie	なによ、くるみ。	What now, Kurumi?
 3009_07	14.76	16.28	Sakie	あんたは帰ってもいいんだよ？	You can go home, you know.
 3009_08	17.10	20.48	Kurumi	なによその言い方。まるでくるみが悪いみたいじゃない。	What's with that tone? Like Kurumi's the bad guy here.
 3009_09	21.00	22.88	Kurumi	悪いのは友恵の方なんだよ？	Tomoe's the one to blame, okay?
@@ -94,7 +94,7 @@ id	start	end	who	ja	en
 3010_11	25.93	26.39	Kurumi	何を？	Ask what?
 3010_12	26.85	29.31	Sakie	私とくるみ、班を入れ替えてもらうの。	To swap you and me between groups.
 3010_13	30.01	31.29	Kurumi	できるわけないじゃない。	As if that'd work.
-3010_14	31.83	36.03	Kurumi	だいたいそんなこと言ったら、先生にくるみがギブアップしたって思われるわ。	Besides, if I asked that, the teacher would think Kurumi gave up.
+3010_14	31.83	36.03	Kurumi	だいたいそんなこと言ったら、先生にくるみがギブアップしたって思われるわ。	Besides, if you asked that, the teacher would think Kurumi gave up.
 3010_15	36.93	37.89	Sakie	あ…そっか。	Oh... right.
 3010_16	38.93	41.81	Kurumi	まあ、気持ちだけは受け取っとくけど。	Well, thanks for the thought, anyway.
 3011_01	0.00	2.16	Commander	諸君らに来てもらったのは他でもない。	I called you all here for one reason.
@@ -106,7 +106,7 @@ id	start	end	who	ja	en
 3011_07	17.84	20.50	Commander	場所は芝居町と南武遊園地だ。	In Shibai-cho and at Nanbu Amusement Park.
 3011_08	21.26	23.36	Natsuki	2班に分けてパトロールをしよう。	Let's patrol in two groups.
 3011_09	23.70	26.50	Kurumi	くるみ、今日は夕方から生放送があるんだ。	Kurumi has a live show this evening.
-3011_10	26.96	29.04	Kurumi	ピンチになったら駆けつけっから。いいよね？	In a pinch, I'll come running. Okay?
+3011_10	26.96	29.04	Kurumi	ピンチになったら駆けつけっから。いいよね？	If you're in a pinch, I'll come. Okay?
 3011_11	29.38	30.36	Sakie	う、うん。	Y-Yeah.
 3011_12	31.54	35.12	Moeko	私も今日は宿題やらないと…その…	I have to do my homework today, too... um...
 3011_13	38.91	42.99	Sakie	パトロールは私と麗子、それに捺紀の3人でやるから。	Then Reiko, Natsuki and I will do the patrol. Just us three.
@@ -126,7 +126,7 @@ id	start	end	who	ja	en
 3013_01	0.00	2.06	Sakie	やっつけるに決まってるでしょ？	Beat them up, of course!
 3013_02	2.06	2.86	Reiko	それはそうですけど。	Well, yes, but...
 3013_03	2.98	7.12	Sakie	敵がどんな奴かはわかんないけど、この力さえあれば…	I don't know what they're like, but with this power...
-3013_04	7.18	8.50	Reiko	情報を聞き出しましょう。	Let us get information.
+3013_04	7.18	8.50	Reiko	情報を聞き出しましょう。	We should question them.
 3013_05	9.24	12.52	Reiko	それに、手ごわい相手でしたら、捺紀たちを呼ぶんです。	And if they prove too tough, we call Natsuki and the others.
 3013_06	12.88	15.10	Sakie	あ、そうだね。	Oh, yeah, good idea.
 3013_07	16.10	16.42	Sakie	うん。	Yeah.
@@ -147,8 +147,8 @@ id	start	end	who	ja	en
 3016_01	0.00	2.44	Sakie	成長！レッドメタモル！	Grow! Red Metamor!
 3017_01	0.00	1.05	Reiko	ブラックメタモル！	Black Metamor!
 3018_01	0.00	2.17	Sakie	さあ、メタモルVが相手よ！	Now you face Metamor V!
-3018_02	2.63	7.47	Erika	くぅ…勢いで出てきたのはいいが、冷静に考えれば…	Ngh... I stormed out here on impulse, but now that I think calmly...
-3018_03	8.07	10.23	Erika	メタモルVが二人か！	That is two of Metamor V!
+3018_02	2.63	7.47	Erika	くぅ…勢いで出てきたのはいいが、冷静に考えれば…	Ngh... I stormed out here on impulse, but now that I think about it...
+3018_03	8.07	10.23	Erika	メタモルVが二人か！	Two Metamor V against one!
 3018_04	10.69	17.19	Sakie	あのお城は…お城に限らずこの地球のものは、何一つ宇宙人には渡せないわ！	That castle... no, not just the castle. Nothing on this Earth will ever be handed over to aliens!
 3018_05	18.81	20.83	Erika	あんな城などもういらんわ！	I no longer want that castle anyway!
 3018_06	21.43	25.13	Erika	メタモルレッド、また会う日を楽しみにしているぞ！	Metamor Red, I look forward to the day we meet again!
@@ -303,7 +303,7 @@ id	start	end	who	ja	en
 3041_02	5.06	7.04	Natsuki	消去法からしてそうなるね。	By process of elimination, yes.
 3041_03	7.52	12.00	Kurumi	イヤよそんなの！こんなノロマとパトロールなんて全然ダメ！	No way! Patrol with a slowpoke like this? Forget it!
 3041_04	12.28	14.80	Kurumi	絶対ダメ！誓ってダメ！	Absolutely not! Cross my heart, no!
-3042_01	0.00	1.93	Sakie	わがままはスケジュールだけだよ。	Keep the selfishness to your schedule.
+3042_01	0.00	1.93	Sakie	わがままはスケジュールだけだよ。	Save the selfishness for your schedule.
 3042_02	2.59	5.79	Sakie	だって、これからも一緒にやってく仲間なんだから。	We're teammates, and we'll be working together from now on.
 3042_03	8.25	9.55	Kurumi	それは命令なの？	Is that an order?
 3042_04	9.81	10.17	Sakie	め…	An or...
@@ -365,7 +365,7 @@ id	start	end	who	ja	en
 3047_15	40.57	40.89	Sakie	ありがとう。	Thank you.
 3047_16	41.81	49.29	Sakie	えっと、じゃあ、麗子とくるみ、捺紀ともえ子の班に分けて、パトロールは明日からにしよっか。	Okay, then it's Reiko and Kurumi, and Natsuki and Moeko. Shall we start patrolling tomorrow?
 3048_01	1.18	2.12	Kurumi	いいわよ。	It's fine.
-3048_02	2.64	5.12	Kurumi	くるみ、友恵と同じ班でも。	Kurumi can be in Tomoe's group.
+3048_02	2.64	5.12	Kurumi	くるみ、友恵と同じ班でも。	Kurumi can be in a group with Tomoe.
 3048_03	5.72	6.12	Sakie	え？	Huh?
 3048_04	7.50	9.80	Kurumi	パトロールは今日からやんなきゃいけないんでしょ？	The patrols have to start today, right?
 3048_05	10.28	11.04	Kurumi	いいわよ。	It's fine.
@@ -447,11 +447,11 @@ id	start	end	who	ja	en
 3054_09	26.33	26.99	Sakie	どうして？	Why?
 3054_10	27.41	29.59	Kurumi	あいつ見てるとイライラしてくんのよ。	Just looking at her irritates me.
 3054_11	30.09	31.27	Kurumi	トロくてダサくて。	She's slow and dorky.
-3054_12	31.57	35.53	Kurumi	くるみが怒ってあいつがあたふたすると、そりゃもう余計カッカする。	When Kurumi gets mad and she panics, that only makes me madder.
+3054_12	31.57	35.53	Kurumi	くるみが怒ってあいつがあたふたすると、そりゃもう余計カッカする。	When Kurumi gets mad and Tomoe panics, that only makes me madder.
 3055_01	0.00	2.94	Sakie	もえ子はきっと、くるみが好きだよ。	I bet Moeko likes you, Kurumi.
 3055_02	3.90	4.88	Kurumi	勘弁してよ！	Give me a break!
 3055_03	5.44	9.26	Kurumi	くるみ、自分のことだってうまくできてないのに、人の面倒まで…	Kurumi can't even handle her own stuff, let alone look after somebody else...
-3055_04	11.24	11.56	Kurumi	いい？	Got that?
+3055_04	11.24	11.56	Kurumi	いい？	Look.
 3055_05	11.56	15.96	Kurumi	友恵と仲良しになるって、つまりはあいつのドジをフォローすることなんだよ？	Being friends with Tomoe means covering for all her goof-ups, you know?
 3055_06	16.04	18.04	Sakie	だったら私はどうなるのよ。	Then where does that leave me?
 3055_07	18.20	19.54	Kurumi	あんたはリーダーでしょ？	You're the leader, right?
@@ -487,7 +487,7 @@ id	start	end	who	ja	en
 3059_05	12.52	13.12	Kurumi	そうだよ。	That's right.
 3059_06	13.84	17.49	Kurumi	お仕事って集まるんじゃなくって、集められるんだもの。	On a job, you don't get together. You get put together.
 3059_07	18.13	20.41	Kurumi	やなやつの一人や二人だっているわ。	There's always a jerk or two in there.
-3059_08	21.83	25.49	Sakie	私はこのメタモルVって好きだけどな。	I like this Metamor V, though.
+3059_08	21.83	25.49	Sakie	私はこのメタモルVって好きだけどな。	I like our Metamor V, though.
 3059_09	26.40	28.58	Sakie	他、全然こんな友達できないし。(?)	I'd never make friends like this elsewhere.
 3059_10	28.74	30.72	Kurumi	あんたはまだ子供なのよ。	You're still just a kid.
 3059_11	31.14	31.88	Sakie	かもね。	Maybe.
@@ -556,12 +556,12 @@ id	start	end	who	ja	en
 3068_02	5.90	10.00	Kurumi	くるみにわざとコールを送らせるなんて、大した自信だわ。	Letting Kurumi send a call on purpose? You're awfully sure of yourself.
 3068_03	11.33	13.99	Kurumi	にしても、見事な手際だったね。	Still, that was slick work.
 3068_04	14.35	17.39	Kurumi	高杜くるみをこうも簡単に誘拐できるなんて。	Kidnapping Kurumi Takamori as easily as that...
-3068_05	17.45	18.85	Grams	人と人のやりとりだ。	It is a matter between people.
+3068_05	17.45	18.85	Grams	人と人のやりとりだ。	It is people dealing with people.
 3068_06	19.42	21.34	Grams	難度はあっても不可能はない。(?)	It may be difficult, but never impossible.
 3068_07	21.94	24.36	Kurumi	あんた、くるみはどうするつもり？	What are you going to do with Kurumi?
 3068_08	25.40	28.18	Grams	君は他のメタモルたちをおびき出す餌だ。	You are the bait to lure out the other Metamors.
 3068_09	28.64	30.54	Grams	まとめて始末するためのな。	So that I may dispose of them all at once.
-3068_10	31.24	36.22	Kurumi	こんな近所の雑貨屋で買ったような縄で、くるみの自由を奪ったつもりでいるなんて。ふふ。	You think you can hold Kurumi with a rope you could've bought at the corner shop? Heh.
+3068_10	31.24	36.22	Kurumi	こんな近所の雑貨屋で買ったような縄で、くるみの自由を奪ったつもりでいるなんて。ふふ。	You think you can hold Kurumi with some rope from the corner store? Heh.
 3068_11	37.92	40.26	Kurumi	メタモルパープルを甘く見ないことね！	Don't underestimate Metamor Purple!
 3068_12	41.10	43.48	Kurumi	成長！パープルメタモル！	Grow! Purple Metamor!
 3069_01	5.64	8.52	Grams	あ、あら？／君が寝ている間、こちらは起きていた。	- H-Huh?\n- While you slept, I was awake.
@@ -575,7 +575,7 @@ id	start	end	who	ja	en
 3069_09	29.03	32.23	Grams	自信作だ。しかし調合に手間取ってな。	I am proud of it. But it took time to mix.
 3069_10	32.71	34.83	Grams	一人分を作るのがやっとだった。	I could barely make enough for one person.
 3069_11	36.44	39.50	Grams	これでメタモルVはカラードジェネシスを使えん。	Now Metamor V cannot use Color Genesis.
-3069_12	40.06	44.88	Grams	勝利の確率は私の医学的な力によってより上昇したというわけだ。	And so, medically, my skill has raised the odds of victory even higher.
+3069_12	40.06	44.88	Grams	勝利の確率は私の医学的な力によってより上昇したというわけだ。	So, medically speaking, I have raised the odds of victory even higher.
 3069_13	46.30	49.14	Kurumi	こいつ、今までの敵と違う…	He's not like the others we've fought...
 3069_14	49.70	50.96	Grams	殺しはせん。	I will not kill you.
 3069_15	51.66	55.56	Grams	捕らえた上でより強力な成長抑止剤を投与させてもらう。	Once you are all captured, I shall give you a stronger growth inhibitor.
@@ -605,7 +605,7 @@ id	start	end	who	ja	en
 3073_03	6.59	7.93	Sakie	もえ子の気持ちわかるもん。	I know how you feel, Moeko.
 3073_04	8.60	13.68	Sakie	くるみは当たりきついし、突き刺すような言い方するし、無理言えない。	Kurumi's harsh, and the things she says stab right into you. I can't force you.
 3073_05	14.10	15.10	Moeko	私は…	I...
-3073_06	15.10	17.54	Sakie	もえ子がイエローになったらそんなこと関係ないだろうけど、	Once you're Yellow, Moeko, that wouldn't matter, but...
+3073_06	15.10	17.54	Sakie	もえ子がイエローになったらそんなこと関係ないだろうけど、	As Yellow, Moeko, none of that would matter, but...
 3073_07	18.23	19.59	Sakie	それじゃ意味ないものね。	there'd be no point.
 3073_08	19.85	24.03	Reiko	でも新条さん、5人揃わないとカラードジェネシスは使えませんわ。	But Shinjo-san, without all five, we cannot use Color Genesis.
 3073_09	24.35	26.25	Sakie	くるみも捕まってるかもしれない。	Kurumi might be captured.
@@ -641,7 +641,7 @@ id	start	end	who	ja	en
 3076_06	15.49	17.13	Sakie	もえ子…	Moeko...
 3076_07	17.13	20.49	Moeko	私の力で、高杜さんを助けられるんだったら…	If my power can save Takamori-san...
 3076_08	21.43	21.83	Sakie	うん。	Yeah.
-3077_01	1.18	3.26	Reiko	あはは、わたくしの考えすぎでしたわね。	Hahaha, it seems I was overthinking it.
+3077_01	1.18	3.26	Reiko	あはは、わたくしの考えすぎでしたわね。	Ahaha, it seems I was overthinking it.
 3077_02	4.62	7.26	Sakie	もえ子は意地を張るような子じゃないもんね。	Moeko's not the type to be stubborn.
 3077_03	8.85	12.63	Moeko	高杜さんでも誘拐されることがあるんだ。	So even Takamori-san gets kidnapped sometimes.
 3077_04	13.03	13.55	Sakie	え？	Huh?
@@ -691,10 +691,10 @@ id	start	end	who	ja	en
 3080_14	48.46	49.06	Sakie	くるみ？	Then Kurumi?
 3080_15	49.96	50.28	Natsuki	そう。	Right.
 3080_16	51.50	54.66	Natsuki	くるみくんが入ってから、もえ子くんは萎縮した。	Once Kurumi-kun joined, Moeko-kun shrank into her shell.
-3080_17	56.16	60.20	Natsuki	麗子もそのことがわかるから、説得は難しいかもしれない。	Reiko knows that too, so it may be hard for her to persuade Moeko.
+3080_17	56.16	60.20	Natsuki	麗子もそのことがわかるから、説得は難しいかもしれない。	Reiko knows that too, so she may struggle to persuade Moeko-kun.
 3081_01	0.00	1.68	Sakie	リーダーの判断を信じてよ。	Trust your leader's judgment.
 3081_02	2.56	2.90	Sakie	大丈夫。	It's okay.
-3081_03	3.40	6.18	Sakie	麗子、あれで言うときゃガツンって言う子だから。	When something needs saying, Reiko really lets you have it.
+3081_03	3.40	6.18	Sakie	麗子、あれで言うときゃガツンって言う子だから。	Reiko may not look it, but she can really let you have it.
 3081_04	6.84	7.54	Natsuki	咲慧くん。	Sakie-kun.
 3081_05	8.36	12.04	Sakie	くるみがいるおかげで、もえ子だってもっと強くなれるよ。	Thanks to Kurumi, Moeko can get even stronger, too.
 3081_06	12.46	15.46	Sakie	イエローじゃなくて、友恵もえ子として。／あはははは。	- Not as Yellow, but as Moeko Tomoe.\n- Ahahahaha.
@@ -711,7 +711,7 @@ id	start	end	who	ja	en
 3082_01	1.20	1.48	Natsuki	あれ？	Hm?
 3082_g2	1.78	2.68	Sakie	え？	Huh?
 3082_02	2.98	3.46	Natsuki	これって…	This is...
-3082_03	4.18	5.56	Natsuki	このテンポはかなり近いな。	With this tempo, it's very close.
+3082_03	4.18	5.56	Natsuki	このテンポはかなり近いな。	Going by this tempo, it's very close.
 3082_04	6.22	7.52	Natsuki	咲慧くん、こっちだ！	Sakie-kun, this way!
 3082_05	7.72	8.00	Sakie	うん。	Yeah.
 3082_06	8.66	9.68	Sakie	麗子にコールを送る。	I'll send Reiko a call.
@@ -724,7 +724,7 @@ id	start	end	who	ja	en
 3083_07	18.34	19.24	Natsuki	すまない。	I'm sorry.
 3083_08	20.10	22.40	Natsuki	リーダーの判断に疑問を抱いたりして。	For doubting our leader's judgment.
 3083_09	23.06	23.54	Sakie	いいの。	It's okay.
-3083_10	24.10	25.46	Sakie	これからもどんどん言って。	Keep on telling me things.
+3083_10	24.10	25.46	Sakie	これからもどんどん言って。	Keep on speaking up like that.
 3083_11	26.10	28.18	Sakie	キャリアは捺紀の方が上なんだし。	You've been at this longer than me, Natsuki.
 3083_12	30.24	34.00	Natsuki	咲慧くんは、ほんとリーダーの才能があると思うよ。	You really do have a talent for leading, Sakie-kun.
 3083_13	34.88	38.04	Sakie	けど、結果を出さなきゃしょうがないものね。	But it's no good if I don't get results.
@@ -735,7 +735,7 @@ id	start	end	who	ja	en
 3084_01	0.00	2.90	Sakie	私の判断、間違ってたかな？	Did I make the wrong call?
 3084_02	3.94	6.24	Natsuki	結果が出ないと、それは何とも言えないな。	I can't say until we see the results.
 3084_03	6.94	10.00	Natsuki	だけど最悪の状況は想定しておいた方がいい。	But it's best to be prepared for the worst.
-3084_04	11.03	13.11	Sakie	麗子は性格優しいもんね。	Reiko does have a kind heart.
+3084_04	11.03	13.11	Sakie	麗子は性格優しいもんね。	Reiko's too kind to push her, huh.
 3084_05	13.89	17.03	Sakie	だけど、後悔しても仕方ないね。	But it's no use regretting it.
 3084_06	18.03	18.77	Natsuki	ああ、もちろん。	Yeah, of course.
 3084_07	20.05	23.33	Sakie	最悪、私と捺紀の二人か…	At worst, it'll be just you and me, Natsuki...
@@ -836,7 +836,7 @@ id	start	end	who	ja	en
 3108_01	0.89	1.17	Commander	よし！	Good!
 3108_02	1.17	2.69	Commander	作戦を立てるのだ！	Form your battle plan!
 3108_03	3.49	3.77	Crowd	はい！	Yes, sir!
-3109_01	2.08	4.02	Gumeen	左は終わったグミね。(?)	All done gettin' ready, gumi.
+3109_01	2.08	4.02	Gumeen	左は終わったグミね。(?)	My gettin' ready's all done, gumi.
 3109_02	4.54	6.04	Sakie	こっちの作戦もね！	And so's our battle plan!
 3109_03	6.68	9.02	Sakie	さあ、行くわよ！	Now, let's go!
 3109_04	9.80	11.42	Gumeen	負けられないグミ！	I can't lose, gumi!
@@ -846,7 +846,7 @@ id	start	end	who	ja	en
 3110_04	14.00	17.14	Commander	故郷に帰る希望を捨ててはならんぞ。	You must not give up hope of going home.
 3110_05	18.55	21.75	Gumeen	母ちゃん！待っててグミ！	Ma! Wait for me, gumi!
 3111_01	0.50	1.90	Kurumi	と、友恵さぁ…／うん。	- H-Hey, Tomoe...\n- Yeah?
-3111_02	4.02	8.34	Kurumi	今日のことは、借りにしとくかんね。(?)	About today... I'll count it as one I owe you, okay?
+3111_02	4.02	8.34	Kurumi	今日のことは、借りにしとくかんね。(?)	About today... I owe you one. Got it?
 3111_03	8.54	8.92	Moeko	い、	I-
 3111_04	9.04	9.84	Moeko	いいんだよ！	It's okay!
 3111_05	10.56	15.90	Moeko	高杜さん、今までもいっぱいいっぱい私のこと助けてくれたから。	You've helped me lots and lots of times too, Takamori-san.
@@ -854,7 +854,7 @@ id	start	end	who	ja	en
 3111_07	23.25	24.69	Commander	メタモルVよ！／はい！	- Metamor V!\n- Yes, sir!
 3112_01	0.00	1.62	Commander	今回の戦いは大成功だった。	This battle was a great success.
 3112_02	2.68	6.42	Commander	地球の平和は君たちの双肩にかかっている。	The peace of Earth rests on your shoulders.
-3112_03	7.30	9.22	Commander	これからも頼んだぞ。	I'm counting on you from here on, too.
+3112_03	7.30	9.22	Commander	これからも頼んだぞ。	I'm counting on you from here on!
 3112_04	9.72	10.08	Crowd	はい！	Yes, sir!
 3113_01	0.00	1.92	Commander	今回の戦いはまずまずだった。	You did fairly well in this battle.
 3113_02	2.88	4.90	Commander	しかしこんなことで満足してはいかんぞ。	But you must not be satisfied with that.

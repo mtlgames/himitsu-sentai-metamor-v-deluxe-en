@@ -283,8 +283,8 @@ id	start	end	who	ja	en
 2036_02	3.00	4.62	Sakie	変わるな、この子。	Boy, does she change.
 2036_03	4.98	7.22	Kurumi	長官がいないから作戦は立てられないわ。	No Commander, so no battle plan.
 2036_04	7.50	8.88	Kurumi	力押しで治療しましょう。	Let's treat him with brute force.
-2039_01	0.78	2.88	Dandy	2人だから仕掛けたのだ。	I only struck because you were two.
-2039_02	3.32	5.96	Dandy	3人いては今の私に勝ち目は…。	Against three, I now stand no chance...
+2039_01	0.78	2.88	Dandy	2人だから仕掛けたのだ。	I struck because there were only two!
+2039_02	3.32	5.96	Dandy	3人いては今の私に勝ち目は…。	Against three, I stand no chance as I am...
 2039_03	6.46	7.76	Sakie	さあ、どうするの？	Well, what'll it be?
 2039_04	8.39	9.53	Sakie	まだ戦うの？	Still want to fight?
 2039_05	9.99	11.85	Dandy	今日のところはさらばだ！	For today, I bid you farewell!
@@ -304,7 +304,7 @@ id	start	end	who	ja	en
 2041_07	13.95	14.97	Moeko	もちろん！	Of course!
 2041_08	16.42	18.56	Kurumi	少しはリーダーらしくなってきたじゃない。	You're getting a bit more like a leader.
 2041_09	18.90	24.41	Sakie	らしくじゃなくて、ズバリリーダーなんだから！あははは！	Not "like" a leader. I am the leader, period! Ahahaha!
-2042_01	0.00	1.86	Sakie	あんな性格だったら素敵。	I'd love to be like that all the time.
+2042_01	0.00	1.86	Sakie	あんな性格だったら素敵。	You'd love to always be like that.
 2042_02	2.88	6.00	Moeko	そうそう、すごいね、新条さん。	Yes, yes! You're amazing, Shinjo-san.
 2042_03	6.58	9.98	Moeko	もえ子の言おうとしたことを当てちゃうなんて。	You guessed just what Moeko was going to say.
 2042_04	11.42	18.02	Sakie	うん。でもさ、どうして友恵さんと南百合さんって、メタモルVになるとあんなに変わっちゃうの？	Yeah. But Tomoe-san, why do you and Minamiyuri-san change so much when you're Metamor V?
@@ -331,7 +331,7 @@ id	start	end	who	ja	en
 2043_13	35.73	36.57	Sakie	ところが、	But then,
 2043_14	36.79	45.28	Sakie	メタモルVにいつでもなれると思うと、なんかこう…どうでもよくなってくるっていうか。	when I know I can turn into Metamor V anytime, it kind of... stops mattering so much.
 2043_15	45.58	48.12	Moeko	でもでも！みんなきれいに成長できてよかった…。	B-But! I'm so glad we all grew up nicely...
-2043_16	49.76	54.46	Moeko	そっか、それがわかっちゃうのがもったいないのか。	Oh, I see. It's a waste to find that out already.
+2043_16	49.76	54.46	Moeko	そっか、それがわかっちゃうのがもったいないのか。	Oh, I see. It's a shame to find that out already.
 2044_01	0.00	2.43	Sakie	戦力アップは必要か。	So we do need more power.
 2044_02	2.43	2.71	Kurumi	そうよ。	That's right.
 2044_03	2.85	3.43	Sakie	わかった。	Got it.
@@ -339,7 +339,7 @@ id	start	end	who	ja	en
 2044_05	6.23	10.29	Moeko	捺紀ちゃんってば頑固だから、そのつもりでいた方がいいよ。	Natsuki-chan's really stubborn, so you'd better be ready for that.
 2044_06	10.51	10.81	Sakie	うん。	Okay.
 2045_01	0.00	1.20	Sakie	どうすればいいのかしら。	What should we do?
-2045_02	1.88	4.90	Kurumi	捺紀、ブルーを復帰させるしかないわね。	Natsuki... We have to get Blue back. That's all.
+2045_02	1.88	4.90	Kurumi	捺紀、ブルーを復帰させるしかないわね。	Natsuki... Getting Blue back is the only way.
 2045_03	5.40	8.02	Moeko	素直に復帰してくれるかなー。	Will she come back just like that?
 2045_04	8.02	9.20	Kurumi	させるしかないでしょ。	We'll have to make her.
 2045_05	9.95	10.59	Sakie	そうだね。	You're right.
@@ -375,7 +375,7 @@ id	start	end	who	ja	en
 2047_21	74.90	79.54	Reiko	今こうしている間にも、アドニスは日本侵略の準備を進めているのよ。	Even as we speak, Adonis is getting ready to invade Japan.
 2047_22	79.64	80.62	Natsuki	でもボクは…	But I...
 2047_23	80.62	84.08	Sakie	どうすれば思い直してくれるんだろう？	What would it take to change her mind?
-2048_01	0.00	0.64	Sakie	やめたくて…。	You want to, so you quit...
+2048_01	0.00	0.64	Sakie	やめたくて…。	You want out, so you quit...
 2048_02	1.82	4.80	Sakie	そんな、クラブ活動みたいなものなんだ。	So to you, it's just like some school club.
 2048_03	5.36	6.62	Sakie	平和を守るって…。	Protecting the peace...
 2048_04	8.29	10.35	Sakie	私だってやりたくてやってるんじゃないもの。	I'm not doing it because I want to, either.
@@ -409,7 +409,7 @@ id	start	end	who	ja	en
 2049_15	43.79	45.55	Sakie	あなたに負けないようにね。	So that I don't lose to you.
 2049_16	46.47	50.23	Moeko	新条さん、それじゃあまるで…	Shinjo-san, that sounds just like...
 2049_17	50.88	57.87	Sakie	うん、脅してるんだよ。あたしだって嫌だよこんなの！ごめん！	Yeah, I'm threatening her. I hate this, too, you know! I'm sorry!
-2049_18	59.20	61.82	Kurumi	新条、なんて強さなの。	Shinjo... How strong can you get?
+2049_18	59.20	61.82	Kurumi	新条、なんて強さなの。	Shinjo... She's so strong.
 2049_19	62.58	64.40	Kurumi	くるみにはここまでできない。	Kurumi could never go this far.
 2049_20	65.44	66.08	Kurumi	怖い子。	What a scary girl.
 2050_01	0.00	2.74	Sakie	ねえ、だったらこうしない？提案提案。	Hey, then how about this? I've got a proposal!
@@ -424,7 +424,7 @@ id	start	end	who	ja	en
 2050_10	26.14	27.58	Natsuki	それはそっちの勝手だろう？	That's your choice, isn't it?
 2050_11	28.02	30.54	Sakie	ねえお願い、助けると思って一度だけ。	Come on, please! Help me out, just once!
 2050_12	30.54	31.28	Natsuki	断る！	I refuse!
-2051_01	0.00	2.26	Sakie	何よケチ！カッコばっかりつけちゃってさ！	What a meanie! Always trying to look so cool!
+2051_01	0.00	2.26	Sakie	何よケチ！カッコばっかりつけちゃってさ！	You meanie! Always trying to look so cool!
 2051_02	3.04	3.90	Reiko	新条さん…。	Shinjo-san...
 2051_03	5.40	6.62	Sakie	本気で言ってないよ。	I didn't really mean it.
 2051_04	7.90	12.40	Sakie	怒らせてみたらどうかなって思ったんだけど、逆効果だったね。	I thought making her mad might work, but it backfired, huh?
@@ -453,13 +453,13 @@ id	start	end	who	ja	en
 2055_01	2.67	5.37	Dandy	新たな力は光の矢！	My new power is arrows of light!
 2055_02	5.77	8.17	Dandy	もうこれまでのようにはいかんぞ！	This time it shall not go as it did before!
 2056_01	0.00	2.90	Kurumi	どうする？こいつ、何度やっつけても回復するよ！	What do we do? No matter how often we beat him, he recovers!
-2056_02	4.40	5.38	Reiko	そういえば…	Now that I think...
+2056_02	4.40	5.38	Reiko	そういえば…	That reminds me...
 2056_03	5.38	6.12	Sakie	どうしたの？	What is it?
 2056_04	6.84	7.32	Reiko	あの…	Well...
 2056_05	7.52	11.56	Reiko	ダンディという方の帽子、あれは忠誠の帽子では…	The hat that Dandy person wears. Is that not the Hat of Loyalty...?
 2056_06	12.00	13.54	Sakie	忠誠の帽子？	Hat of Loyalty?
 2056_07	13.84	16.04	Reiko	以前、長官からお話を聞きましたの。	The Commander once told me about it.
-2056_08	16.46	22.24	Reiko	主君に忠誠を誓うことで、無限の回復力を得る忠誠の帽子がこの銀河にあると。	Swear loyalty to your master and it heals you endlessly: the Hat of Loyalty, somewhere in this galaxy.
+2056_08	16.46	22.24	Reiko	主君に忠誠を誓うことで、無限の回復力を得る忠誠の帽子がこの銀河にあると。	Somewhere in this galaxy is a Hat of Loyalty that endlessly heals one who swears loyalty to a master.
 2056_09	22.78	23.82	Dandy	その通り！	Just so!
 2056_10	24.67	28.43	Dandy	これこそ、ダンディ家に代々伝わる忠誠の帽子。	This is the Hat of Loyalty, handed down in the Dandy family for generations.
 2056_11	29.75	30.79	Sakie	どうすればいいの？	What do we do?
@@ -482,7 +482,7 @@ id	start	end	who	ja	en
 2059_02	2.07	2.39	Kurumi	オッケー！	Okay!
 2060_01	0.00	0.22	Sakie	いた！	There she is!
 2060_02	1.26	3.76	Reiko	新条さん、ここはわたくしに…	Shinjo-san, please leave this to me...
-2060_03	4.50	5.96	Sakie	でも…お願い。	But... Please...
+2060_03	4.50	5.96	Sakie	でも…お願い。	- But...\n- Please.
 2060_04	7.92	11.98	Sakie	任せるって…私、事情を知らないしなぁ。	Leave it to her? Well, I don't know the whole story...
 2060_05	12.74	15.62	Sakie	けど、一応リーダーだしなぁ。	But I am supposed to be the leader...
 2061_01	0.00	0.64	Sakie	任せたわ。	It's all yours.
@@ -504,11 +504,11 @@ id	start	end	who	ja	en
 2062_14	42.20	43.34	Reiko	いい加減にしてよ！	Oh, stop it already!
 2062_15	44.40	44.98	Natsuki	麗子…	Reiko...
 2062_16	45.58	47.12	Reiko	何のための成長なの？	Then what do we grow for?
-2062_17	47.89	51.63	Reiko	身体だけじゃなくって、心も大きくなるのがメタモルVでしょ？	Not just our bodies, our hearts get bigger, too. Isn't that Metamor V?
+2062_17	47.89	51.63	Reiko	身体だけじゃなくって、心も大きくなるのがメタモルVでしょ？	In Metamor V, our hearts grow, too, not just our bodies, right?
 2062_18	52.39	53.97	Natsuki	ボクはボクらしくいたいんだ。	I just want to be myself.
 2062_19	54.51	56.37	Natsuki	メタモルブルーは佐山捺紀じゃない。	Metamor Blue isn't Natsuki Sayama.
 2062_20	57.14	58.26	Natsuki	あれはボク自身じゃ…	She's not really me...
-2062_21	58.62	61.62	Reiko	わたくしたち、そんなこと納得ずくで戦ってきたでしょ！	We've all been fighting knowing full well that it's like that!
+2062_21	58.62	61.62	Reiko	わたくしたち、そんなこと納得ずくで戦ってきたでしょ！	We all knew that full well, and we fought anyway, didn't we!?
 2062_22	63.00	63.76	Reiko	もういいわ。	Forget it.
 2062_23	64.44	65.38	Reiko	頼むだけ無駄！	There's no point in asking!
 2062_24	66.42	67.52	Reiko	行きましょ、リーダー！	Let's go, Leader!
@@ -560,7 +560,7 @@ id	start	end	who	ja	en
 2067_21	63.17	63.81	Reiko	捺紀…	Natsuki...
 2067_22	64.91	68.43	Natsuki	これ以上、ボクのために誰も傷つけられない。	I can't let anyone else get hurt because of me.
 2067_23	69.69	71.85	Natsuki	あんな失敗はもうできないんだ。	I can't ever fail like that again.
-2068_01	0.00	0.48	Sakie	ダメだよ。	No, you can't.
+2068_01	0.00	0.48	Sakie	ダメだよ。	No, I can't let you.
 2068_02	1.22	3.28	Sakie	これはやっぱりリーダーの仕事だもん。	This really is the leader's job.
 2068_03	3.74	4.62	Reiko	新条さん…	Shinjo-san...
 2069_01	0.00	0.52	Sakie	佐山さん。	Sayama-san.
@@ -591,13 +591,13 @@ id	start	end	who	ja	en
 2070_08	19.28	22.90	Natsuki	ボクは、君に怪我をさせるかもしれない。	I might get you hurt.
 2070_09	24.39	25.53	Natsuki	それでもいいのかい？	Are you okay with that?
 2070_10	26.15	26.47	Sakie	うん！	Yeah!
-2070_11	27.37	29.95	Sakie	佐山さんがメタモルブルーになってくれるんだ！	Sayama-san's going to be Metamor Blue for us!
+2070_11	27.37	29.95	Sakie	佐山さんがメタモルブルーになってくれるんだ！	Sayama-san, you're going to be Metamor Blue!
 2070_12	31.29	32.07	Natsuki	わかった。	All right.
 2070_13	33.51	34.15	Reiko	捺紀。	Natsuki.
 2070_14	36.17	37.51	Natsuki	やれるだけやってみるさ。	I'll do whatever I can.
 2070_15	38.87	41.95	Natsuki	このリーダーとなら、もう一度成長できそうだ。	With this leader, I think I can grow again.
 2071_01	0.00	1.42	Erika	ひひひひひ…	Heh heh heh heh...
-2071_02	2.00	6.90	Erika	貴様がいなくなれば、メタモルVも必殺技が使えまい。	With you gone, Metamor V will not be able to use its special move.
+2071_02	2.00	6.90	Erika	貴様がいなくなれば、メタモルVも必殺技が使えまい。	Without you, Metamor V cannot use its special move.
 2072_01	0.40	1.92	Moeko	ああっ！捺紀ちゃん！	Aaah! Natsuki-chan!
 2073_01	0.00	0.60	Sakie	そうだ！	I know!
 2074_01	0.00	0.99	Sakie	腕だけ成長！	Grow, arm only!
@@ -605,7 +605,7 @@ id	start	end	who	ja	en
 2075_01	0.00	0.64	Erika	なに！？	What!?
 2076_01	1.46	2.48	Natsuki	新条くん…	Shinjo-kun...
 2076_02	3.84	5.98	Sakie	あんた、アドニスの仲間ね！？	You're with Adonis, aren't you!?
-2076_03	6.42	9.48	Erika	ダンディめ、足止めに失敗したな！	Dandy, you fool! You failed to hold them back!
+2076_03	6.42	9.48	Erika	ダンディめ、足止めに失敗したな！	That fool Dandy! He failed to hold them back!
 2076_04	10.89	11.87	Sakie	女…だよね？	A woman... right?
 2076_05	12.71	16.77	Erika	勝負はまた今度だ！新条咲慧、メタモルレッドよ！	We'll settle this another time! Sakie Shinjo, Metamor Red!
 2077_01	0.68	1.46	Sakie	待て！	Stop!
@@ -630,7 +630,7 @@ id	start	end	who	ja	en
 2079_14	38.84	39.96	Natsuki	ま、できるさ。	Well, I can do it.
 2079_15	40.64	42.56	Natsuki	いや、やってみるさ。	No... I'll give it a try.
 2079_16	44.14	45.18	Sakie	佐山さん！	Sayama-san!
-2079_17	45.75	47.61	Natsuki	さっきの敵に感謝しなくちゃな。	I should thank that enemy just now.
+2079_17	45.75	47.61	Natsuki	さっきの敵に感謝しなくちゃな。	I guess I owe that enemy my thanks.
 2079_18	48.75	51.91	Natsuki	新条くん…いや、リーダー。	Shinjo-kun... no, Leader.
 2079_19	52.51	52.87	Sakie	はい。	Yes!
 2079_20	53.33	54.35	Natsuki	敵は？	The enemy?
@@ -661,8 +661,8 @@ id	start	end	who	ja	en
 2082_01	0.00	0.35	Natsuki	なるほど…	I see...
 2082_02	1.59	4.01	Natsuki	レッド特性を持っているだけのことはある。	You didn't get the Red trait for nothing.
 2082_03	4.45	4.81	Sakie	え？	Huh?
-2082_04	5.55	9.11	Natsuki	いや、今と前の例え話は…	Well, that comparison of now and then...
-2082_05	9.45	15.49	Natsuki	正直言ってわかりづらかったけど、君の気持ちはよく理解できたつもりだ。	was honestly hard to follow, but I think I understand how you feel very well.
+2082_04	5.55	9.11	Natsuki	いや、今と前の例え話は…	Well, that comparison of then and now...
+2082_05	9.45	15.49	Natsuki	正直言ってわかりづらかったけど、君の気持ちはよく理解できたつもりだ。	was honestly hard to follow, but I think I understand your feelings.
 2082_06	18.76	19.96	Natsuki	じゃあ…やってみるよ。	So... I'll give it a try.
 2082_07	21.02	25.92	Natsuki	自信なんてないけど…君とだったら、やれそうな気がする。	I've got no confidence, but... with you, I feel like I could do it.
 2082_08	26.38	28.58	Sakie	佐山さん…ありがとう！	Sayama-san... thank you!
@@ -713,13 +713,13 @@ id	start	end	who	ja	en
 2089_01	0.00	1.45	Kurumi	いいわよ、いいわよ！	Fine! Fine!
 2089_02	1.75	4.35	Kurumi	でもそういうのって、リーダーとしてマイナスなんだからね！	But that counts against you as leader, you know!
 2089_03	4.53	8.27	Sakie	私なりに考えてんのよ！あんたなんかに言われたかないわ！	I'm thinking it through my own way! I don't need to hear it from you!
-2089_04	8.49	10.45	Kurumi	キャリアはくるみの方が上だよ！	Kurumi's career is longer than yours!
+2089_04	8.49	10.45	Kurumi	キャリアはくるみの方が上だよ！	Kurumi's had a longer career than you!
 2090_01	0.00	0.74	Gumeen	グミーン！	Gumeen!
 2090_g1	1.04	2.88	Sakie	長官がリーダーに任命したんですもん！(?)	The Commander made me the leader!
 2090_02	3.18	3.64	Gumeen	オ、	I...
 2090_03	3.68	6.32	Gumeen	オラはアドニス王家に	I serve the Adonis royal family,
 2090_04	6.32	10.32	Gumeen	仕えるグミーン！爵位はないグミーン！	gumeen! Got no title, gumeen!
-2090_g2	10.62	11.25	Sakie	ないわけじゃないのに。(?)	Not like I'm not!
+2090_g2	10.62	11.25	Sakie	ないわけじゃないのに。(?)	I have one, too!
 2090_g3	11.44	12.34	Kurumi	うるさいわよ！(?)	Oh, shut up!
 2090_05	12.70	14.36	Gumeen	おめえらには悪いが、	Sorry to do this to you folks,
 2090_06	14.44	18.44	Gumeen	男爵様のお手伝いをさせてもらうグミ！	but I'm here to give the Baron a hand, gumi!
@@ -734,7 +734,7 @@ id	start	end	who	ja	en
 2093_03	10.49	11.97	Natsuki	サポートさせてもらうよ。	Let me back you up.
 2093_04	12.67	13.71	Natsuki	サブリーダーとして。	As sub-leader.
 2093_05	15.80	19.50	Natsuki	君がリーダーなら、ボクもなんとか吹っ切れそうだってね。	If you're the leader, I might just be able to put it behind me.
-2093_06	20.92	21.76	Natsuki	そう思ったんだ。	That's what I thought.
+2093_06	20.92	21.76	Natsuki	そう思ったんだ。	That's how it felt to me.
 2093_07	23.53	24.69	Sakie	ありがとう、佐山さん！	Thank you, Sayama-san!
 2093_08	25.49	28.69	Kurumi	なに三文芝居やってんのよ！さっさと行くわよ！	Quit the cheap melodrama! Let's get moving!
 2093_09	29.11	30.73	Kurumi	友恵たちに貸し作っちゃうじゃない！	Now we'll owe Tomoe and the others!
@@ -776,7 +776,7 @@ id	start	end	who	ja	en
 2096_01	5.04	8.96	Dandy	たった2人でパワーアップした私に立ち向かうとは、	To face me, powered up as I am, with only two of you...
 2096_02	9.44	11.06	Dandy	なめられたもんだな。	You take me far too lightly.
 2096_03	13.00	14.86	Kurumi	新条は何やってんのよ！	What is Shinjo doing!?
-2096_04	15.66	16.52	Sakie	お待たせ！	Thanks for waiting!
+2096_04	15.66	16.52	Sakie	お待たせ！	Sorry we're late!
 2096_05	17.04	17.64	Moeko	捺紀！	Natsuki!
 2096_06	18.68	19.64	Natsuki	迷惑をかけた！	Sorry for the trouble!
 2096_07	20.28	21.66	Natsuki	だけど、もう平気だ！	But I'm all right now!
@@ -891,7 +891,7 @@ id	start	end	who	ja	en
 2124_11	30.64	32.54	Natsuki	これなら、やっていけそうだわ。	I do believe I can carry on now.
 2500_01	0.00	2.90	Sakie	もえ子とくるみ、どうも相性が良くないのよね。	Moeko and Kurumi just don't get along, do they?
 2500_02	3.78	5.34	Moeko	もえ子はトロくて、	Moeko is slow,
-2500_03	5.34	5.90	Kurumi	くるみはせっかち。	and Kurumi is hasty.
+2500_03	5.34	5.90	Kurumi	くるみはせっかち。	and Kurumi's impatient.
 2500_04	6.86	8.20	Kurumi	なんとか上手くやれない	Can we make it work
 2500_05	8.20	8.44	Moeko	かなー。	somehow, maybe...?
 2500_06	9.80	12.14	Kurumi	次回、ひみつ戦隊メタモルV。	Next time on Himitsu Sentai Metamor V...
@@ -900,6 +900,6 @@ id	start	end	who	ja	en
 2930_02	4.32	9.62	Sakie	ただ敵を待つってのも、やっぱりさっさと片付けて平和にしちゃいたいもんね。	I don't want to just wait for the enemy. I want to finish this fast and have some peace.
 2930_03	10.52	13.92	Moeko	敵の情報は、長官が持ってきてくれるの。	The Commander brings us information on the enemy.
 2930_04	14.74	18.62	Moeko	だからあたしたち、いつもは普通にしてていいんだよ。	So most of the time, we can just live like normal.
-2930_05	19.04	21.26	Sakie	なんか嫌だな、そういうのって。へへ…	I don't really like that kind of thing. Heh heh...
+2930_05	19.04	21.26	Sakie	なんか嫌だな、そういうのって。へへ…	Just sitting around kind of bugs me. Heh heh...
 2930_06	22.66	26.20	Dandy	であれば、こちらから参ろう！	In that case, I shall come to you!
 2932_01	0.00	1.17	Kurumi	メタモルパープル！	Metamor Purple!

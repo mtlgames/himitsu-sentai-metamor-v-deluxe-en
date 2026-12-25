@@ -1,6 +1,7 @@
 id	ja	en
 STR6001_01	キャスト	Cast
-STR6001_02	スタッフ	Staff
+STR6011_01	スタッフ	Staff
+STR6032_01	かもめ第三小学校	Kamome Third Elementary
 STR6999@100_01	メタモルレッド 新条咲慧	Metamor Red / Sakie Shinjo
 STR6999@100_02	大谷育江	Ikue Otani
 STR6999@e8f_01	メタモルイエロー 友恵もえ子	Metamor Yellow / Moeko Tomoe
@@ -117,7 +118,7 @@ STR6999@24fb6_02	大村規子	Noriko Omura
 STR6999@24fb6_03	及川眞由美	Mayumi Oikawa
 STR6999@24fb6_04	合屋　翠	Midori Goya
 STR6999@24fb6_05	松尾美由紀	Miyuki Matsuo
-STR6999@26e72_01	撮影	Photography
+STR6999@26e72_01	撮影	Camera
 STR6999@26e72_02	ティ・ニシムラ	T. Nishimura
 STR6999@26e72_03	大貫昌男	Masao Onuki
 STR6999@26e72_04	高橋勇夫	Isao Takahashi
@@ -172,7 +173,7 @@ MET_17	ＯＰ作画監督 中田正彦	Opening Animation Director: Masahiko Naka
 MET_18	ＯＰ原画 岩根雅明	Opening Key Animation: Masaaki Iwane
 MET_19	ＯＰ動画 スタジオコクピット きのプロダクション 葦プロダクション 上海虹橋動画	Opening In-Betweens: Studio Cockpit, Kino Production, Ashi Productions, Shanghai Hongqiao Animation
 MET_20	仕上げ スタジオピーコック	Ink and Paint: Studio Peacock
-MET_21	撮影 ティ・ニシムラ	Photography: T. Nishimura
+MET_21	撮影 ティ・ニシムラ	Camera: T. Nishimura
 MET_22	編集 タバック	Editing: Tavac
 MET_23	現像 東映化学	Film Processing: Toei Chemical
 MET_24	作画進行 渡辺正彦	Animation Coordinator: Masahiko Watanabe
