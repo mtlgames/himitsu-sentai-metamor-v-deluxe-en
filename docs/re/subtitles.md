@@ -36,7 +36,7 @@ A scene file may end no later than `0x801F6000`, where the save block starts: `0
 - **300 pixels a line, two lines a page**, 15 rows a line. About 50 letters. More text becomes more pages, which share the line's time by length.
 - Bottom row 184 in story mode, the lower edge of the picture; the trust bar is below it. **Moves up 16 while a place name, keyword message or
   choice label is on** (`0x80073EF5`, all drawn at rows 168-183): seen in scene 202 over 保健室.
-- Bottom row 226 in films and in the menus.
+- Bottom row 206 on the title screen (between PRESS START BUTTON and the copyright lines, when `0x80073D75 < 9`), and 226 in films and menus.
 - A line stays 0.2 s after the voice, at least 1 s and long enough for 15 letters a second, but never into the next line.
 - Marks in the `en` column: `|` new page, `\n` new line (for two speakers: `- ...\n- ...`).
 

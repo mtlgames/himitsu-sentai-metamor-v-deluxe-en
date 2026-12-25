@@ -1,4 +1,4 @@
-"""Phase 7 build integrity: romdiff allowed ranges, hook branch safety, decoded leaves, graphics, polish."""
+"""Phase 7 build integrity: romdiff allowed ranges & write log, hook branch safety, decoded leaves, graphics, polish."""
 import re
 import struct
 import sys
@@ -14,6 +14,7 @@ import build  # noqa: E402
 import discdata  # noqa: E402
 import fey  # noqa: E402
 import gfx  # noqa: E402
+import gfxdump  # noqa: E402
 import letter  # noqa: E402
 import romdiff  # noqa: E402
 import scenes  # noqa: E402
@@ -27,6 +28,32 @@ def built():
     return build.edit("en")
 
 
+def piece_ranges(piece, depth):
+    """Exact byte ranges touched by `piece` in its raw/unpacked buffer."""
+    bpr = piece.width * 2 if depth == 15 else piece.width // 2 if depth == 4 else piece.width
+    if not piece.stride:
+        return [range(piece.start, piece.start + bpr * piece.rows)]
+    step = piece.stride * bpr // piece.width
+    return [range(piece.start + y * step, piece.start + y * step + bpr) for y in range(piece.rows)]
+
+
+def resolve_offset(fid, orig_at, orig_files, new_files):
+    """Map an original FEY block offset in an offset-table file to its offset in the built file."""
+    spec = gfx.table_spec(fid)
+    if spec is None or orig_at is None:
+        return orig_at
+    tbl_off, count, base, _ = spec
+    o_ent = struct.unpack_from(f"<{count}I", orig_files[fid], tbl_off)
+    n_ent = struct.unpack_from(f"<{count}I", new_files[fid], tbl_off)
+    n = next((i for i in range(1, count) if o_ent[i] == 0), count)
+    for k in range(n):
+        if base + o_ent[k] == orig_at:
+            return base + n_ent[k]
+        if base + o_ent[k] + 0x200 == orig_at:
+            return base + n_ent[k] + 0x200
+    raise KeyError(f"STR{fid}: block {orig_at:#x} not found in offset table")
+
+
 def test_only_intended_disc_files_change(built):
     for disc in build.DISCS:
         assert set(built[disc]) == {"STR.D", "BG.D", "B.D", "MET.1", build.EXE_NAME[disc]}
@@ -37,22 +64,19 @@ def test_only_intended_disc_files_change(built):
         assert len(built[1][name]) == len(orig) and built[1][name] != orig
 
 
-def test_exe_romdiff_allowed_ranges(built):
+def test_exe_romdiff_allowed_ranges_and_write_log(built):
     orig = discdata.exe()
     new = built[1][build.EXE_NAME[1]]
     base = discdata.EXE_BASE
-    allowed = [
-        range(0x1C, 0x20),
-        range(0x26D4, 0x26D4 + 42),
-        *(range(at - base, at - base + size) for at, size in HOOKS),
-        *(range(addr - base, addr - base + n * 12) for addr, n in discdata.STR_DIR.values()),
-        range(build.PAYLOAD - base, len(new)),
-    ]
     assert not any(new[len(orig):build.PAYLOAD - base])
+    writes_path = ROOT / "work/asm_en/exe_writes.txt"
+    assert writes_path.exists()
+    writes = romdiff.load_writes(writes_path)
+    assert len(writes) >= len(HOOKS) + 3
     # romdiff treats bytes past ORIG as 0xFF; pad orig with the loader's zero-BSS up to PAYLOAD before diffing
     orig_padded = orig + bytes(build.PAYLOAD - base - len(orig))
-    errs, _ = romdiff.check(orig_padded, new, allowed, [])
-    assert errs == []
+    errs, ok = romdiff.check(orig_padded, new, [range(build.PAYLOAD - base, len(new))], writes)
+    assert errs == [] and ok > 0
 
 
 def test_hooks_do_not_swallow_branch_targets():
@@ -96,34 +120,60 @@ def test_save_title_and_no_unintended_jp_in_exe(built):
 def test_bg_and_bd_only_touch_surveyed_regions(built):
     orig_bg = (discdata.tree(1) / "BG.D").read_bytes()
     new_bg = built[1]["BG.D"]
+    en_sources = sorted(p.stem for p in (ROOT / "work/gfx/en").glob("*.png"))
     allowed_bg = []
-    for s in gfx.pictures():
+    for s in en_sources:
         if s.startswith("BG"):
-            for p in gfx.picture(s).pieces:
-                slot = p.start // gfx.SLOT
-                allowed_bg.append(range(slot * gfx.SLOT, (slot + 1) * gfx.SLOT))
+            pic = gfx.picture(s)
+            for p in pic.pieces:
+                allowed_bg.extend(piece_ranges(p, pic.depth))
     errs, ok = romdiff.check(orig_bg, new_bg, allowed_bg, [])
     assert errs == [] and ok > 0
 
     orig_bd = (discdata.tree(1) / "B.D").read_bytes()
     new_bd = built[1]["B.D"]
-    allowed_bd = []
-    for s in gfx.pictures():
+    bd_blocks = {}
+    for s in en_sources:
         if s.startswith("BD@"):
-            at = gfx.picture(s).pieces[0].at
-            _, end = fey.decompress(orig_bd, at)
-            allowed_bd.append(range(at, end))
+            pic = gfx.picture(s)
+            for p in pic.pieces:
+                bd_blocks.setdefault(p.at, []).extend(piece_ranges(p, pic.depth))
+    allowed_bd = [range(at, fey.decompress(orig_bd, at)[1]) for at in bd_blocks]
     errs, ok = romdiff.check(orig_bd, new_bd, allowed_bd, [])
     assert errs == [] and ok > 0
+    for at, ranges in bd_blocks.items():
+        old_u, _ = fey.decompress(orig_bd, at)
+        new_u, _ = fey.decompress(new_bd, at)
+        u_errs, u_ok = romdiff.check(old_u, new_u, ranges, [])
+        assert u_errs == [] and u_ok > 0, f"B.D block {at:#x}: {u_errs[:5]}"
 
 
 def test_str_d_leaves_and_offset_tables(built):
     new_exe = built[1][build.EXE_NAME[1]]
-    en_sources = {p.stem for p in (ROOT / "work/gfx/en").glob("*.png")}
-    gfx_files = set()
+    orig_all, _, orig_bd = gfx.original()
+    en_sources = sorted(p.stem for p in (ROOT / "work/gfx/en").glob("*.png"))
+
+    # Collect exact modified FEY blocks (including twin plates) and raw byte ranges per STR.D file id
+    fey_ranges = {}  # (fid, orig_at) -> [range ..]
+    raw_ranges = {}  # fid -> [range ..]
     for s in en_sources:
-        gfx_files |= {p.file for p in gfx.picture(s).pieces if isinstance(p.file, int)}
-    gfx_files |= {int(s[3:]) for s in gfx.PREVIEWS}
+        pic = gfx.picture(s)
+        targets = [(pic.depth, pic.pieces)]
+        if s == "STR116":
+            targets += [gfx.pieces(p, orig_all, orig_bd) for p in sorted(gfx.PREVIEWS)]
+        for depth, parts in targets:
+            for p in parts:
+                if not isinstance(p.file, int):
+                    continue
+                if p.at is None:
+                    raw_ranges.setdefault(p.file, []).extend(piece_ranges(p, depth))
+                else:
+                    old, _ = fey.decompress(orig_all[p.file], p.at)
+                    twins = [q for q, d in gfxdump.blocks(orig_all[p.file]) if d == old] if len(old) == gfx.PLATE else [p.at]
+                    for q in twins:
+                        fey_ranges.setdefault((p.file, q), []).extend(piece_ranges(p, depth))
+
+    gfx_files = {fid for fid, _ in fey_ranges} | set(raw_ranges)
     sub_scenes = {fid for fid, (_, b) in scenes.scenes().items() if subs.scene_clips(b)}
     for disc in build.DISCS:
         orig_dir = discdata.str_dir(disc)
@@ -141,7 +191,11 @@ def test_str_d_leaves_and_offset_tables(built):
             if spec:
                 tbl_off, count, base, limit = spec
                 assert len(leaf) <= limit, f"STR{fid} exceeds RAM limit"
-                if fid in gfx_files and len(orig) > base:
+                if fid in sub_scenes:
+                    assert leaf[:subs.SCENE_MARK] == orig[:subs.SCENE_MARK].ljust(subs.SCENE_MARK, b"\0")
+                else:
+                    assert leaf[:tbl_off] == orig[:tbl_off]
+                if len(orig) > base:
                     o_ent = struct.unpack_from(f"<{count}I", orig, tbl_off)
                     n_ent = struct.unpack_from(f"<{count}I", leaf, tbl_off)
                     n = next((i for i in range(1, count) if o_ent[i] == 0), count)
@@ -149,10 +203,38 @@ def test_str_d_leaves_and_offset_tables(built):
                     for k in range(n):
                         oa, na = base + o_ent[k], base + n_ent[k]
                         if orig[oa:oa + 3] == b"FEY":
-                            assert len(fey.decompress(leaf, na)[0]) == len(fey.decompress(orig, oa)[0])
+                            o_blk, n_blk = oa, na
                         elif orig[oa + 0x200:oa + 0x203] == b"FEY":
                             assert leaf[na:na + 0x200] == orig[oa:oa + 0x200]
-                            assert len(fey.decompress(leaf, na + 0x200)[0]) == len(fey.decompress(orig, oa + 0x200)[0])
+                            o_blk, n_blk = oa + 0x200, na + 0x200
+                        else:
+                            continue
+                        old_u, _ = fey.decompress(orig, o_blk)
+                        new_u, _ = fey.decompress(leaf, n_blk)
+                        if (fid, o_blk) in fey_ranges:
+                            u_errs, _ = romdiff.check(old_u, new_u, fey_ranges[(fid, o_blk)], [])
+                            assert u_errs == [], f"STR{fid}@{o_blk:#x}: {u_errs[:5]}"
+                        else:
+                            assert new_u == old_u, f"STR{fid}@{o_blk:#x} changed unexpectedly"
+            elif fid in sub_scenes and fid not in gfx_files:
+                if leaf != orig:
+                    tag, sub_off, sub_size = struct.unpack_from("<4sII", leaf, subs.SCENE_MARK)
+                    assert tag == b"SUBS" and sub_off + sub_size <= len(leaf) and not any(leaf[sub_off + sub_size:])
+                    assert leaf[:subs.SCENE_MARK] == orig[:subs.SCENE_MARK].ljust(subs.SCENE_MARK, b"\0")
+            else:
+                # Raw file or non-table FEY file (e.g. STR2002, STR2003, STR3001, STR6999, STR8000, etc.)
+                allowed = list(raw_ranges.get(fid, []))
+                fey_blocks = {q: r for (f, q), r in fey_ranges.items() if f == fid}
+                for q in fey_blocks:
+                    _, end = fey.decompress(orig, q)
+                    allowed.append(range(q, end))
+                errs, _ = romdiff.check(orig, leaf, allowed, [])
+                assert errs == [], f"STR{fid}: {errs[:5]}"
+                for q, ranges in fey_blocks.items():
+                    old_u, _ = fey.decompress(orig, q)
+                    new_u, _ = fey.decompress(leaf, q)
+                    u_errs, _ = romdiff.check(old_u, new_u, ranges, [])
+                    assert u_errs == [], f"STR{fid}@{q:#x}: {u_errs[:5]}"
 
 
 def test_all_english_pictures_and_cast_bounds(built):
@@ -163,26 +245,38 @@ def test_all_english_pictures_and_cast_bounds(built):
         arr = np.asarray(Image.open(p).convert("RGB"))
         ys = np.flatnonzero((arr != gfx.CLEAR).any(-1).any(1))
         assert ys.size and ys[-1] < 90, f"{p.name} reaches row {ys[-1]}"
-    # Spot-check that representative English graphics landed in the built disc files
+
+    # Verify EVERY redrawn English picture (all 199 + 5 preview copies) landed identically to gfx.from_rgb()
     new_exe = built[1][build.EXE_NAME[1]]
     str_files = {}
     for disc in (2, 1):
         str_d = built[disc]["STR.D"]
         for fid, (off, size) in discdata.str_dir(disc, new_exe).items():
             str_files[fid] = str_d[off:off + size]
-    orig_files, orig_bg, orig_bd = gfx.original()
-    for s in ("STR102", "STR711", "STR2000@fff0", "STR2000@3c795", "STR2003", "STR4010", "BG85", "BD@600",
-              "STR3001@c", "STR8000@a", "STR9999@a", "STR5001", "STR116", "STR213"):
+    orig_files, _, orig_bd = gfx.original()
+    en_pngs = sorted((ROOT / "work/gfx/en").glob("*.png"))
+    assert len(en_pngs) == 199
+
+    checked = {}
+    for path in en_pngs:
+        s = path.stem
         orig_pic = gfx.picture(s)
-        depth, parts = gfx.pieces(s, orig_files, orig_bd)
-        # For STR2000@3c795, resolve its new offset through STR2000's offset table
-        if s == "STR2000@3c795":
-            o_ent = struct.unpack_from("<64I", orig_files[2000], 0xE000)
-            n_ent = struct.unpack_from("<64I", str_files[2000], 0xE000)
-            idx = o_ent.index(0x3C795 - 0xE100)
-            parts = [gfx.Piece(2000, 0xE100 + n_ent[idx], 0, 160, 32)]
-        new_img = np.concatenate([gfx.pixels(p, depth, str_files, built[1]["BG.D"], built[1]["B.D"]) for p in parts], 1)
-        assert not (new_img == orig_pic.img).all(), f"{s} did not change in built files"
+        want = gfx.from_rgb(orig_pic, np.asarray(Image.open(path).convert("RGB")))
+        targets = [(s, orig_pic.depth, orig_pic.pieces)]
+        if s == "STR116":
+            targets += [(p, *gfx.pieces(p, orig_files, orig_bd)) for p in sorted(gfx.PREVIEWS)]
+        for name, depth, parts in targets:
+            resolved = [
+                gfx.Piece(p.file, resolve_offset(p.file, p.at, orig_files, str_files) if isinstance(p.file, int) else p.at,
+                          p.start, p.width, p.rows, p.stride)
+                for p in parts
+            ]
+            got = np.concatenate([gfx.pixels(p, depth, str_files, built[1]["BG.D"], built[1]["B.D"]) for p in resolved], 1)
+            assert np.array_equal(got, want), f"{name} in built disc does not match work/gfx/en/{s}.png"
+            checked[name] = got
+
+    # STR3001@i (format-card messages in title/menus) shares its 112 rows and palette with STR2005
+    assert np.array_equal(checked["STR3001@i"], checked["STR2005"][:112]), "STR3001@i differs from STR2005 on shared rows"
 
 
 def test_polish_fully_ticked():

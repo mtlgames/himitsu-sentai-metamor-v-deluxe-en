@@ -251,7 +251,9 @@ def palette(source, files, bd):
         n = int(name[2:])
         off = 0x3400 + (n - 1) * 512 if n < 85 else 0xDC00 + (n - 106) // 3 * 512
     elif re.match(r"STR3\d\d\d", source):
-        start = 58368 if at in ("", "a", "b") else 59392 if at in "cdefi" else 58880
+        if at == "i":
+            return files[2000][0x2400:0x2600]
+        start = 58368 if at in ("", "a", "b") else 59392 if at in "de" else 57856 if at == "f" else 58880
         return fey.decompress(files[3001], 0)[0][start:start + 512]
     elif at and fid_of(source) < 1000:
         b, fid = files[fid_of(source)], fid_of(source)

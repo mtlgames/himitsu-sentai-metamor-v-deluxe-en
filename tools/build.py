@@ -91,11 +91,36 @@ def save_title(exe, text):
     return exe[:at] + new.ljust(len(old), b"\0") + exe[at + len(old):]
 
 
+def log_exe_writes(orig, new, path):
+    """Write every in-place EXE change in romdiff.py --writes format (OFFSET ORIG_HEX NEW_HEX writer)."""
+    base = discdata.EXE_BASE
+    regions = [
+        (0x1C, 0x20, "exe_header_size"),
+        (0x26D4, 0x26D4 + 42, "save_title"),
+        *((addr - base, addr - base + n * 12, f"str_dir_d{disc}") for disc, (addr, n) in discdata.STR_DIR.items()),
+        *((at - base, at - base + size, name) for at, size, name in (
+            (0x80016190, 4, "hook_title"), (0x8002335C, 8, "hook_load"), (0x80030DFC, 4, "hook_story"),
+            (0x800363B4, 4, "hook_film"), (0x80038428, 8, "hook_voice_start"), (0x80038940, 8, "hook_film_start"),
+            (0x8001B088, 4, "load_ep_w"), (0x8001B10C, 4, "load_ep_dx"), (0x8001B118, 8, "load_ep_dw"),
+            (0x8001B138, 8, "load_ep_col"), (0x8001B154, 4, "load_ep_end_col"), (0x8001B160, 4, "load_ep_end_x"),
+            (0x8001B180, 4, "load_ep_end_v"), (0x8002C308, 4, "save_ep_w"), (0x8002C334, 4, "save_ep_dw"),
+            (0x8002C34C, 4, "save_ep_dx"), (0x8002C368, 4, "save_ep_shift"), (0x8002C370, 4, "save_ep_col"),
+            (0x8002C378, 16, "save_ep_end"),
+        )),
+    ]
+    lines = ["# EXE in-place writes (romdiff.py --writes format)"]
+    for lo, hi, name in sorted(regions):
+        if orig[lo:hi] != new[lo:hi]:
+            lines.append(f"{lo:06X} {orig[lo:hi].hex()} {new[lo:hi].hex()} {name}")
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+
+
 def edit(kind):
     """{disc: {file name: new bytes}}"""
     rows = subs.script()
     sub = subs.Subs(subs.marker(rows) if kind == "marker" else rows)
-    exe, new = discdata.exe(), {}
+    orig_exe = discdata.exe()
+    exe, new = orig_exe, {}
     old = {disc: discdata.str_files(disc) for disc in DISCS}
     pictures, shared = {}, {}
     if kind == "marker":
@@ -115,6 +140,7 @@ def edit(kind):
         exe = save_title(exe, title)
     work = ROOT / f"work/asm_{kind}"
     exe = assemble(exe, sub.resident, work)
+    log_exe_writes(orig_exe, exe, work / "exe_writes.txt")
     (work / "clips").mkdir(exist_ok=True)
     for name, data in sub.pages.items():  # for warp.lua's clip viewer
         if name.isdigit():

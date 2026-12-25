@@ -283,9 +283,11 @@ def save_menu(img, t, source):
     for k, n in enumerate((22, 23, 24, 25)):
         grain(img, 137, 168 + 12 * k, 240, 180 + 12 * k, sample=BOARD)
         put(img, t[n], 140, 238, 177 + 12 * k, size=13)
-    for n, x0, x1, y in ((26, 0, 200, 216), (27, 0, 200, 228), (28, 200, 248, 216), (6, 200, 224, 228)):
+    for n, x0, x1, y in ((26, 0, 200, 216), (27, 0, 200, 228), (28, 200, 248, 216)):
         grain(img, x0, y, x1, y + 12, sample=BOARD)
         put(img, t[n], x0 + 1, x1 - 1, y + 9, size=13)
+    grain(img, 200, 228, 224, 240, sample=BOARD)
+    put(img, t[6], 201, 223, 236, size=11)
 
 
 def format_card(img, t, source):
@@ -381,18 +383,19 @@ def headings(img, t, source):
     t = script()["STR3001"]
     part = source[-1]
     if part == "c":
-        wipe(img, [(29, 19), (76, 19), (76, 36), (29, 36)], lambda r, g, b: (r + g + b < 200) | (r > 190) & (b > 170), 3, 2)
-        put(img, script()["STR2002"][7], 26, 80, 32, size=17, ink=(236, 210, 220))
-        grain(img, 68, 41, 230, 55, 60, (90, 28, 250, 40))
-        put(img, t[4], 40, 250, 54, ROUND, 14, ink=(236, 210, 220))
-        grain(img, 123, 172, 224, 187, 60, (90, 28, 250, 40))
-        put(img, t[5].split(": ")[1].capitalize(), 126, 224, 183, size=15, ink=(236, 210, 220), align="l")
+        cork = (110, 28, 250, 40)
+        wipe(img, [(29, 19), (76, 19), (76, 36), (29, 36)], lambda r, g, b: (r < 120) | (g > 150) & (b > 150), 3, 2)
+        put(img, script()["STR2002"][7], 26, 80, 32, size=17)
+        grain(img, 66, 40, 230, 56, 26, cork)
+        put(img, t[4], 40, 250, 54, ROUND, 14)
+        grain(img, 120, 171, 224, 187, 26, cork)
+        put(img, t[5].split(": ")[1].capitalize(), 126, 224, 183, size=15, align="l")
         a, b = (s.split(": ")[1].capitalize() for s in t[6].split(" / "))
         cross = img[191:206, 193:208].copy()
-        grain(img, 98, 189, 248, 206, 60, (90, 28, 250, 40))
-        put(img, a, 100, 126, 200, size=15, ink=(236, 210, 220), align="l")
+        grain(img, 96, 188, 248, 206, 26, cork)
+        put(img, a, 100, 126, 200, size=15, align="l")
         img[191:206, 140:155] = cross
-        put(img, f"{b} (while stopped)", 157, 250, 200, size=15, ink=(236, 210, 220), align="l")
+        put(img, f"{b} (while stopped)", 157, 250, 200, size=15, align="l")
     else:
         box = np.s_[14:40, 96:226]
         v = img[box]
@@ -602,7 +605,7 @@ CARDS = {  # source: (coloured words, their colours, text rows as (top, bottom, 
     "BG97": ("Yellow", [(247, 189, 57)], [(34, 58, 90), (80, 122, 230), (138, 180, 246)]),
     "BG100": ("Victory in Five Colors", [(255, 82, 90), (66, 107, 239), (247, 198, 74), (82, 107, 74), (173, 107, 247)],
               [(34, 58, 90), (70, 112, 242), (114, 158, 238), (162, 204, 170)]),
-    "BG103": ("Silver", [(140, 140, 140)], [(34, 58, 96), (70, 112, 222), (114, 158, 208), (162, 204, 248)])}
+    "BG103": ("Silver", [(140, 140, 140)], [(34, 58, 96), (70, 112, 221), (114, 158, 208), (162, 204, 243)])}
 INK = (49, 49, 49)
 
 
@@ -623,6 +626,11 @@ def title_card(img, t, source):
         cover[3:, 3:] |= cover[:-3, :-3]           # the shadow
         mask[top:bottom, 10:right] |= cover.astype(bool)
     heal(img, mask)
+    patch = ROOT / "gfx/patches" / f"{source}.png"
+    if patch.exists():
+        rgba = np.asarray(Image.open(patch).convert("RGBA"), float)
+        a = rgba[..., 3:4] / 255
+        img[:] = img * (1 - a) + rgba[..., :3] * a
     size, most = 27, 226
     lines = []
     for n in sorted(t)[1:]:
@@ -922,8 +930,9 @@ def draw(source):
 
 def stamp():
     h = hashlib.sha1()
-    files = [Path(__file__), Path(gfx.__file__), *sorted((ROOT / "script/graphics").glob("*.tsv")),
-             *sorted((ROOT / "fonts").glob("*.ttf"))]
+    files = [Path(__file__), Path(gfx.__file__), Path(gfx.gfxdump.__file__), Path(gfx.fey.__file__),
+             Path(transcript.__file__), *sorted((ROOT / "script/graphics").glob("*.tsv")),
+             *sorted((ROOT / "fonts").glob("*.ttf")), *sorted((ROOT / "gfx/patches").glob("*.png"))]
     for p in files:
         h.update(p.read_bytes().replace(b"\r\n", b"\n"))
     return h.hexdigest()

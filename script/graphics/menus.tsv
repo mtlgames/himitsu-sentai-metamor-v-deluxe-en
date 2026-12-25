@@ -47,7 +47,7 @@ STR2003_18	初期化されていません。	is not formatted.
 STR2003_19	メモリーカードの	The memory card
 STR2003_20	容量がいっぱいです。	is full.
 STR2003_21	（最低1ブロック必要）	(1 free block needed)
-STR2003_22	ロードします。	Loading.
+STR2003_22	ロードします。	Load?
 STR2003_23	ロードしました。	Loaded.
 STR2003_24	セーブしますか？	Save?
 STR2003_25	上書きしますか？	Overwrite?

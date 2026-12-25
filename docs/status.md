@@ -18,8 +18,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`tools/debug/regen.py --marker`, states in `work/states_marker/`).
   - Width gate: `docs/boxes.tsv` has the room of every kind of text, `python -X utf8 tools/boxtext.py` checks it.
   - One-command check (`python -X utf8 tools/check.py`): runs `batches.py lint` (8,991 entries, 0 problems), `boxtext.py` (0
-    problems), and all pytest suites including `tests/test_build.py` (`tools/romdiff.py` on EXE/BG.D/B.D, hook branch-target
-    safety, STR.D leaf/offset-table integrity, graphics landing + cast caption top-90-row bounds, `docs/polish.md` fully ticked).
+    problems), and all pytest suites including `tests/test_build.py` (`tools/romdiff.py` with EXE write log `work/asm_en/exe_writes.txt`
+    plus piece-exact BG.D and unpacked B.D checks, hook branch-target safety, STR.D content-level leaf/offset-table integrity,
+    full 199+5 English picture pixel verification + `STR3001@i == STR2005` parity + cast caption top-90-row bounds, `docs/polish.md`
+    fully ticked).
+  - Phase 7 review fixes: fixed `STR3001@c` (palette 58880) and `STR3001@i` (`STR2005` palette) + `headings()` colour wipe;
+    committed hand-repaired RGBA patches in `gfx/patches/` for episode title cards (`BG85`, `BG88`, `BG91`, `BG97`, `BG100`, `BG103`);
+    changed `STR2003_22` to "Load?", raised `STR2003_06` "Page" so `g` is unclipped, expanded `STR4040_06` to "Best subject:",
+    moved title-screen subtitle to row 206 above the copyright lines, and added `gfxdump.py`/`fey.py`/`transcript.py`/`gfx/patches/`
+    to `letter.stamp()`.
   - Both English discs pass `emu.py --smoke` and `tools/debug/regen.py` (315/315 disc 1 + 214/214 disc 2, including all 4 edited
     saves; fresh English savestates in `work/states/d1` and `d2`).
 - **The script (all English, every chapter reviewed `ok`):**

@@ -15,6 +15,7 @@ VOICE_START  equ 0x458           ; first sector of the clip
 VOICE_NOW    equ 0x488           ; sector under the head
 FILM_FRAME   equ 0x4C8           ; frame number from the movie sector header, from 1; 0 = still seeking
 LABEL_ON     equ 0x80073EF5      ; story: a place name, keyword message or choice label is on rows 168-183
+TITLE_STATE  equ 0x80073D75      ; title mode: 0..8 = title screen (PRESS START BUTTON + copyright), 10+ = menus
 
 DrawOTag     equ 0x8003F8EC
 LoadImage    equ 0x8003F5A4
@@ -22,6 +23,7 @@ LoadStrips   equ 0x8003AAB4      ; copies the decoded film frame to the back buf
 
 LINE_ROWS    equ 15
 STORY_BOTTOM equ 184             ; the story picture ends there; names and hearts below
+TITLE_BOTTOM equ 206             ; title screen: between PRESS START BUTTON and the copyright lines
 OTHER_BOTTOM equ 226
 FILM_KEY     equ 0x4000          ; film ids share the key space with clip ids (1001-8403)
 
@@ -113,6 +115,12 @@ packet_lines:
 ; ---------------------------------------------------------------- code: nothing from here on is ever written
 
 hook_title:
+    lui   a1, hi(TITLE_STATE)
+    lbu   a1, lo(TITLE_STATE)(a1)
+    nop
+    sltiu a1, a1, 9              ; title screen (before menu): above the copyright lines
+    bnez  a1, flip
+    li    a1, TITLE_BOTTOM       ; delay slot
     b     flip
     li    a1, OTHER_BOTTOM       ; delay slot
 hook_story:
