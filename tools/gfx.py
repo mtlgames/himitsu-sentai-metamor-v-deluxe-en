@@ -3,14 +3,21 @@
 A source is the part of a script/graphics id before its line number: STR2000@3c0f3 = FEY block at 0x3C0F3 of STR.D file
 2000, STR102 = the 120x16 plate block of scene 102, STR2002 = the whole raw file, BG85 = BG.D slot 85, BD@8e00 = B.D block.
 Layouts: docs/re/graphics.md.
+
+    python -X utf8 tools/gfx.py [OUT]     the Japanese pictures as OUT/SOURCE.png (work/gfx/ja)
+The build puts every gfx/en/SOURCE.png in place of its picture (english()): same size, any colours, each changed pixel
+gets the nearest colour the picture has.
 """
 import hashlib
 import os
 import re
 import sys
+from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 
 sys.path.append(str(Path(__file__).resolve().parent))
 import discdata  # noqa: E402
@@ -19,15 +26,29 @@ import gfxdump  # noqa: E402
 import subfont  # noqa: E402
 import transcript  # noqa: E402
 
+CLEAR = (255, 0, 255)  # how a see-through pixel looks in the PNGs, and what to paint where there should be nothing
 PLATE = 120 * 16
 SLOT = 0x10000  # BG.D
 # pixels a row, by file or by source; the other raw files are 256, the other blocks are guessed
 WIDTH = {2000: 160, 2005: 152, 9999: 128, 3001: 256, "STR2000@e100": 256, "STR2000@4193d": 144,
-         **dict.fromkeys(range(1001, 1008), 72), **dict.fromkeys(range(1011, 1018), 176), **dict.fromkeys(range(3010, 3014), 224)}
+         **dict.fromkeys(range(1001, 1008), 216), **dict.fromkeys(range(1011, 1018), 176), **dict.fromkeys(range(3010, 3014), 224)}
 BD_LABELS = 176  # B.D blocks: 256 a row, then attack names 176 wide from byte 95 x 256 (block 0x600) or 350 x 256
 
 
 PREVIEWS = {f"STR{n}" for n in (213, 315, 416, 515, 722)}  # the same picture as STR116, which has the row
+
+
+# STR3001 is one block of several pictures, read off video memory: name: [(first byte, width, rows), side by side ..]
+SHEETS = {"a": [(0, 180, 256)], "b": [(59904, 70, 240)], "c": [(76704, 256, 256)], "d": [(142240, 256, 256)],
+          "e": [(207776, 256, 256)], "f": [(273312, 256, 256)],
+          "g": [(338848, 60, 240), (353248, 60, 240), (367648, 60, 240), (382048, 70, 240)], "h": [(398848, 256, 256)],
+          "i": [(464384, 152, 112)]}
+
+
+def pictures():
+    """sources() as the names of PNGs"""
+    return sorted({n for s in sources() for n in ([f"STR3001@{k}" for k in SHEETS] if s == "STR3001" else [s])}
+                  - PREVIEWS - {"MET"})
 
 
 def sources():
@@ -110,6 +131,218 @@ def mark4(data, name, width):
     return (v[::2] | v[1::2] << 4).astype(np.uint8).tobytes()
 
 
+unpack = lru_cache(256)(fey.decompress)  # (file bytes, offset) -> (data, end)
+
+
+@dataclass
+class Piece:
+    """a rectangle of pixels in one file: `at` = its FEY block or None, `start` = first byte in the unpacked data"""
+    file: object        # STR.D file id, "BG" or "BD"
+    at: int | None
+    start: int
+    width: int
+    rows: int
+    stride: int = 0     # pixels from one row to the next, if not `width`
+
+
+@dataclass
+class Picture:
+    source: str
+    depth: int          # 15 = direct colour, else bits an index
+    img: np.ndarray     # rows x width of colours or indexes, the pieces side by side
+    pieces: list
+    pal: np.ndarray | None  # colour of each index, None = not known: shown as grey, index = brightness
+
+
+def pieces(source, files, bd):
+    """(depth, [Piece ..])"""
+    name, _, at = source.partition("@")
+    if name.startswith("BG"):
+        n = int(name[2:])
+        if n < 85:
+            return 8, [Piece("BG", None, (n - 1) * SLOT, 256, 256)]
+        n -= (n - 85) % 3
+        if n in (106, 109):
+            return 8, [Piece("BG", None, (n - 1) * SLOT, 256, 240)]
+        # the last slot holds rows of 64 pixels, or the left half of rows of 128
+        half = any(original()[1][(n + 1) * SLOT + 0x7800:(n + 2) * SLOT])
+        return 15, [Piece("BG", None, (n - 1 + i) * SLOT, 128, 240) for i in (0, 1)] + [
+            Piece("BG", None, (n + 1) * SLOT, 64, 240, 128 if half else 0)]
+    if name == "BD":
+        p = int(at, 16)
+        start, rows = (22816, 266) if p == 0x600 else (90112, 120)
+        return 8, [Piece("BD", p, start, BD_LABELS, rows)]
+    if name == "STR3001":
+        return 8, [Piece(3001, 0, start, w, rows) for start, w, rows in SHEETS[at]]
+    fid = fid_of(source)
+    b = files[fid]
+    if 4000 <= fid < 5000 or fid == 5001:
+        return 15, [Piece(fid + i, None, 0, w, 240) for i, w in enumerate((128, 128, 64))]
+    if fid == 5004:
+        rows = min(len(files[fid + i]) // 2 // w for i, w in enumerate((128, 104)))
+        return 15, [Piece(fid + i, None, 0, w, rows) for i, w in enumerate((128, 104))]
+    if fid == 8000:
+        return 4, [Piece(fid, None, 32, 256, (len(b) - 32) // 128)]
+    if fid == 6001:
+        return 8, [Piece(fid, None, 0, 256, 300)]
+    if not at and fid < 1000:
+        for p, d in gfxdump.blocks(b):
+            if len(d) == 264 * 50 * 2:
+                return 15, [Piece(fid, p, 0, 264, 50)]
+        p = next(m.start() for m in re.finditer(b"FEY[\x01\x02]" + re.escape(PLATE.to_bytes(4, "little")), b))
+    elif at or b[:3] == b"FEY":
+        p = int(at or "0", 16)
+    else:
+        w = WIDTH.get(fid, 256)
+        return 8, [Piece(fid, None, 0, w, len(b) // w)]
+    data, _ = fey.decompress(b, p)
+    w = 120 if len(data) == PLATE else (credit_width(data) if fid == 6999 else
+                                        WIDTH.get(source) or WIDTH.get(fid) or gfxdump.guess_width(data))
+    return 8, [Piece(fid, p, 0, w, len(data) // w)]
+
+
+def palette(source, files, bd):
+    """256 colours as bytes, None if not known. Places found with tools/debug/findpal.py."""
+    name, _, at = source.partition("@")
+    fid, off = 2000, None
+    if name == "BD" or re.fullmatch(r"STR101\d", source):
+        return bd[0x200:0x400]
+    if name.startswith("BG"):
+        n = int(name[2:])
+        off = 0x3400 + (n - 1) * 512 if n < 85 else 0xDC00 + (n - 106) // 3 * 512
+    elif re.match(r"STR3\d\d\d", source):
+        start = 58368 if at in ("", "a", "b") else 59392 if at in "cdefi" else 58880
+        return fey.decompress(files[3001], 0)[0][start:start + 512]
+    elif at and fid_of(source) < 1000:
+        b, fid = files[fid_of(source)], fid_of(source)
+        off = next(q for q in sorted((q for q, _ in gfxdump.blocks(b) if q <= int(at, 16)), reverse=True)
+                   if gfxdump.looks_like_palette(b[max(0, q - 512):q])) - 512
+    elif source == "STR6001":
+        fid, off = 6000, 0
+    elif source != "STR9999":
+        off = {"STR6999": 512, "STR2002": 0x2200, "STR2003": 0x2400, "STR2005": 0x2400}.get(name, 0)
+        if name == "STR2000" and at != "e100":
+            off = 0x2600 if at == "4193d" else 0x1E00
+    return None if off is None else files[fid][off:off + 512]
+
+
+def fid_of(source):
+    return int(source[3:].partition("@")[0])
+
+
+def credit_width(data):
+    """credits blocks are 90 to 256 wide: the width at which neighbouring rows agree best"""
+    v = np.frombuffer(data, np.uint8)
+    return min((w for w in range(90, 257, 2) if len(v) % w == 0), key=lambda w: (v[w:] != v[:-w]).mean())
+
+
+def pixels(piece, depth, files, bg, bd):
+    b = {"BG": bg, "BD": bd}.get(piece.file) or files[piece.file]
+    data = b if piece.at is None else unpack(b, piece.at)[0]
+    if depth == 15:
+        stride = piece.stride or piece.width
+        n = piece.rows * stride
+        return np.frombuffer(data, "<u2", n, piece.start).reshape(piece.rows, stride)[:, :piece.width]
+    if depth == 4:
+        v = np.frombuffer(data, np.uint8, piece.rows * piece.width // 2, piece.start)
+        return np.stack([v & 15, v >> 4], 1).reshape(piece.rows, piece.width)
+    return np.frombuffer(data, np.uint8, piece.rows * piece.width, piece.start).reshape(piece.rows, piece.width)
+
+
+@lru_cache(1)
+def original():
+    """({file id: bytes} of both discs, BG.D, B.D)"""
+    return (discdata.str_files(2) | discdata.str_files(1), *((discdata.tree(1) / n).read_bytes() for n in ("BG.D", "B.D")))
+
+
+def picture(source):
+    """the Japanese picture of one of pictures()"""
+    files, bg, bd = original()
+    depth, parts = pieces(source, files, bd)
+    img = np.concatenate([pixels(p, depth, files, bg, bd) for p in parts], 1)
+    raw = {4: files[8000][:32], 15: None}.get(depth, 0)
+    raw = palette(source, files, bd) if raw == 0 else raw
+    colours = None
+    if raw:
+        colours = gfxdump.rgb15(raw)
+        colours[np.frombuffer(raw, "<u2") == 0] = CLEAR
+    return Picture(source, depth, img, parts, colours)
+
+
+def to_rgb(pic):
+    if pic.depth == 15:
+        return gfxdump.rgb15(pic.img.astype("<u2").tobytes()).reshape(*pic.img.shape, 3)
+    return (gfxdump.GREY if pic.pal is None else pic.pal)[pic.img]
+
+
+def from_rgb(pic, rgb):
+    """native pixels of an English picture: whatever still has the Japanese picture's colour keeps its value"""
+    if rgb.shape != (*pic.img.shape, 3):
+        raise ValueError(f"{pic.source}: {rgb.shape[1]}x{rgb.shape[0]}, must be {pic.img.shape[1]}x{pic.img.shape[0]}")
+    new, changed = pic.img.copy(), (rgb != to_rgb(pic)).any(-1)
+    want = rgb[changed].astype(int)
+    if pic.depth == 15:
+        r, g, b = ((want + 4) * 31 // 255).clip(0, 31).T
+        new[changed] = (r | g << 5 | b << 10) | 0x8000 & int(np.median(pic.img)) | (r | g | b == 0) * 0x8000
+        return new
+    pal = (gfxdump.GREY if pic.pal is None else pic.pal).astype(int)
+    used = np.unique(pic.img)                    # only indexes the picture uses already: others may be animated or unset
+    clear = (pal[used] == CLEAR).all(1)
+    colours, back = np.unique(want, axis=0, return_inverse=True)
+    near = [used[(((pal[used] - c) ** 2).sum(1) + (clear & (c != CLEAR).any()) * (1 << 20)).argmin()] for c in colours]
+    new[changed] = np.array(near, new.dtype)[back.reshape(-1)] if len(colours) else 0
+    return new
+
+
+def english(files, bg, bd):
+    """({changed file id: bytes}, BG.D, B.D) with every picture of gfx/en/ in place of the Japanese one"""
+    out, bg = {}, bytearray(bg)
+    for path in sorted((discdata.ROOT / "gfx/en").glob("*.png")):
+        pic = picture(path.stem)
+        new = from_rgb(pic, np.asarray(Image.open(path).convert("RGB")))
+        targets = [pic.pieces]
+        if path.stem == "STR116":
+            targets += [pieces(s, files, bd)[1] for s in sorted(PREVIEWS)]
+        for parts in targets:
+            x = 0
+            for p in parts:
+                v, x = new[:, x:x + p.width], x + p.width
+                if pic.depth == 4:
+                    v = v.reshape(-1, 2)
+                    v = v[:, 0] | v[:, 1] << 4
+                raw = v.astype("<u2" if pic.depth == 15 else np.uint8).tobytes()
+                if p.stride:
+                    for y in range(p.rows):
+                        o = p.start + y * p.stride * 2
+                        bg[o:o + p.width * 2] = raw[y * p.width * 2:(y + 1) * p.width * 2]
+                    continue
+                if p.file == "BG":
+                    bg[p.start:p.start + len(raw)] = raw
+                    continue
+                b = bd if p.file == "BD" else out.get(p.file, files.get(p.file))
+                if p.at is None:
+                    b = b[:p.start] + raw + b[p.start + len(raw):]
+                else:
+                    old, _ = fey.decompress(b, p.at)
+                    data = old[:p.start] + raw + old[p.start + len(raw):]
+                    # a plate can be in its scene more than once
+                    twins = [q for q, d in gfxdump.blocks(b) if d == old] if len(old) == PLATE else [p.at]
+                    for q in twins:
+                        b = replace(b, q, data)
+                if p.file == "BD":
+                    bd = b
+                else:
+                    out[p.file] = b
+    return out, bytes(bg), bd
+
+
+def dump(out):
+    """the Japanese pictures as PNGs named by source, the base to draw the English on"""
+    Path(out).mkdir(parents=True, exist_ok=True)
+    for s in pictures():
+        Image.fromarray(to_rgb(picture(s)).astype(np.uint8)).save(Path(out) / f"{s}.png")
+
+
 def marker(files, bg, bd):
     """({changed file id: bytes}, BG.D, B.D) with every surveyed picture showing its own source name"""
     out, bg, blocked = {}, bytearray(bg), []
@@ -169,3 +402,7 @@ def marker(files, bg, bd):
     if blocked:
         raise ValueError("\n".join(blocked))
     return out, bytes(bg), bd
+
+
+if __name__ == "__main__":
+    dump(sys.argv[1] if len(sys.argv) > 1 else discdata.ROOT / "work/gfx/ja")

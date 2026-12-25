@@ -44,42 +44,40 @@ def _pairs(b, p, size):
             p += 1
         end = p + 2 + (b[p] << 8 | b[p + 1])
         p += 2
-        stack = []
-        while stack or p < end:
-            if stack:
-                c = stack.pop()
-            else:
-                c = b[p]
-                p += 1
-            if left[c] == c:
-                out.append(c)
-            else:
-                stack += (right[c], left[c])
+        full = {}
+
+        def expand(c):
+            if c not in full:
+                full[c] = bytes((c,)) if left[c] == c else expand(left[c]) + expand(right[c])
+            return full[c]
+        out += b"".join(map(expand, b[p:end]))
+        p = end
     if len(out) != size:
         raise ValueError(f"size {len(out)}, header says {size}")
     return bytes(out), p
 
 
 def _lzss(b, p, size):
-    ring, r, out = bytearray(0x1000), 0xFEE, bytearray()
+    out = bytearray(0x1000)     # the empty 4 KB window, then the data; the game's window starts to fill at 0xFEE
+    end = size + 0x1000
     while True:
         flags = b[p]
         p += 1
         for bit in range(8):
             if flags >> bit & 1:
-                run = b[p:p + 1]
+                out.append(b[p])
                 p += 1
-                src = None
             else:
                 src, n = b[p] | (b[p + 1] & 0xF0) << 4, (b[p + 1] & 15) + 3
                 p += 2
-            for k in range(1 if src is None else n):
-                c = run[0] if src is None else ring[(src + k) & 0xFFF]
-                out.append(c)
-                ring[r] = c
-                r = (r + 1) & 0xFFF
-                if len(out) == size:
-                    return bytes(out), p
+                back = (0xFEE + len(out) - src) & 0xFFF or 0x1000
+                at = len(out) - back
+                if back >= n:
+                    out += out[at:at + n]
+                else:
+                    out += (out[at:] * n)[:n]
+            if len(out) >= end:
+                return bytes(out[0x1000:end]), p
 
 
 def _pair_block(block):

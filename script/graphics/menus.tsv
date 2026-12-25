@@ -1,143 +1,143 @@
 id	ja	en
-STR3001_01	ひみつ戦隊メタモルV	
-STR3001_02	★デラックス★	
-STR3001_03	メタモル図鑑	
-STR3001_04	メタモルV音楽集	
-STR3001_05	○ボタンで演奏開始	
-STR3001_06	×で停止／停止中に×で終了	
-STR2002_01	ステレオ	
-STR2002_02	モノラル	
-STR2002_03	左右で選択	
-STR2002_04	○ボタンで決定	
-STR2002_05	振動 ON	
-STR2002_06	振動 OFF	
-STR2002_07	音楽集	
+STR3001_01	ひみつ戦隊メタモルV	Himitsu Sentai Metamor V
+STR3001_02	★デラックス★	*Deluxe*
+STR3001_03	メタモル図鑑	Metamor Profiles
+STR3001_04	メタモルV音楽集	Metamor V Music Collection
+STR3001_05	○ボタンで演奏開始	O button: play
+STR3001_06	×で停止／停止中に×で終了	X: stop / X while stopped: exit
+STR2002_01	ステレオ	Stereo
+STR2002_02	モノラル	Mono
+STR2002_03	左右で選択	Left/right: select
+STR2002_04	○ボタンで決定	O button: confirm
+STR2002_05	振動 ON	Vibration ON
+STR2002_06	振動 OFF	Vibration OFF
+STR2002_07	音楽集	Music
 STR2002_08	？？？	
-STR2002_09	サウンド	
-STR2002_10	メタモル図鑑	
-STR2002_11	カーソル	
-STR2002_12	ロード	
-STR2002_13	はじめから	
-STR2002_14	メタモルランド	
-STR2002_15	ショック	
-STR2002_16	キーワード	
-STR2002_17	セーブ	
-STR2002_18	演奏中♪	
-STR2002_19	準備中	
-STR2002_20	停止中	
+STR2002_09	サウンド	Sound
+STR2002_10	メタモル図鑑	Metamor Profiles
+STR2002_11	カーソル	Cursor
+STR2002_12	ロード	Load
+STR2002_13	はじめから	New Game
+STR2002_14	メタモルランド	Metamor Land
+STR2002_15	ショック	Vibration
+STR2002_16	キーワード	Keywords
+STR2002_17	セーブ	Save
+STR2002_18	演奏中♪	Playing ♪
+STR2002_19	準備中	Loading
+STR2002_20	停止中	Stopped
 STR2002_21	ﾍﾟｰｼﾞ	
-STR2003_01	第一二三四五六話	
-STR2003_02	特別篇	
-STR2003_03	未使用	
+STR2003_01	第一二三四五六話	Episode 123456
+STR2003_02	特別篇	Special
+STR2003_03	未使用	Unused
 STR2003_04	ｼｰﾝ	
 STR2003_05	ｾｰﾌﾞ	
 STR2003_06	ﾍﾟｰｼﾞ	
-STR2003_07	はい	
-STR2003_08	いいえ	
-STR2003_09	データが正しくありません	
-STR2003_10	セーブしました。	
-STR2003_11	メモリーカードが壊れています。	
-STR2003_12	正しいカードを接続して下さい。	
-STR2003_13	ﾒﾓﾘｰｶｰﾄﾞ差込口1にﾒﾓﾘｰｶｰﾄﾞが	
-STR2003_14	接続されていません。	
-STR2003_15	メモリーカードを	
-STR2003_16	チェックしています。	
-STR2003_17	メモリーカードが	
-STR2003_18	初期化されていません。	
-STR2003_19	メモリーカードの	
-STR2003_20	容量がいっぱいです。	
-STR2003_21	（最低1ブロック必要）	
-STR2003_22	ロードします。	
-STR2003_23	ロードしました。	
-STR2003_24	セーブしますか？	
-STR2003_25	上書きしますか？	
-STR2003_26	ロードするファイルを選んで下さい。	
-STR2003_27	セーブするファイルを選んで下さい。	
-STR2003_28	セーブ中	
-STR2005_01	メモリーカードが	
-STR2005_02	初期化されていません。	
-STR2005_03	初期化しますか？	
-STR2005_04	メモリーカード初期化中	
-STR2005_05	メモリーカードを	
-STR2005_06	初期化しました。	
-STR2005_07	初期化に失敗しました。	
-STR3010_01	その少女の名は…	
-STR3010_02	サブタイトル	
-STR3010_03	転校生	
-STR3010_04	緊張	
-STR3010_05	トラブルメーカー	
-STR3010_06	保健室 ★	
-STR3010_07	戸惑いの放課後	
-STR3010_08	黒の令嬢	
-STR3010_09	不審 1	
-STR3010_10	不審 2	
-STR3010_11	微笑みの時間	
-STR3010_12	変われぬ心	
-STR3011_01	宇宙貴族	
-STR3011_02	激者！シャトナー	
-STR3011_03	対決 1	
-STR3011_04	対決 2	
-STR3011_05	メタモルチェンジ	
-STR3011_06	ナイスな作戦たてちゃお！★	
-STR3011_07	対峙 ★	
-STR3011_08	アドニス皇帝	
-STR3011_09	二代目メタモルレッド	
-STR3011_10	主題歌アレンジ 1	
-STR3011_11	主題歌アレンジ1-S ★	
-STR3011_12	主題歌アレンジ 2	
-STR3012_01	主題歌アレンジ 3	
-STR3012_02	主題歌アレンジ ED用 ★	
-STR3012_03	副主題歌アレンジ	
-STR3012_04	副主題歌アレンジ ED用 ★	
-STR3012_05	転校生 ED用 ★	
-STR3012_06	終りよければすべてよし★	
-STR3012_07	メタモルVの使命	
-STR3012_08	説得	
-STR3012_09	けなげな決意 ★	
-STR3012_10	もえ子の初恋	
-STR3012_11	長官指令 ★	
-STR3012_12	銀河警察連邦 ★	
-STR3013_01	シャロン ★	
-STR3013_02	さよならのシャロン ★	
-STR3013_03	血と炎の赤	
-STR3013_04	五色のヒロイン	
-STR3013_05	大団円	
-STR3013_06	みんなを守るデカい奴 ★	
+STR2003_07	はい	Yes
+STR2003_08	いいえ	No
+STR2003_09	データが正しくありません	The data is not valid
+STR2003_10	セーブしました。	Saved.
+STR2003_11	メモリーカードが壊れています。	The memory card is damaged.
+STR2003_12	正しいカードを接続して下さい。	Please insert a working card.
+STR2003_13	ﾒﾓﾘｰｶｰﾄﾞ差込口1にﾒﾓﾘｰｶｰﾄﾞが	There is no memory card
+STR2003_14	接続されていません。	in MEMORY CARD slot 1.
+STR2003_15	メモリーカードを	Checking the
+STR2003_16	チェックしています。	memory card.
+STR2003_17	メモリーカードが	The memory card
+STR2003_18	初期化されていません。	is not formatted.
+STR2003_19	メモリーカードの	The memory card
+STR2003_20	容量がいっぱいです。	is full.
+STR2003_21	（最低1ブロック必要）	(1 free block needed)
+STR2003_22	ロードします。	Loading.
+STR2003_23	ロードしました。	Loaded.
+STR2003_24	セーブしますか？	Save?
+STR2003_25	上書きしますか？	Overwrite?
+STR2003_26	ロードするファイルを選んで下さい。	Choose a file to load.
+STR2003_27	セーブするファイルを選んで下さい。	Choose a file to save.
+STR2003_28	セーブ中	Saving
+STR2005_01	メモリーカードが	The memory card
+STR2005_02	初期化されていません。	is not formatted.
+STR2005_03	初期化しますか？	Format it?
+STR2005_04	メモリーカード初期化中	Formatting memory card
+STR2005_05	メモリーカードを	The memory card
+STR2005_06	初期化しました。	has been formatted.
+STR2005_07	初期化に失敗しました。	Formatting failed.
+STR3010_01	その少女の名は…	The Girl's Name Is...
+STR3010_02	サブタイトル	Episode Title
+STR3010_03	転校生	Transfer Student
+STR3010_04	緊張	Tension
+STR3010_05	トラブルメーカー	Troublemaker
+STR3010_06	保健室 ★	Infirmary *
+STR3010_07	戸惑いの放課後	Bewildered After School
+STR3010_08	黒の令嬢	The Lady in Black
+STR3010_09	不審 1	Suspicion 1
+STR3010_10	不審 2	Suspicion 2
+STR3010_11	微笑みの時間	Time for Smiles
+STR3010_12	変われぬ心	A Heart That Can't Change
+STR3011_01	宇宙貴族	Space Noble
+STR3011_02	激者！シャトナー	Gekisha! Shatner
+STR3011_03	対決 1	Showdown 1
+STR3011_04	対決 2	Showdown 2
+STR3011_05	メタモルチェンジ	Metamor Change
+STR3011_06	ナイスな作戦たてちゃお！★	Let's Make a Nice Plan! *
+STR3011_07	対峙 ★	Face to Face *
+STR3011_08	アドニス皇帝	Emperor Adonis
+STR3011_09	二代目メタモルレッド	The Second Metamor Red
+STR3011_10	主題歌アレンジ 1	Main Theme Arrange 1
+STR3011_11	主題歌アレンジ1-S ★	Main Theme Arrange 1-S *
+STR3011_12	主題歌アレンジ 2	Main Theme Arrange 2
+STR3012_01	主題歌アレンジ 3	Main Theme Arrange 3
+STR3012_02	主題歌アレンジ ED用 ★	Main Theme Arrange (Ending) *
+STR3012_03	副主題歌アレンジ	Second Theme Arrange
+STR3012_04	副主題歌アレンジ ED用 ★	Second Theme Arrange (Ending) *
+STR3012_05	転校生 ED用 ★	Transfer Student (Ending) *
+STR3012_06	終りよければすべてよし★	All's Well That Ends Well *
+STR3012_07	メタモルVの使命	The Duty of Metamor V
+STR3012_08	説得	Persuasion
+STR3012_09	けなげな決意 ★	A Brave Resolve *
+STR3012_10	もえ子の初恋	Moeko's First Love
+STR3012_11	長官指令 ★	Commander's Orders *
+STR3012_12	銀河警察連邦 ★	Galactic Police Federation *
+STR3013_01	シャロン ★	Sharon *
+STR3013_02	さよならのシャロン ★	Goodbye, Sharon *
+STR3013_03	血と炎の赤	Red of Blood and Flame
+STR3013_04	五色のヒロイン	Heroines in Five Colors
+STR3013_05	大団円	Grand Finale
+STR3013_06	みんなを守るデカい奴 ★	The Big Guy Who Protects Us All *
 STR3013_07	5 vs 1	
-STR3013_08	カラードジェネシス	
-STR3013_09	アイキャッチ 1	
-STR3013_10	アイキャッチ 2	
-STR3013_11	次回予告	
-STR3013_12	キャラクター名鑑のテーマ★	
-STR5001_01	DISCを入れ替えてね！	
-STR5004_01	DISC 1に入れ替えて	
-STR5004_02	○ボタンを押して下さい。	
-STR5004_03	DISCチェック中	
-STR5004_04	データロード中	
-STR5004_05	これは DISC 1ではありません。	
-STR5004_06	正しいDISCに入れ替えて	
-STR5004_07	○ボタンを押して下さい。	
-STR5004_08	DISCが入っていません。	
-STR5004_09	ディスクホルダーが	
-STR5004_10	開いています。	
-STR8000_01	メモリーカードが初期化されていないため、	
-STR8000_02	クリアデータがセーブできません。	
-STR8000_03	メモリーカードを初期化しますか？	
-STR8000_04	はい	
-STR8000_05	いいえ	
-STR8000_06	メモリーカードの容量がいっぱいです。	
-STR8000_07	クリアデータがセーブできません。	
-STR8000_08	（最低1ブロック必要）	
-STR8000_09	ﾒﾓﾘｰｶｰﾄﾞ差込口1にメモリーカードが	
-STR8000_10	ささっていないため、クリアデータが	
-STR8000_11	セーブできません。	
-STR8000_12	ﾒﾓﾘｰｶｰﾄﾞ差込口1にメモリーカードを	
-STR8000_13	さしてください。	
-STR8000_14	メモリーカードが壊れているため	
-STR8000_15	クリアデータがセーブできません。	
-STR8000_16	正しいメモリーカードを	
-STR8000_17	ﾒﾓﾘｰｶｰﾄﾞ差込口1にさしてください。	
-STR8000_18	メモリーカードチェック中	
-STR8000_19	クリアーデータセーブ中	
-STR9999_01	メモリーカードチェック中	
-STR9999_02	ロード中	
+STR3013_08	カラードジェネシス	Color Genesis
+STR3013_09	アイキャッチ 1	Eyecatch 1
+STR3013_10	アイキャッチ 2	Eyecatch 2
+STR3013_11	次回予告	Next Episode Preview
+STR3013_12	キャラクター名鑑のテーマ★	Character Profiles Theme *
+STR5001_01	DISCを入れ替えてね！	Time to swap the DISC!
+STR5004_01	DISC 1に入れ替えて	Insert DISC 1 and
+STR5004_02	○ボタンを押して下さい。	press the O button.
+STR5004_03	DISCチェック中	Checking DISC
+STR5004_04	データロード中	Loading data
+STR5004_05	これは DISC 1ではありません。	This is not DISC 1.
+STR5004_06	正しいDISCに入れ替えて	Insert the correct DISC
+STR5004_07	○ボタンを押して下さい。	and press the O button.
+STR5004_08	DISCが入っていません。	There is no DISC.
+STR5004_09	ディスクホルダーが	The disc cover
+STR5004_10	開いています。	is open.
+STR8000_01	メモリーカードが初期化されていないため、	The memory card is not formatted,
+STR8000_02	クリアデータがセーブできません。	so clear data cannot be saved.
+STR8000_03	メモリーカードを初期化しますか？	Format the memory card?
+STR8000_04	はい	Yes
+STR8000_05	いいえ	No
+STR8000_06	メモリーカードの容量がいっぱいです。	The memory card is full.
+STR8000_07	クリアデータがセーブできません。	Clear data cannot be saved.
+STR8000_08	（最低1ブロック必要）	(1 free block needed)
+STR8000_09	ﾒﾓﾘｰｶｰﾄﾞ差込口1にメモリーカードが	There is no memory card in
+STR8000_10	ささっていないため、クリアデータが	MEMORY CARD slot 1, so clear data
+STR8000_11	セーブできません。	cannot be saved.
+STR8000_12	ﾒﾓﾘｰｶｰﾄﾞ差込口1にメモリーカードを	Please insert a memory card
+STR8000_13	さしてください。	in MEMORY CARD slot 1.
+STR8000_14	メモリーカードが壊れているため	The memory card is damaged,
+STR8000_15	クリアデータがセーブできません。	so clear data cannot be saved.
+STR8000_16	正しいメモリーカードを	Please insert a working memory card
+STR8000_17	ﾒﾓﾘｰｶｰﾄﾞ差込口1にさしてください。	in MEMORY CARD slot 1.
+STR8000_18	メモリーカードチェック中	Checking memory card
+STR8000_19	クリアーデータセーブ中	Saving clear data
+STR9999_01	メモリーカードチェック中	Checking memory card
+STR9999_02	ロード中	Loading
