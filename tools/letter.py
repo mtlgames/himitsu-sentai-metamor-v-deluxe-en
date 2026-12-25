@@ -251,13 +251,15 @@ BOARD = (0, 170, 6, 214)                           # a clean part of the cork in
 
 
 def save_menu(img, t, source):
-    # Three 16-pixel cells make a slot's episode: 第, the number, 話. In English the last one stays empty.
+    # The game made a slot's episode of three cells: 第, the number, 話. asm/subs.asm makes that "Episode" from the first
+    # 48 columns and a digit from the row's own 0-9.
     img[0:16, 8:136] = np.median(img[0:16, 1:7], axis=1, keepdims=True)
-    put(img, t[1].split()[0], 8, 24, 12, size=14, align="r")
-    for k in range(6):
-        put(img, str(k + 1), 24 + 16 * k, 40 + 16 * k, 12, size=14)
+    put(img, t[1].split()[0], 2, 45, 12, size=14, align="r")
     for n, x0, y, x1 in ((2, 208, 81, 256), (3, 2, 16, 52), (4, 56, 16, 81), (5, 152, 129, 176), (7, 78, 48, 140), (8, 150, 48, 212)):
-        flat(img, x0 + (n == 2), y + 2, x1, y + 14)
+        if n == 2:                                 # its dense letters outnumber the plate's own green
+            img[y - 1:y + 15, x0:x1] = img[0:16, 1:2]
+        else:
+            flat(img, x0, y + 2, x1, y + 14)
         put(img, t[n], x0 + 1, x1 - 1, y + 12, size=14)
     flat(img, 2, 34, 150, 46)
     put(img, t[9], 4, 148, 44, size=14, ink=(230, 230, 0))
@@ -747,6 +749,41 @@ def front_page(img, t):
     slanted(img, t[5], downward(138, 74, 152, 159, 10), ROUND, grey)
 
 
+def street(img, t, source):
+    joined(img, street_signs, t)
+
+
+def street_signs(img, t):
+    """BG19: the banner, and the three signs that can be read; the others are blurs in the original, too"""
+    red = (116, 74, 84)
+    wipe(img, [(165, 60), (244, 54), (246, 64), (232, 70), (204, 72), (165, 70)], lambda r, g, b: r > b - 8, 3)
+    a = sum(width(c, HEAVY, 11) for c in t[1])
+    x = 205 - a / 2
+    for c in t[1]:
+        w = width(c, HEAVY, 11)
+        base = np.interp(x + w / 2, (165, 195, 215, 245), (69.5, 71, 70, 65.5))  # the cloth hangs
+        g, up = letters(c, HEAVY, 11)
+        paste(img, g, round(x), round(base) - up, red)
+        x += w
+    wipe(img, [(288, 118), (306, 118), (306, 138), (288, 138)], lambda r, g, b: b > 112, 3)
+    put(img, t[2], 289, 306, 135, HEAVY, 20, (86, 110, 154), shade=None)
+    wipe(img, [(113, 82), (125, 82), (125, 92), (113, 92)], lambda r, g, b: r < 70, 3)
+    put(img, t[3], 112, 126, 90, TIGHT, 9, (42, 58, 62), shade=None)
+    wipe(img, [(20, 48), (50, 51), (50, 62), (20, 60)], lambda r, g, b: r > g + 14, 3)
+    slanted(img, t[4], [(22, 50), (49, 52), (49, 61), (22, 59)], HEAVY, (148, 78, 84))
+
+
+def timetable(img, t, source):
+    joined(img, week, t)
+
+
+def week(img, t):
+    """BG20: the days over the columns, six pixels each: initials, as on any English timetable"""
+    wipe(img, [(232, 2), (268, 2), (268, 8), (232, 8)], lambda r, g, b: g < 200, 3, 2)
+    for c, x in zip(t[1].split(), (234, 240, 246, 253, 259, 265)):
+        put(img, c, x - 4, x + 5, 7, TIGHT, 7, (140, 100, 70), shade=None)
+
+
 def textbook(img, t, source):
     wipe(img, [(78, 158), (143, 150), (143, 176), (110, 176), (82, 184)], lambda r, g, b: r > g + 15, 5)
     slanted(img, t[1], [(84, 161), (138, 153), (141, 172), (88, 181)], HEAVY, (222, 66, 74), shade=(40, 40, 44))
@@ -849,6 +886,7 @@ def metamor_land(img, t, source):
 
 KINDS = [
     (r"STR116$", preview), (r"BG118$", metamor_land), (r"BG139$", textbook), (r"BG50$", newspaper), (r"BG7$|STR6032", gate),
+    (r"BG19$", street), (r"BG20$", timetable),
     (r"STR60[01]1$", heading), (r"STR703@", headline), (r"STR707@", visiting_card), (r"STR105@", film_poster),
     (r"STR301\d", music), (r"STR100\d", keywords), (r"BD@600t", trust), (r"BD@", attacks), (r"STR101\d$", flashing), (r"STR\d{3}$", place),
     (r"STR2000@(3|40|41250)", choice), (r"STR2000@e100", talk_sheet), (r"STR2000@4193d", forge), (r"STR2002", title_menu),

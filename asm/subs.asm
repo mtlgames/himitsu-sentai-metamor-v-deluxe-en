@@ -42,6 +42,41 @@ FILM_KEY     equ 0x4000          ; film ids share the key space with clip ids (1
     j     hook_load
     nop
 
+; ---------------------------------------------------------------- save slots: "Episode" and a digit
+; The game: 第 (24 pixels), the number (16), 話 (24), all from row 0 of 2003. Now: 48 pixels from column 0, a digit (8) from
+; column 90h on, and the empty piece (8) that ends 特別篇. The same 64 pixels as before.
+.org 0x8001B088                  ; load screen of the title menu
+    addiu s0, zero, 0x30         ; width of the first piece
+.org 0x8001B10C
+    addiu v0, zero, 0x7C         ; x of the digit
+.org 0x8001B118                  ; was a second lui at, 0x8007
+    addiu s0, zero, 8
+    sh    s0, 0x3D92(at)         ; width
+.org 0x8001B138
+    sll   v1, v1, 3
+    addiu v1, v1, 0x90           ; column
+.org 0x8001B154
+    addiu v0, zero, 0xA0         ; the end piece: column, x, row; its width is s0
+.org 0x8001B160
+    addiu v0, zero, 0x84
+.org 0x8001B180
+    sh    s6, 0x3D90(at)
+.org 0x8002C308                  ; save screen of the story: piece(n, column, row, width, height, x, ..)
+    addiu a3, zero, 0x30
+.org 0x8002C334
+    addiu a3, zero, 8
+.org 0x8002C34C
+    addiu v0, zero, 0x7C
+.org 0x8002C368
+    sll   a1, a1, 3
+.org 0x8002C370
+    addiu a1, a1, 0x90
+.org 0x8002C378
+    addiu a1, zero, 0xA0
+    addiu a2, zero, 0x10
+    addiu a3, zero, 8
+    addiu v0, zero, 0x84
+
 ; ---------------------------------------------------------------- payload
 .org PAYLOAD
     .ascii "SUBS"

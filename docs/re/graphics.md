@@ -65,6 +65,8 @@ Ruling D5 says translate all graphics text, so these are in too, after the list 
 | Picture | Source | Text |
 |---|---|---|
 | School gate sign | BG.D 7 | かもめ第三小学校 |
+| Street in Shibai-cho | BG.D 19 (scene 304) | banner ポイ捨て禁止; signs セ (cut off by the edge: read as センター), 北, ピアノ (partly behind a tree: read from its first three letters) |
+| Timetable in Sakie's room | BG.D 20 (scenes 308, 515, 601) | 月火水木金土, columns six pixels wide |
 | Newspaper | BG.D 50 | ニュース!!, 目撃者三十名以上!!, アマチュアUFO研究家 矢作さんのコメント, 「謎の光の正... |
 | Film poster | 105 at 0x4A3C2 | 主演 高杜くるみ, チベットの少女 |
 | Newspapers and T-shirt | 703 at 0x2ECAC, 0x35EBD, 0x4604A, 0x5004F | UFO, UFOあらわる, 町長の談話 |
@@ -74,6 +76,16 @@ Ruling D5 says translate all graphics text, so these are in too, after the list 
 
 Already English or invented script, nothing to do: BG.D 18 (castle sign), 21 (STUDIO), 25 (LUCIA), 35 (alien letters),
 704 (alien letter), colour names in 3001. `BM.1` shows no text in the frames sampled.
+
+BG.D 68-82 are not 256 wide but 320x128, stored as a left and a right half of 160x128 one after the other (parts of the growing
+scenes). Drawn that way they show no text but the letter G on a badge.
+
+Kept as they are, because no letter of them can be read even at ten times their size (strokes run together, 3 to 7 pixels a
+character), so there is nothing to translate:
+
+- BG.D 19: the small black print on the banner (two lines at the left, one above the red words), the oval lantern sign, the
+  menu boards and the pink sign in the wreaths.
+- BG.D 49 (street, scenes 703 and 712): the white sign on the pole, the shop's white plate, the brown board, the orange banner.
 
 ## Not covered
 

@@ -123,6 +123,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | メタモルオレンジ | Metamor Orange | | | |
 | メタモルアタック | Metamor Attack | | | |
 | メタモル図鑑 | Metamor Profiles | | | |
+| メタモルランド | Metamor Land | | the bonus park | |
+| メタモルファイブ | Metamor V | | the V written out | Metamor Five |
+| メタモルシックス | Metamor VI | | read "six" | Metamor Six |
+| トレーサー | tracer | | built into the bracelets | |
+| コールサイン | call sign | | | |
+| サイボーグ | cyborg | | | |
+| キャトルミューティレーション | cattle mutilation | | | |
 | ズータフリード | Zutafried | | | |
 | 王立学校 | Royal Academy | | | |
 | 激者 | Gekisha | | Shatner's old transformation call | |

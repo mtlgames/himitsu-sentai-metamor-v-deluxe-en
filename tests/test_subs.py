@@ -13,7 +13,10 @@ import scenes  # noqa: E402
 import subfont  # noqa: E402
 import subs  # noqa: E402
 
-HOOKS = [(0x8000F81C, 4), (0x80016190, 4), (0x8002335C, 8), (0x80030DFC, 4), (0x800363B4, 4), (0x80038428, 8), (0x80038940, 8)]
+HOOKS = [(0x8000F81C, 4), (0x80016190, 4), (0x8002335C, 8), (0x80030DFC, 4), (0x800363B4, 4), (0x80038428, 8), (0x80038940, 8),
+         # "Episode" and a digit in the save slots
+         *((a, 4) for a in (0x8001B088, 0x8001B10C, 0x8001B154, 0x8001B160, 0x8001B180, 0x8002C308, 0x8002C334, 0x8002C34C,
+                            0x8002C368, 0x8002C370)), (0x8001B118, 8), (0x8001B138, 8), (0x8002C378, 16)]
 
 
 def row(start, end, en):

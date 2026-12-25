@@ -24,7 +24,7 @@ GROUPS = [(re.compile(p), g) for p, g in [
     (r"STR2005", "save_message"), (r"STR3001", "title_art"), (r"STR301\d", "music_title"), (r"STR4\d\d\d", "profile_card"),
     (r"STR5\d\d\d", "disc_swap"), (r"STR60[01]1", "credits_title"), (r"STR6032", "prop"),(r"STR6999", "credits"), (r"STR8000", "clear_save"),
     (r"STR9999", "boot_check"), (r"STR101@", "cast_caption"), (r"STR(116|213|315|416|515|722)$", "preview_title"),
-    (r"STR(105|703|707)@|STR703|BG(7|50|139)$", "prop"), (r"STR\d\d\d$", "place_name"), (r"BG(106|109)$", "end_card"),
+    (r"STR(105|703|707)@|STR703|BG(7|19|20|50|139)$", "prop"), (r"STR\d\d\d$", "place_name"), (r"BG(106|109)$", "end_card"),
     (r"BG118$", "land_title"), (r"BG\d+$", "title_card")]]
 
 

@@ -17,7 +17,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **The script (all English, every chapter reviewed `ok`):**
   - `script/voice/S001-S008.tsv`: 7,904 spoken lines with times and speaker. `movies.tsv`: 252 more in the battle films and
     the opening. How the Japanese was made and its marks (`-`, `(?)`, `／`): `docs/re/voice.md`.
-  - `script/graphics/*.tsv`: 829 texts inside pictures; ids and layouts in `docs/re/graphics.md`. `script/exe.tsv`: the save title.
+  - `script/graphics/*.tsv`: 834 texts inside pictures; ids and layouts in `docs/re/graphics.md`. `script/exe.tsv`: the save title.
+  - Save slots say "Episode 1": `asm/subs.asm` changes the pieces of a slot, so the English picture of 2003 and this code belong
+    together. The build has the code but not the picture yet: until phase 7 a used slot shows cut Japanese there.
   - Empty `en` on purpose: STR6999@297e5_04 (CUBE), STR2002_08 (???), STR3013_07 (5 vs 1): drawn as they are.
   - Review: line and story review were one pass (`docs/reviewer-brief.md`); verdicts in `work/qa/story/`, fixes in `docs/polish.md`.
     After a script edit: `batches.py lint`, `boxtext.py`, and a new verdict for the chapter.
@@ -27,7 +29,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Next: phase 7.**
   - `tools/build.py` `edit("en")`: call `letter.main()`, `gfx.english()` (as the marker kind uses `gfx.marker()`) and
     `movie.build()`, with `MET.1` going into both discs. Then set the phase's `check` in `docs/status.json`.
-  - Look at the pictures in the running game (`regen.py`): so far only seen as sheets. Same for the movie.
+  - `gfx.english()` stops at the first picture that packs larger than its block: the place plate STR102 does (583 bytes, place for
+    525), the other plates were not tried. `letter.py` has to draw those plates simpler (fewer soft edge colours), or shorter.
+  - Look at the pictures in the running game (`regen.py`): so far only 2003 (load and save lists), 4170, BG19 and BG20 were seen
+    there, in a test build. The rest only as sheets. Same for the movie.
   - Cast captions of scene 101: English must stay in the top 90 rows, subtitles cover the rest.
   - The movie makes each disc's patch carry about 40 MB (20 MB packed), over the 16 MB default of `patchaudit.py`: see D10.
 - **Tools:** `discdata.py` (index tables), `fey.py` (compression), `scenes.py` (scene code), `gfxdump.py` (render all graphics),

@@ -30,5 +30,5 @@ def test_story_ranges(tmp_path):
     doc = tmp_path / "synopsis.md"
     doc.write_text("## One\nscripts: voice/S001.tsv:1001-1003\n## Two\nscripts: graphics/*.tsv\n", encoding="utf-8")
     (one, a), (two, b) = batches.story(doc)
-    assert {e["id"][:4] for e in a} == {"1001", "1002", "1003"} and len(b) == 829
+    assert {e["id"][:4] for e in a} == {"1001", "1002", "1003"} and len(b) == 834
     assert batches.entry_key(a[0]) == "1001_01"

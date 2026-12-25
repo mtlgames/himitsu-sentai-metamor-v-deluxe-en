@@ -37,7 +37,7 @@ STR4040_05	嫌いなたべもの ありませんわ	Dislikes: none, I assure you
 STR4040_06	好きな科目 理科、家庭科	Best: science, home economics
 STR4040_07	苦手な科目 体育	Worst subject: P.E.
 STR4040_08	尊敬する人 キューリー婦人	Looks up to: Madame Curie
-STR4040_09	習い事 書道 ピアノ パソコン	Lessons: calligraphy, piano, PC
+STR4040_09	習い事 書道 ピアノ パソコン	Lessons: calligraphy, piano, computers
 STR4040_10	将来のゆめ 宇宙飛行士	Dream: astronaut
 STR4050_01	高杜くるみ	Kurumi Takamori
 STR4050_02	10才	Age 10
@@ -47,7 +47,7 @@ STR4050_05	嫌いなたべもの 納豆	Dislikes: natto
 STR4050_06	好きな科目 音楽	Best subject: music
 STR4050_07	苦手な科目 社会科	Worst subject: social studies
 STR4050_08	尊敬する人 大紋寺長官	Looks up to: Commander Daimonji
-STR4050_09	出演作 チベットの少女、他	Seen in: The Girl from Tibet, etc.
+STR4050_09	出演作 チベットの少女、他	Roles: The Girl from Tibet and more
 STR4050_10	将来のゆめ アカデミー主演女優賞	Dream: Best Actress Oscar
 STR4060_01	大紋寺激	Geki Daimonji
 STR4060_02	38才	Age 38
@@ -154,7 +154,7 @@ STR4170_02	25才	Age 25
 STR4170_03	グラムス・フォン・レーベンバウアー	Grams von Lebenbauer
 STR4170_04	誕生日 5月4日 おうし座	Born May 4, Taurus
 STR4170_05	アドニス帝国第一王子	First Prince, Adonis Empire
-STR4170_06	経歴 帝国大学院生化学科卒	Imperial Graduate School, Biochem
+STR4170_06	経歴 帝国大学院生化学科卒	Imperial Graduate School, Biochemistry
 STR4170_07	「ヴェルダ獣の生態研究」	"Ecology of the Verda Beast"
 STR4170_08	にて博士号	earned him his doctorate
 STR4170_09	趣味 ダンス、楽器演奏	Hobby: dancing, playing music
@@ -168,7 +168,7 @@ STR4180_06	在位 42年7カ月16日	Reign: 42 years, 7 months, 16 days
 STR4180_07	好きな食べ物 アドニス焼き	Likes: Adonis-yaki
 STR4180_08	嫌いな食べ物 革命どんぶり	Dislikes: Revolution Rice Bowl
 STR4180_09	特技 料理	Skill: cooking
-STR4180_10	趣味 乗馬、子供と遊ぶ	Hobby: horses, playing with kids
+STR4180_10	趣味 乗馬、子供と遊ぶ	Hobby: riding, playing with kids
 STR4190_01	シャロン	Sharon
 STR4190_02	28才	Age 28
 STR4190_03	誕生日 10月29日 蠍座	Born October 29, Scorpio
