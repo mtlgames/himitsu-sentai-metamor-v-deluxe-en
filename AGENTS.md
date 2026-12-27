@@ -10,7 +10,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/metamorv_d1_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='s105_c1025'" --var RUN=1 --frames 3000 --sheet --shot-every 300` (names in the script's header; never ask the user to play to a scene)
 - States:   `python -X utf8 tools/debug/regen.py [--resume]` (all scenes of both discs + edited saves, ~6 min; states in `work/states/d1|d2`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Fresh clone: `git config core.hooksPath tools/hooks`; then `fetch_emu.py` (skill `scripts/`) for `pcsx`, `psx-bios`, `mkpsxiso`, `xdelta3`, `armips`; copy `tools/emu-config/pcsx.json` into `tools/pcsx/`; unzip jPSXdec 2.0 (https://github.com/m35/jpsxdec/releases, needs Java) so that `tools/jpsxdec/jpsxdec_v2.0/jpsxdec.jar` exists.
 
 ## Paths
